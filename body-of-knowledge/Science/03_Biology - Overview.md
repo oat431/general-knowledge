@@ -9,6 +9,7 @@ tags: [overview, biology, math-sci, high-school, ipst]
 > **Total Topics:** ~20 | **Duration:** 3 years (6 semesters)
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Foundation for:** Medicine, Dentistry, Pharmacy, Veterinary Science, Biotechnology, Environmental Science
+> **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade, with coverage and gaps)
 
 ## What Is This?
 

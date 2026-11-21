@@ -9,6 +9,7 @@ tags: [overview, computer-science, math-sci, high-school, ipst]
 > **Total Topics:** ~10 | **Duration:** 3 years (integrated into science-math curriculum)
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Foundation for:** Software Engineering, Data Science, AI/ML, Computer Engineering
+> **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade, with coverage and gaps)
 
 ## What Is This?
 

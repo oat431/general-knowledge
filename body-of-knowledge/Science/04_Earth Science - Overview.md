@@ -9,6 +9,7 @@ tags: [overview, earth-science, math-sci, high-school, ipst]
 > **Total Topics:** ~10 | **Duration:** 1 year (elective in ม.4 or ม.5)
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Foundation for:** Environmental Science, Geology, Meteorology, Astronomy, Geography
+> **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade, with coverage and gaps)
 
 ## What Is This?
 

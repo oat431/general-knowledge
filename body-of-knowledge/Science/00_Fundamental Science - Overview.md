@@ -9,6 +9,7 @@ tags: [overview, fundamental-science, math-sci, primary, lower-secondary, ipst]
 > **Total Concept Areas:** ~22 | **Duration:** 9 years
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Leads to:** [[01_Physics - Overview|Physics]], [[02_Chemistry - Overview|Chemistry]], [[03_Biology - Overview|Biology]], [[04_Earth Science - Overview|Earth Science]] — ม.4–ม.6
+> **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade, with coverage and gaps)
 
 ## What Is This?
 

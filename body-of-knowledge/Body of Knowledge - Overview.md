@@ -137,6 +137,8 @@ flowchart LR
 
 **Total specialized (math-sci): ~108 topics**
 
+**Science by official standard:** [[Science - Overview|Science: Strands and Standards Map]] maps all 10 standards (ว1.1–ว4.2) and 415 indicators across ป.1–ม.6 to the notes above, with coverage marks and a gap list.
+
 **Grand total: ~150 math-sci concept areas + ~169 language and social studies concept areas across the full ป.1–ม.6 journey**
 
 ---
