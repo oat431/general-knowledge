@@ -1,0 +1,2248 @@
+{
+ "generated": "2026-11-22",
+ "source": "OBEC/IPST indicator book, science, revised B.E. 2560",
+ "grades": [
+  "ป.1",
+  "ป.2",
+  "ป.3",
+  "ป.4",
+  "ป.5",
+  "ป.6",
+  "ม.1",
+  "ม.2",
+  "ม.3",
+  "ม.4",
+  "ม.5",
+  "ม.6"
+ ],
+ "standards": [
+  "ว1.1",
+  "ว1.2",
+  "ว1.3",
+  "ว2.1",
+  "ว2.2",
+  "ว2.3",
+  "ว3.1",
+  "ว3.2",
+  "ว4.1",
+  "ว4.2"
+ ],
+ "counts": {
+  "ว1.1": {
+   "ป.1": 2,
+   "ป.5": 4,
+   "ม.3": 6,
+   "ม.4": 4
+  },
+  "ว1.2": {
+   "ป.1": 2,
+   "ป.2": 3,
+   "ป.3": 4,
+   "ป.4": 1,
+   "ป.6": 5,
+   "ม.1": 18,
+   "ม.2": 17,
+   "ม.4": 12
+  },
+  "ว1.3": {
+   "ป.2": 1,
+   "ป.4": 4,
+   "ป.5": 2,
+   "ม.3": 11,
+   "ม.4": 6
+  },
+  "ว2.1": {
+   "ป.1": 2,
+   "ป.2": 4,
+   "ป.3": 2,
+   "ป.4": 4,
+   "ป.5": 4,
+   "ป.6": 1,
+   "ม.1": 10,
+   "ม.2": 6,
+   "ม.3": 8,
+   "ม.5": 25
+  },
+  "ว2.2": {
+   "ป.3": 4,
+   "ป.4": 3,
+   "ป.5": 5,
+   "ป.6": 1,
+   "ม.1": 1,
+   "ม.2": 15,
+   "ม.5": 10
+  },
+  "ว2.3": {
+   "ป.1": 1,
+   "ป.2": 2,
+   "ป.3": 3,
+   "ป.4": 1,
+   "ป.5": 5,
+   "ป.6": 8,
+   "ม.1": 7,
+   "ม.2": 6,
+   "ม.3": 21,
+   "ม.5": 12
+  },
+  "ว3.1": {
+   "ป.1": 2,
+   "ป.3": 3,
+   "ป.4": 3,
+   "ป.5": 2,
+   "ป.6": 2,
+   "ม.3": 4,
+   "ม.6": 10
+  },
+  "ว3.2": {
+   "ป.1": 1,
+   "ป.2": 2,
+   "ป.3": 4,
+   "ป.5": 5,
+   "ป.6": 9,
+   "ม.1": 7,
+   "ม.2": 10,
+   "ม.6": 14
+  },
+  "ว4.1": {
+   "ม.1": 5,
+   "ม.2": 5,
+   "ม.3": 5,
+   "ม.4": 5,
+   "ม.5": 1
+  },
+  "ว4.2": {
+   "ป.1": 5,
+   "ป.2": 4,
+   "ป.3": 5,
+   "ป.4": 5,
+   "ป.5": 5,
+   "ป.6": 4,
+   "ม.1": 4,
+   "ม.2": 4,
+   "ม.3": 4,
+   "ม.4": 1,
+   "ม.5": 1,
+   "ม.6": 1
+  }
+ },
+ "outcome_cells": [
+  "ชีววิทยา ม.4 G1",
+  "ชีววิทยา ม.4 G2",
+  "ชีววิทยา ม.5 G3",
+  "ชีววิทยา ม.5 G4",
+  "ชีววิทยา ม.6 G2",
+  "ชีววิทยา ม.6 G4",
+  "ชีววิทยา ม.6 G5",
+  "ฟิสิกส์ ม.4 G1",
+  "ฟิสิกส์ ม.5 G2",
+  "ฟิสิกส์ ม.5 G3",
+  "ฟิสิกส์ ม.6 G3",
+  "ฟิสิกส์ ม.6 G4",
+  "เคมี ม.4 G1",
+  "เคมี ม.4 G2",
+  "เคมี ม.4 G3",
+  "เคมี ม.5 G1",
+  "เคมี ม.5 G2",
+  "เคมี ม.6 G1",
+  "เคมี ม.6 G3",
+  "โลก ม.4 G1",
+  "โลก ม.5 G2",
+  "โลก ม.6 G3"
+ ],
+ "new_notes": {
+  "23_Algorithms_and_Programming": "Science/Fundamental/",
+  "24_Data_and_Information": "Science/Fundamental/",
+  "25_Digital_Safety_and_Media_Literacy": "Science/Fundamental/",
+  "01_Engineering_Design_and_Technology_Projects": "Science/Advance/Design and Technology/",
+  "24_Elasticity_and_Fluid_Mechanics": "Science/Advance/Physics/",
+  "21_Lab_Skills_Safety_and_Problem_Solving": "Science/Advance/Chemistry/",
+  "11_Celestial_Sphere_and_Timekeeping": "Science/Advance/Earth Science/",
+  "12_Geologic_Resources_and_Maps": "Science/Advance/Earth Science/"
+ },
+ "expect": {
+  "01_Cell_Biology": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "02_Cell_Membrane_and_Transport": {
+   "kind": "advance",
+   "standards": [
+    "ว1.2 ม.4/1"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "03_Biomolecules": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "04_Cell_Energy": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "05_Cell_Division": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "06_Molecular_Biology": {
+   "kind": "advance",
+   "standards": [
+    "ว1.3 ม.4/1"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.4 G2"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "07_Genetics": {
+   "kind": "advance",
+   "standards": [
+    "ว1.3 ม.4/2-4"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.4 G2"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "08_Evolution": {
+   "kind": "advance",
+   "standards": [
+    "ว1.3 ม.4/6"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.4 G2"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "09_Diversity_of_Life": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.6 G2"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว323"
+   ]
+  },
+  "10_Microbiology": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.6 G2"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว323"
+   ]
+  },
+  "11_Plant_Biology": {
+   "kind": "advance",
+   "standards": [
+    "ว1.2 ม.4/8-12"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.5 G3"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว322"
+   ]
+  },
+  "12_Animal_Biology": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.5 G4",
+    "ชีววิทยา ม.6 G4"
+   ],
+   "years": [
+    "ม.5",
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว322",
+    "ว323"
+   ]
+  },
+  "13_Human_Body_Systems": {
+   "kind": "advance",
+   "standards": [
+    "ว1.2 ม.4/2-4"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.5 G4",
+    "ชีววิทยา ม.6 G4"
+   ],
+   "years": [
+    "ม.5",
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว322",
+    "ว323"
+   ]
+  },
+  "14_Immune_System": {
+   "kind": "advance",
+   "standards": [
+    "ว1.2 ม.4/5-7"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.5 G4"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว322"
+   ]
+  },
+  "15_Human_Reproduction_and_Development": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว323"
+   ]
+  },
+  "16_Ecology": {
+   "kind": "advance",
+   "standards": [
+    "ว1.1 ม.4/1-3"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.6 G5"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว323"
+   ]
+  },
+  "17_Environmental_Science": {
+   "kind": "advance",
+   "standards": [
+    "ว1.1 ม.4/4"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.6 G5"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว323"
+   ]
+  },
+  "18_Biotechnology": {
+   "kind": "advance",
+   "standards": [
+    "ว1.3 ม.4/5"
+   ],
+   "outcomes": [
+    "ชีววิทยา ม.4 G2"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว321"
+   ]
+  },
+  "19_Behavioral_Biology": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ชีววิทยา ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว323"
+   ]
+  },
+  "20_Bioethics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true
+  },
+  "01_Atomic_Structure": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/1-4"
+   ],
+   "outcomes": [
+    "เคมี ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว311"
+   ]
+  },
+  "02_Periodic_Table": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/5-7"
+   ],
+   "outcomes": [
+    "เคมี ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว311"
+   ]
+  },
+  "03_Chemical_Bonding": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/8-9",
+    "ว2.1 ม.5/12"
+   ],
+   "outcomes": [
+    "เคมี ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว311"
+   ]
+  },
+  "04_Intermolecular_Forces": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/10-11",
+    "ว2.1 ม.5/17"
+   ],
+   "outcomes": [
+    "เคมี ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว311"
+   ]
+  },
+  "05_Stoichiometry": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/20"
+   ],
+   "outcomes": [
+    "เคมี ม.4 G2",
+    "เคมี ม.4 G3"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว311"
+   ]
+  },
+  "06_Solutions": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/13"
+   ],
+   "outcomes": [
+    "เคมี ม.4 G3"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว311"
+   ]
+  },
+  "07_Gases": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เคมี ม.5 G1"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว312"
+   ]
+  },
+  "08_Acids_and_Bases": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เคมี ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว312"
+   ]
+  },
+  "09_Chemical_Equilibrium": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เคมี ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว312"
+   ]
+  },
+  "10_Ionic_Equilibrium": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เคมี ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว312"
+   ]
+  },
+  "11_Thermochemistry": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true
+  },
+  "12_Reaction_Kinetics": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/21-22"
+   ],
+   "outcomes": [
+    "เคมี ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว312"
+   ]
+  },
+  "13_Electrochemistry": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/23"
+   ],
+   "outcomes": [
+    "เคมี ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว312"
+   ]
+  },
+  "14_Organic_Fundamentals": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/14"
+   ],
+   "outcomes": [
+    "เคมี ม.6 G1"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว313"
+   ]
+  },
+  "15_Organic_Reactions": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เคมี ม.6 G1"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว313"
+   ]
+  },
+  "16_Organic_Compounds_by_Functional_Group": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/16"
+   ],
+   "outcomes": [
+    "เคมี ม.6 G1"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว313"
+   ]
+  },
+  "17_Polymers": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/15",
+    "ว2.1 ม.5/18-19"
+   ],
+   "outcomes": [
+    "เคมี ม.6 G1"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว313"
+   ]
+  },
+  "18_Biochemistry": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true
+  },
+  "19_Qualitative_Analysis": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true
+  },
+  "20_Industrial_and_Applied_Chemistry": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เคมี ม.6 G3"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว313"
+   ]
+  },
+  "01_Computational_Thinking": {
+   "kind": "cs",
+   "standards": [
+    "ว4.2 ม.4/1"
+   ]
+  },
+  "02_Data_Representation": {
+   "kind": "cs",
+   "standards": []
+  },
+  "03_Boolean_Logic": {
+   "kind": "cs",
+   "standards": []
+  },
+  "04_Programming_Fundamentals": {
+   "kind": "cs",
+   "standards": []
+  },
+  "05_Functions_and_Modularity": {
+   "kind": "cs",
+   "standards": []
+  },
+  "06_Algorithms": {
+   "kind": "cs",
+   "standards": []
+  },
+  "07_Data_Structures": {
+   "kind": "cs",
+   "standards": []
+  },
+  "08_Object_Oriented_Programming": {
+   "kind": "cs",
+   "standards": []
+  },
+  "09_Computer_Systems_and_Networks": {
+   "kind": "cs",
+   "standards": []
+  },
+  "10_Databases": {
+   "kind": "cs",
+   "standards": [
+    "ว4.2 ม.5/1"
+   ]
+  },
+  "11_Artificial_Intelligence": {
+   "kind": "cs",
+   "standards": []
+  },
+  "12_Digital_Citizenship": {
+   "kind": "cs",
+   "standards": [
+    "ว4.2 ม.6/1"
+   ]
+  },
+  "01_Minerals_and_Rocks": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "โลก ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว341"
+   ]
+  },
+  "02_Plate_Tectonics": {
+   "kind": "advance",
+   "standards": [
+    "ว3.2 ม.6/1-3"
+   ],
+   "outcomes": [
+    "โลก ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว341"
+   ]
+  },
+  "03_Earthquakes_and_Volcanoes": {
+   "kind": "advance",
+   "standards": [
+    "ว3.2 ม.6/4-6"
+   ],
+   "outcomes": [
+    "โลก ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว341"
+   ]
+  },
+  "04_Weathering_and_Erosion": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "โลก ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว341"
+   ]
+  },
+  "05_Earth_History": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "โลก ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว341"
+   ]
+  },
+  "06_Weather_and_Climate": {
+   "kind": "advance",
+   "standards": [
+    "ว3.2 ม.6/7-10",
+    "ว3.2 ม.6/14"
+   ],
+   "outcomes": [
+    "โลก ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว342"
+   ]
+  },
+  "07_Oceanography": {
+   "kind": "advance",
+   "standards": [
+    "ว3.2 ม.6/11-12"
+   ],
+   "outcomes": [
+    "โลก ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว342"
+   ]
+  },
+  "08_Water_Cycle_and_Hydrology": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "โลก ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว342"
+   ]
+  },
+  "09_Solar_System_and_Astronomy": {
+   "kind": "advance",
+   "standards": [
+    "ว3.1 ม.6/8-10"
+   ],
+   "outcomes": [
+    "โลก ม.6 G3"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว343"
+   ]
+  },
+  "10_Climate_Change_and_Environment": {
+   "kind": "advance",
+   "standards": [
+    "ว3.2 ม.6/13"
+   ],
+   "outcomes": [
+    "โลก ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว342"
+   ]
+  },
+  "01_Measurement_and_Scientific_Method": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว301"
+   ]
+  },
+  "02_Kinematics": {
+   "kind": "advance",
+   "standards": [
+    "ว2.2 ม.5/1",
+    "ว2.2 ม.5/5"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว301"
+   ]
+  },
+  "03_Dynamics": {
+   "kind": "advance",
+   "standards": [
+    "ว2.2 ม.5/2-4",
+    "ว2.2 ม.5/6"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว301"
+   ]
+  },
+  "04_Work_Energy_and_Power": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว301"
+   ]
+  },
+  "05_Momentum": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว301"
+   ]
+  },
+  "06_Rotational_Motion": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว301"
+   ]
+  },
+  "07_Oscillations": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว302"
+   ]
+  },
+  "08_Waves": {
+   "kind": "advance",
+   "standards": [
+    "ว2.3 ม.5/3-4"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว302"
+   ]
+  },
+  "09_Sound": {
+   "kind": "advance",
+   "standards": [
+    "ว2.3 ม.5/5-8"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว302"
+   ]
+  },
+  "10_Heat_and_Thermodynamics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "11_Electrostatics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.5 G3"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว302"
+   ]
+  },
+  "12_Electric_Circuits": {
+   "kind": "advance",
+   "standards": [
+    "ว2.3 ม.5/2"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.5 G3"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว302"
+   ]
+  },
+  "13_Magnetism": {
+   "kind": "advance",
+   "standards": [
+    "ว2.2 ม.5/7-8"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G3"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "14_Electromagnetic_Induction": {
+   "kind": "advance",
+   "standards": [
+    "ว2.2 ม.5/9"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G3"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "15_Electromagnetic_Waves": {
+   "kind": "advance",
+   "standards": [
+    "ว2.3 ม.5/11-12"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G3"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "16_Light_and_Optics": {
+   "kind": "advance",
+   "standards": [
+    "ว2.3 ม.5/9-10"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว302"
+   ]
+  },
+  "17_Wave_Optics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.5 G2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ว302"
+   ]
+  },
+  "18_Special_Relativity": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true
+  },
+  "19_Quantum_Physics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "20_Atomic_Physics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "21_Nuclear_Physics": {
+   "kind": "advance",
+   "standards": [
+    "ว2.1 ม.5/24-25",
+    "ว2.3 ม.5/1"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "22_Particle_Physics": {
+   "kind": "advance",
+   "standards": [
+    "ว2.2 ม.5/10"
+   ],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "23_Astrophysics_and_Cosmology": {
+   "kind": "advance",
+   "standards": [
+    "ว3.1 ม.6/1-7"
+   ],
+   "outcomes": [],
+   "enrichment": true
+  },
+  "01_Scientific_Method": {
+   "kind": "fundamental",
+   "standards": []
+  },
+  "02_Living_Things": {
+   "kind": "fundamental",
+   "standards": [
+    "ว1.3 ป.2/1",
+    "ว1.3 ป.4/1-4",
+    "ว1.3 ม.3/9-11"
+   ]
+  },
+  "03_Cells": {
+   "kind": "fundamental",
+   "standards": [
+    "ว1.2 ม.1/1-5"
+   ]
+  },
+  "04_Human_Body_Systems": {
+   "kind": "fundamental",
+   "standards": [
+    "ว1.2 ป.1/1-2",
+    "ว1.2 ป.6/1-5",
+    "ว1.2 ม.2/1-17"
+   ]
+  },
+  "05_Plants": {
+   "kind": "fundamental",
+   "standards": [
+    "ว1.2 ป.2/1-3",
+    "ว1.2 ป.4/1",
+    "ว1.2 ม.1/6-18"
+   ]
+  },
+  "06_Animals": {
+   "kind": "fundamental",
+   "standards": [
+    "ว1.2 ป.3/1-4"
+   ]
+  },
+  "07_Ecosystems": {
+   "kind": "fundamental",
+   "standards": [
+    "ว1.1 ป.1/1-2",
+    "ว1.1 ป.5/1-4",
+    "ว1.1 ม.3/1-6"
+   ]
+  },
+  "08_Heredity_and_Evolution": {
+   "kind": "fundamental",
+   "standards": [
+    "ว1.3 ป.5/1-2",
+    "ว1.3 ม.3/1-8"
+   ]
+  },
+  "09_Matter_and_Properties": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.1 ป.1/1-2",
+    "ว2.1 ป.2/1-4",
+    "ว2.1 ป.3/1-2",
+    "ว2.1 ป.4/1-4",
+    "ว2.1 ป.5/1-2",
+    "ว2.1 ป.6/1",
+    "ว2.1 ม.1/4-6",
+    "ว2.1 ม.1/9-10",
+    "ว2.1 ม.2/1-6",
+    "ว2.1 ม.3/1-2"
+   ]
+  },
+  "10_Atoms_Elements_and_Compounds": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.1 ม.1/1-3",
+    "ว2.1 ม.1/7-8"
+   ]
+  },
+  "11_Chemical_Reactions": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.1 ป.5/3-4",
+    "ว2.1 ม.3/3-5",
+    "ว2.1 ม.3/7-8"
+   ]
+  },
+  "12_Acids_Bases_and_Salts": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.1 ม.3/6"
+   ]
+  },
+  "13_Forces_and_Motion": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.2 ป.3/1-2",
+    "ว2.2 ป.4/1-3",
+    "ว2.2 ป.5/1-5",
+    "ว2.2 ม.2/1-15"
+   ]
+  },
+  "14_Energy": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.3 ป.3/1",
+    "ว2.3 ม.2/1-6",
+    "ว3.2 ม.2/1-3"
+   ]
+  },
+  "15_Heat_and_Temperature": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.3 ม.1/1-7"
+   ]
+  },
+  "16_Light": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.3 ป.2/1-2",
+    "ว2.3 ป.4/1",
+    "ว2.3 ป.6/7-8",
+    "ว2.3 ม.3/10-21"
+   ]
+  },
+  "17_Sound": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.3 ป.1/1",
+    "ว2.3 ป.5/1-5"
+   ]
+  },
+  "18_Electricity_and_Magnetism": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.2 ป.3/3-4",
+    "ว2.2 ป.6/1",
+    "ว2.3 ป.3/2-3",
+    "ว2.3 ป.6/1-6",
+    "ว2.3 ม.3/1-9"
+   ]
+  },
+  "19_Rocks_Minerals_Soil": {
+   "kind": "fundamental",
+   "standards": [
+    "ว3.2 ป.1/1",
+    "ว3.2 ป.2/1-2",
+    "ว3.2 ป.6/1-3",
+    "ว3.2 ป.6/6-7",
+    "ว3.2 ม.2/4-7",
+    "ว3.2 ม.2/10"
+   ]
+  },
+  "20_Weather_and_Climate": {
+   "kind": "fundamental",
+   "standards": [
+    "ว2.2 ม.1/1",
+    "ว3.2 ป.3/1-4",
+    "ว3.2 ป.5/1-5",
+    "ว3.2 ป.6/4-5",
+    "ว3.2 ป.6/8-9",
+    "ว3.2 ม.1/1-7",
+    "ว3.2 ม.2/8-9"
+   ]
+  },
+  "21_Solar_System_and_Astronomy": {
+   "kind": "fundamental",
+   "standards": [
+    "ว3.1 ป.1/1-2",
+    "ว3.1 ป.3/1-3",
+    "ว3.1 ป.4/1-3",
+    "ว3.1 ป.5/1-2",
+    "ว3.1 ป.6/1-2",
+    "ว3.1 ม.3/1-4"
+   ]
+  },
+  "22_Technology_and_Engineering": {
+   "kind": "fundamental",
+   "standards": [
+    "ว4.1 ม.1/1-5",
+    "ว4.1 ม.2/1-5",
+    "ว4.1 ม.3/1-5"
+   ]
+  },
+  "23_Algorithms_and_Programming": {
+   "kind": "fundamental",
+   "standards": [
+    "ว4.2 ป.1/1-3",
+    "ว4.2 ป.2/1-2",
+    "ว4.2 ป.3/1-2",
+    "ว4.2 ป.4/1-2",
+    "ว4.2 ป.5/1-2",
+    "ว4.2 ป.6/1-2",
+    "ว4.2 ม.1/1-2",
+    "ว4.2 ม.2/1-2",
+    "ว4.2 ม.3/1"
+   ]
+  },
+  "24_Data_and_Information": {
+   "kind": "fundamental",
+   "standards": [
+    "ว4.2 ป.1/4",
+    "ว4.2 ป.2/3",
+    "ว4.2 ป.3/3-4",
+    "ว4.2 ป.4/3-4",
+    "ว4.2 ป.5/3-4",
+    "ว4.2 ป.6/3",
+    "ว4.2 ม.1/3",
+    "ว4.2 ม.2/3",
+    "ว4.2 ม.3/2"
+   ]
+  },
+  "25_Digital_Safety_and_Media_Literacy": {
+   "kind": "fundamental",
+   "standards": [
+    "ว4.2 ป.1/5",
+    "ว4.2 ป.2/4",
+    "ว4.2 ป.3/5",
+    "ว4.2 ป.4/5",
+    "ว4.2 ป.5/5",
+    "ว4.2 ป.6/4",
+    "ว4.2 ม.1/4",
+    "ว4.2 ม.2/4",
+    "ว4.2 ม.3/3-4"
+   ]
+  },
+  "01_Engineering_Design_and_Technology_Projects": {
+   "kind": "dt",
+   "standards": [
+    "ว4.1 ม.4/1-5",
+    "ว4.1 ม.5/1"
+   ]
+  },
+  "24_Elasticity_and_Fluid_Mechanics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "ฟิสิกส์ ม.6 G4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว303"
+   ]
+  },
+  "21_Lab_Skills_Safety_and_Problem_Solving": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เคมี ม.4 G3",
+    "เคมี ม.6 G3"
+   ],
+   "years": [
+    "ม.4",
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว311",
+    "ว313"
+   ]
+  },
+  "11_Celestial_Sphere_and_Timekeeping": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "โลก ม.6 G3"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ว343"
+   ]
+  },
+  "12_Geologic_Resources_and_Maps": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "โลก ม.4 G1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ว341"
+   ]
+  }
+ },
+ "wps": {
+  "SCI-WP01": [
+   "23_Algorithms_and_Programming",
+   "24_Data_and_Information",
+   "25_Digital_Safety_and_Media_Literacy"
+  ],
+  "SCI-WP02": [
+   "22_Technology_and_Engineering",
+   "01_Engineering_Design_and_Technology_Projects"
+  ],
+  "SCI-WP03": [
+   "24_Elasticity_and_Fluid_Mechanics"
+  ],
+  "SCI-WP04": [
+   "21_Lab_Skills_Safety_and_Problem_Solving"
+  ],
+  "SCI-WP05": [
+   "11_Celestial_Sphere_and_Timekeeping"
+  ],
+  "SCI-WP06": [
+   "12_Geologic_Resources_and_Maps"
+  ],
+  "SCI-WP07": [
+   "09_Diversity_of_Life"
+  ],
+  "SCI-WP08": [
+   "02_Living_Things",
+   "03_Cells",
+   "04_Human_Body_Systems",
+   "05_Plants",
+   "06_Animals",
+   "07_Ecosystems",
+   "08_Heredity_and_Evolution"
+  ],
+  "SCI-WP09": [
+   "09_Matter_and_Properties",
+   "10_Atoms_Elements_and_Compounds",
+   "11_Chemical_Reactions",
+   "12_Acids_Bases_and_Salts"
+  ],
+  "SCI-WP10": [
+   "13_Forces_and_Motion",
+   "14_Energy",
+   "15_Heat_and_Temperature",
+   "16_Light",
+   "17_Sound",
+   "18_Electricity_and_Magnetism"
+  ],
+  "SCI-WP11": [
+   "01_Scientific_Method",
+   "19_Rocks_Minerals_Soil",
+   "20_Weather_and_Climate",
+   "21_Solar_System_and_Astronomy"
+  ],
+  "SCI-WP12": [
+   "01_Cell_Biology",
+   "02_Cell_Membrane_and_Transport",
+   "03_Biomolecules",
+   "04_Cell_Energy",
+   "05_Cell_Division",
+   "06_Molecular_Biology",
+   "07_Genetics",
+   "08_Evolution",
+   "10_Microbiology",
+   "11_Plant_Biology",
+   "12_Animal_Biology",
+   "13_Human_Body_Systems",
+   "14_Immune_System",
+   "15_Human_Reproduction_and_Development",
+   "16_Ecology",
+   "17_Environmental_Science",
+   "18_Biotechnology",
+   "19_Behavioral_Biology",
+   "20_Bioethics",
+   "01_Atomic_Structure",
+   "02_Periodic_Table",
+   "03_Chemical_Bonding",
+   "04_Intermolecular_Forces",
+   "05_Stoichiometry",
+   "06_Solutions",
+   "07_Gases",
+   "08_Acids_and_Bases",
+   "09_Chemical_Equilibrium",
+   "10_Ionic_Equilibrium",
+   "11_Thermochemistry",
+   "12_Reaction_Kinetics",
+   "13_Electrochemistry",
+   "14_Organic_Fundamentals",
+   "15_Organic_Reactions",
+   "16_Organic_Compounds_by_Functional_Group",
+   "17_Polymers",
+   "18_Biochemistry",
+   "19_Qualitative_Analysis",
+   "20_Industrial_and_Applied_Chemistry",
+   "01_Computational_Thinking",
+   "02_Data_Representation",
+   "03_Boolean_Logic",
+   "04_Programming_Fundamentals",
+   "05_Functions_and_Modularity",
+   "06_Algorithms",
+   "07_Data_Structures",
+   "08_Object_Oriented_Programming",
+   "09_Computer_Systems_and_Networks",
+   "10_Databases",
+   "11_Artificial_Intelligence",
+   "12_Digital_Citizenship",
+   "01_Minerals_and_Rocks",
+   "02_Plate_Tectonics",
+   "03_Earthquakes_and_Volcanoes",
+   "04_Weathering_and_Erosion",
+   "05_Earth_History",
+   "06_Weather_and_Climate",
+   "07_Oceanography",
+   "08_Water_Cycle_and_Hydrology",
+   "09_Solar_System_and_Astronomy",
+   "10_Climate_Change_and_Environment",
+   "01_Measurement_and_Scientific_Method",
+   "02_Kinematics",
+   "03_Dynamics",
+   "04_Work_Energy_and_Power",
+   "05_Momentum",
+   "06_Rotational_Motion",
+   "07_Oscillations",
+   "08_Waves",
+   "09_Sound",
+   "10_Heat_and_Thermodynamics",
+   "11_Electrostatics",
+   "12_Electric_Circuits",
+   "13_Magnetism",
+   "14_Electromagnetic_Induction",
+   "15_Electromagnetic_Waves",
+   "16_Light_and_Optics",
+   "17_Wave_Optics",
+   "18_Special_Relativity",
+   "19_Quantum_Physics",
+   "20_Atomic_Physics",
+   "21_Nuclear_Physics",
+   "22_Particle_Physics",
+   "23_Astrophysics_and_Cosmology"
+  ],
+  "SCI-WP13": []
+ },
+ "rules": {
+  "23_Algorithms_and_Programming": [
+   [
+    "trial and error (ป.1)",
+    "ลองผิดลองถูก|trial[- ]and[- ]error",
+    1
+   ],
+   [
+    "unplugged activities",
+    "unplugged|ไม่ใช้คอมพิวเตอร์",
+    1
+   ],
+   [
+    "algorithm",
+    "อัลกอริทึม|algorithm",
+    3
+   ],
+   [
+    "Scratch",
+    "\\bScratch\\b",
+    2
+   ],
+   [
+    "storyboard",
+    "storyboard",
+    1
+   ],
+   [
+    "debugging",
+    "debug|ตรวจหาข้อผิดพลาด",
+    2
+   ],
+   [
+    "conditions",
+    "เงื่อนไข|condition",
+    1
+   ],
+   [
+    "loops",
+    "วนซ้ำ|\\bloop",
+    1
+   ],
+   [
+    "abstraction (ม.1)",
+    "แนวคิดเชิงนามธรรม|abstraction",
+    1
+   ],
+   [
+    "functions (ม.2)",
+    "ฟังก์ชัน|function",
+    1
+   ],
+   [
+    "text-based programming",
+    "\\bPython\\b",
+    1
+   ],
+   [
+    "application project (ม.3)",
+    "แอปพลิเคชัน|application",
+    1
+   ]
+  ],
+  "24_Data_and_Information": [
+   [
+    "data vs information",
+    "สารสนเทศ|information",
+    3
+   ],
+   [
+    "primary data (ม.1)",
+    "ข้อมูลปฐมภูมิ|primary data",
+    1
+   ],
+   [
+    "files and folders",
+    "โฟลเดอร์|folder",
+    1
+   ],
+   [
+    "search skills",
+    "ค้นหา|search",
+    2
+   ],
+   [
+    "spreadsheet",
+    "สเปรดชีต|spreadsheet|ตารางทำงาน",
+    1
+   ],
+   [
+    "charts and presenting data",
+    "แผนภูมิ|chart|infographic|อินโฟกราฟิก",
+    1
+   ],
+   [
+    "computer system components (ม.2)",
+    "ระบบคอมพิวเตอร์|computer system|hardware|ฮาร์ดแวร์",
+    1
+   ],
+   [
+    "communication networks (ม.2)",
+    "เครือข่าย|network|internet|อินเทอร์เน็ต",
+    2
+   ]
+  ],
+  "25_Digital_Safety_and_Media_Literacy": [
+   [
+    "safe use agreements",
+    "ข้อตกลง|agreement|rules",
+    1
+   ],
+   [
+    "personal data / privacy",
+    "ข้อมูลส่วนตัว|privacy|ความเป็นส่วนตัว",
+    1
+   ],
+   [
+    "passwords",
+    "รหัสผ่าน|password",
+    1
+   ],
+   [
+    "cyberbullying / reporting",
+    "กลั่นแกล้ง|cyberbully|แจ้งผู้",
+    1
+   ],
+   [
+    "credibility checking",
+    "ความน่าเชื่อถือ|credib",
+    2
+   ],
+   [
+    "misinformation (ม.3)",
+    "ข่าวปลอม|fake news|misinformation|disinformation|ข่าวสารที่ผิด",
+    1
+   ],
+   [
+    "copyright and licences",
+    "ลิขสิทธิ์|copyright",
+    2
+   ],
+   [
+    "Creative Commons",
+    "Creative Commons",
+    1
+   ],
+   [
+    "Thai Computer Crime Act (ม.3)",
+    "พระราชบัญญัติว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์|Computer[- ]Related Crime Act|Computer Crime Act|พ\\.ร\\.บ\\. ?คอมพิวเตอร์",
+    1
+   ]
+  ],
+  "22_Technology_and_Engineering": [
+   [
+    "engineering design process",
+    "กระบวนการออกแบบเชิงวิศวกรรม|engineering design",
+    3
+   ],
+   [
+    "technology system (input-process-output)",
+    "ระบบทางเทคโนโลยี|input.{0,20}process|ตัวป้อน",
+    1
+   ],
+   [
+    "mechanisms",
+    "กลไก|mechanism|เฟือง|ลูกเบี้ยว",
+    2
+   ],
+   [
+    "electronics",
+    "อิเล็กทรอนิกส์|electronic",
+    2
+   ],
+   [
+    "sensors",
+    "เซนเซอร์|sensor",
+    1
+   ],
+   [
+    "microcontroller boards",
+    "micro:bit|KidBright|Arduino|ไมโครคอนโทรลเลอร์|microcontroller",
+    1
+   ],
+   [
+    "community or local problem",
+    "ชุมชน|ท้องถิ่น|community",
+    1
+   ],
+   [
+    "intellectual property (ม.3)",
+    "ทรัพย์สินทางปัญญา|intellectual property",
+    1
+   ],
+   [
+    "tool and workshop safety",
+    "ความปลอดภัย|safety",
+    2
+   ]
+  ],
+  "01_Engineering_Design_and_Technology_Projects": [
+   [
+    "engineering design process",
+    "กระบวนการออกแบบเชิงวิศวกรรม|engineering design",
+    3
+   ],
+   [
+    "CAD / design software",
+    "\\bCAD\\b|ซอฟต์แวร์ช่วยในการออกแบบ|design software",
+    1
+   ],
+   [
+    "prototype and testing",
+    "ต้นแบบ|prototype",
+    2
+   ],
+   [
+    "impact on people, society, economy, environment",
+    "ผลกระทบ|impact",
+    2
+   ],
+   [
+    "intellectual property",
+    "ทรัพย์สินทางปัญญา|intellectual property",
+    1
+   ],
+   [
+    "technology project (ม.5)",
+    "โครงงาน|project",
+    3
+   ],
+   [
+    "complex technology",
+    "ไมโครคอนโทรลเลอร์|microcontroller|IoT|sensor|เซนเซอร์|3D print",
+    1
+   ]
+  ],
+  "24_Elasticity_and_Fluid_Mechanics": [
+   [
+    "stress",
+    "ความเค้น|stress",
+    2
+   ],
+   [
+    "strain",
+    "ความเครียด|strain",
+    2
+   ],
+   [
+    "Young's modulus",
+    "มอดุลัสของยัง|Young'?s modulus",
+    2
+   ],
+   [
+    "gauge pressure",
+    "ความดันเกจ|gauge pressure",
+    1
+   ],
+   [
+    "absolute pressure",
+    "ความดันสัมบูรณ์|absolute pressure",
+    1
+   ],
+   [
+    "manometer / barometer",
+    "แมนอมิเตอร์|manometer|บารอมิเตอร์|barometer",
+    2
+   ],
+   [
+    "hydraulic press",
+    "ไฮดรอลิก|hydraulic",
+    1
+   ],
+   [
+    "buoyant force / Archimedes",
+    "แรงพยุง|buoyan|อาร์คิมีดิส|Archimedes",
+    2
+   ],
+   [
+    "surface tension",
+    "ความตึงผิว|surface tension",
+    1
+   ],
+   [
+    "viscosity",
+    "แรงหนืด|ความหนืด|viscos",
+    1
+   ],
+   [
+    "continuity equation",
+    "สมการความต่อเนื่อง|continuity",
+    1
+   ],
+   [
+    "Bernoulli equation",
+    "แบร์นูลลี|Bernoulli",
+    2
+   ],
+   [
+    "worked problems (### Type N headings)",
+    "^### Type",
+    5
+   ]
+  ],
+  "21_Lab_Skills_Safety_and_Problem_Solving": [
+   [
+    "lab safety rules",
+    "ความปลอดภัย|safety",
+    3
+   ],
+   [
+    "GHS hazard pictograms",
+    "\\bGHS\\b",
+    1
+   ],
+   [
+    "Safety Data Sheet",
+    "\\bSDS\\b|Safety Data Sheet|เอกสารข้อมูลความปลอดภัย",
+    1
+   ],
+   [
+    "chemical waste disposal",
+    "กำจัด|disposal|waste",
+    1
+   ],
+   [
+    "first aid",
+    "ปฐมพยาบาล|first aid",
+    1
+   ],
+   [
+    "glassware and measuring tools",
+    "บิวเรตต์|ปิเปตต์|burette|pipette|volumetric|ขวดกำหนดปริมาตร",
+    1
+   ],
+   [
+    "significant figures / uncertainty",
+    "เลขนัยสำคัญ|significant figure|ความไม่แน่นอน|uncertainty",
+    1
+   ],
+   [
+    "lab report",
+    "รายงานการทดลอง|lab report",
+    1
+   ],
+   [
+    "integrated problem solving (ม.6)",
+    "การแก้ปัญหา|problem[- ]solving",
+    2
+   ],
+   [
+    "engineering design link (ม.6)",
+    "ออกแบบเชิงวิศวกรรม|engineering design",
+    1
+   ]
+  ],
+  "11_Celestial_Sphere_and_Timekeeping": [
+   [
+    "celestial sphere",
+    "ทรงกลมฟ้า|celestial sphere",
+    3
+   ],
+   [
+    "celestial coordinates",
+    "ไรต์แอสเซนชัน|right ascension|เดคลิเนชัน|declination",
+    2
+   ],
+   [
+    "horizon coordinates",
+    "มุมเงย|altitude|มุมทิศ|azimuth",
+    2
+   ],
+   [
+    "meridian",
+    "เมริเดียน|meridian",
+    1
+   ],
+   [
+    "apparent solar time",
+    "เวลาสุริยคติปรากฏ|apparent solar time",
+    1
+   ],
+   [
+    "mean solar time",
+    "เวลาสุริยคติปานกลาง|mean solar time",
+    1
+   ],
+   [
+    "time zones",
+    "เขตเวลา|time zone",
+    1
+   ],
+   [
+    "parallax distance",
+    "แพรัลแลกซ์|parallax",
+    2
+   ],
+   [
+    "parsec",
+    "พาร์เซก|parsec",
+    1
+   ],
+   [
+    "elongation of planets",
+    "มุมห่าง|elongation",
+    1
+   ],
+   [
+    "star map / planisphere",
+    "แผนที่ดาว|star map|planisphere",
+    1
+   ],
+   [
+    "observing activity",
+    "สังเกตท้องฟ้า|stargazing|observ",
+    1
+   ]
+  ],
+  "12_Geologic_Resources_and_Maps": [
+   [
+    "petroleum formation",
+    "ปิโตรเลียม|petroleum",
+    3
+   ],
+   [
+    "coal",
+    "ถ่านหิน|coal",
+    2
+   ],
+   [
+    "exploration methods",
+    "สำรวจ|exploration|seismic|คลื่นไหวสะเทือน",
+    2
+   ],
+   [
+    "petroleum products",
+    "กลั่นลำดับส่วน|fractional distillation|ผลิตภัณฑ์",
+    1
+   ],
+   [
+    "Thai sources",
+    "อ่าวไทย|Gulf of Thailand|แม่เมาะ|Mae Moh",
+    1
+   ],
+   [
+    "topographic map",
+    "แผนที่ภูมิประเทศ|topographic",
+    2
+   ],
+   [
+    "contour lines",
+    "เส้นชั้นความสูง|contour",
+    2
+   ],
+   [
+    "geologic map",
+    "แผนที่ธรณีวิทยา|geologic(al)? map",
+    2
+   ],
+   [
+    "map scale",
+    "มาตราส่วน|scale",
+    1
+   ]
+  ],
+  "09_Diversity_of_Life": [
+   [
+    "origin of the first cells",
+    "เซลล์เริ่มแรก|first cell|origin of life",
+    1
+   ],
+   [
+    "Miller-Urey experiment",
+    "Miller|มิลเลอร์",
+    1
+   ],
+   [
+    "endosymbiosis",
+    "endosymbio|เอนโดซิมไบโอซิส",
+    1
+   ],
+   [
+    "dichotomous key",
+    "ไดโคโทมัสคีย์|dichotomous key",
+    2
+   ],
+   [
+    "scientific names",
+    "ชื่อวิทยาศาสตร์|binomial|scientific name",
+    1
+   ]
+  ],
+  "07_Ecosystems": [
+   [
+    "bioaccumulation",
+    "สะสมสารพิษ|bioaccumulat|biomagnif|ไบโอแมกนิฟิเคชัน",
+    2
+   ]
+  ],
+  "09_Matter_and_Properties": [
+   [
+    "polymers",
+    "พอลิเมอร์|polymer",
+    2
+   ],
+   [
+    "ceramics",
+    "เซรามิก|ceramic",
+    2
+   ],
+   [
+    "composites",
+    "วัสดุผสม|composite",
+    2
+   ]
+  ],
+  "13_Forces_and_Motion": [
+   [
+    "liquid pressure",
+    "ความดันของของเหลว|liquid pressure|pressure in liquids",
+    1
+   ],
+   [
+    "buoyancy",
+    "แรงพยุง|buoyan",
+    2
+   ],
+   [
+    "moment of a force",
+    "โมเมนต์|moment",
+    2
+   ],
+   [
+    "static and kinetic friction",
+    "แรงเสียดทานสถิต|static friction",
+    1
+   ]
+  ],
+  "16_Light": [
+   [
+    "umbra",
+    "เงามืด|umbra",
+    1
+   ],
+   [
+    "penumbra",
+    "เงามัว|penumbra",
+    1
+   ],
+   [
+    "illuminance",
+    "ความสว่าง|illuminance|\\blux\\b|ลักซ์",
+    2
+   ]
+  ],
+  "18_Electricity_and_Magnetism": [
+   [
+    "diode",
+    "ไดโอด|diode",
+    1
+   ],
+   [
+    "transistor",
+    "ทรานซิสเตอร์|transistor",
+    1
+   ],
+   [
+    "LED",
+    "\\bLED\\b|ไดโอดเปล่งแสง",
+    1
+   ],
+   [
+    "electrical energy cost",
+    "W\\s*=\\s*Pt|kWh|ค่าไฟฟ้า",
+    1
+   ]
+  ],
+  "20_Weather_and_Climate": [
+   [
+    "weather forecasting",
+    "พยากรณ์อากาศ|weather forecast",
+    2
+   ]
+  ],
+  "21_Solar_System_and_Astronomy": [
+   [
+    "star map",
+    "แผนที่ดาว|star map|planisphere",
+    1
+   ]
+  ],
+  "06_Weather_and_Climate": [
+   [
+    "weather map symbols",
+    "สัญลักษณ์ลมฟ้าอากาศ|weather symbol|station model",
+    1
+   ],
+   [
+    "weather map",
+    "แผนที่อากาศ|weather map",
+    2
+   ]
+  ]
+ }
+}

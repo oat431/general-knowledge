@@ -1,0 +1,73 @@
+# Content acceptance rules: note -> [(label, regex (case-insensitive, multiline), minimum hits)]
+RULES = {
+    '23_Algorithms_and_Programming': [
+        ('trial and error (ป.1)', r'ลองผิดลองถูก|trial[- ]and[- ]error', 1), ('unplugged activities', r'unplugged|ไม่ใช้คอมพิวเตอร์', 1),
+        ('algorithm', r'อัลกอริทึม|algorithm', 3), ('Scratch', r'\bScratch\b', 2), ('storyboard', r'storyboard', 1),
+        ('debugging', r'debug|ตรวจหาข้อผิดพลาด', 2), ('conditions', r'เงื่อนไข|condition', 1), ('loops', r'วนซ้ำ|\bloop', 1),
+        ('abstraction (ม.1)', r'แนวคิดเชิงนามธรรม|abstraction', 1), ('functions (ม.2)', r'ฟังก์ชัน|function', 1),
+        ('text-based programming', r'\bPython\b', 1), ('application project (ม.3)', r'แอปพลิเคชัน|application', 1)],
+    '24_Data_and_Information': [
+        ('data vs information', r'สารสนเทศ|information', 3), ('primary data (ม.1)', r'ข้อมูลปฐมภูมิ|primary data', 1),
+        ('files and folders', r'โฟลเดอร์|folder', 1), ('search skills', r'ค้นหา|search', 2), ('spreadsheet', r'สเปรดชีต|spreadsheet|ตารางทำงาน', 1),
+        ('charts and presenting data', r'แผนภูมิ|chart|infographic|อินโฟกราฟิก', 1),
+        ('computer system components (ม.2)', r'ระบบคอมพิวเตอร์|computer system|hardware|ฮาร์ดแวร์', 1),
+        ('communication networks (ม.2)', r'เครือข่าย|network|internet|อินเทอร์เน็ต', 2)],
+    '25_Digital_Safety_and_Media_Literacy': [
+        ('safe use agreements', r'ข้อตกลง|agreement|rules', 1), ('personal data / privacy', r'ข้อมูลส่วนตัว|privacy|ความเป็นส่วนตัว', 1),
+        ('passwords', r'รหัสผ่าน|password', 1), ('cyberbullying / reporting', r'กลั่นแกล้ง|cyberbully|แจ้งผู้', 1),
+        ('credibility checking', r'ความน่าเชื่อถือ|credib', 2), ('misinformation (ม.3)', r'ข่าวปลอม|fake news|misinformation|disinformation|ข่าวสารที่ผิด', 1),
+        ('copyright and licences', r'ลิขสิทธิ์|copyright', 2), ('Creative Commons', r'Creative Commons', 1),
+        ('Thai Computer Crime Act (ม.3)', r'พระราชบัญญัติว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์|Computer[- ]Related Crime Act|Computer Crime Act|พ\.ร\.บ\. ?คอมพิวเตอร์', 1)],
+    '22_Technology_and_Engineering': [
+        ('engineering design process', r'กระบวนการออกแบบเชิงวิศวกรรม|engineering design', 3),
+        ('technology system (input-process-output)', r'ระบบทางเทคโนโลยี|input.{0,20}process|ตัวป้อน', 1),
+        ('mechanisms', r'กลไก|mechanism|เฟือง|ลูกเบี้ยว', 2), ('electronics', r'อิเล็กทรอนิกส์|electronic', 2),
+        ('sensors', r'เซนเซอร์|sensor', 1), ('microcontroller boards', r'micro:bit|KidBright|Arduino|ไมโครคอนโทรลเลอร์|microcontroller', 1),
+        ('community or local problem', r'ชุมชน|ท้องถิ่น|community', 1), ('intellectual property (ม.3)', r'ทรัพย์สินทางปัญญา|intellectual property', 1),
+        ('tool and workshop safety', r'ความปลอดภัย|safety', 2)],
+    '01_Engineering_Design_and_Technology_Projects': [
+        ('engineering design process', r'กระบวนการออกแบบเชิงวิศวกรรม|engineering design', 3), ('CAD / design software', r'\bCAD\b|ซอฟต์แวร์ช่วยในการออกแบบ|design software', 1),
+        ('prototype and testing', r'ต้นแบบ|prototype', 2), ('impact on people, society, economy, environment', r'ผลกระทบ|impact', 2),
+        ('intellectual property', r'ทรัพย์สินทางปัญญา|intellectual property', 1), ('technology project (ม.5)', r'โครงงาน|project', 3),
+        ('complex technology', r'ไมโครคอนโทรลเลอร์|microcontroller|IoT|sensor|เซนเซอร์|3D print', 1)],
+    '24_Elasticity_and_Fluid_Mechanics': [
+        ('stress', r'ความเค้น|stress', 2), ('strain', r'ความเครียด|strain', 2), ("Young's modulus", r"มอดุลัสของยัง|Young'?s modulus", 2),
+        ('gauge pressure', r'ความดันเกจ|gauge pressure', 1), ('absolute pressure', r'ความดันสัมบูรณ์|absolute pressure', 1),
+        ('manometer / barometer', r'แมนอมิเตอร์|manometer|บารอมิเตอร์|barometer', 2), ('hydraulic press', r'ไฮดรอลิก|hydraulic', 1),
+        ('buoyant force / Archimedes', r'แรงพยุง|buoyan|อาร์คิมีดิส|Archimedes', 2), ('surface tension', r'ความตึงผิว|surface tension', 1),
+        ('viscosity', r'แรงหนืด|ความหนืด|viscos', 1), ('continuity equation', r'สมการความต่อเนื่อง|continuity', 1),
+        ('Bernoulli equation', r'แบร์นูลลี|Bernoulli', 2), ('worked problems (### Type N headings)', r'^### Type', 5)],
+    '21_Lab_Skills_Safety_and_Problem_Solving': [
+        ('lab safety rules', r'ความปลอดภัย|safety', 3), ('GHS hazard pictograms', r'\bGHS\b', 1), ('Safety Data Sheet', r'\bSDS\b|Safety Data Sheet|เอกสารข้อมูลความปลอดภัย', 1),
+        ('chemical waste disposal', r'กำจัด|disposal|waste', 1), ('first aid', r'ปฐมพยาบาล|first aid', 1),
+        ('glassware and measuring tools', r'บิวเรตต์|ปิเปตต์|burette|pipette|volumetric|ขวดกำหนดปริมาตร', 1),
+        ('significant figures / uncertainty', r'เลขนัยสำคัญ|significant figure|ความไม่แน่นอน|uncertainty', 1),
+        ('lab report', r'รายงานการทดลอง|lab report', 1), ('integrated problem solving (ม.6)', r'การแก้ปัญหา|problem[- ]solving', 2),
+        ('engineering design link (ม.6)', r'ออกแบบเชิงวิศวกรรม|engineering design', 1)],
+    '11_Celestial_Sphere_and_Timekeeping': [
+        ('celestial sphere', r'ทรงกลมฟ้า|celestial sphere', 3), ('celestial coordinates', r'ไรต์แอสเซนชัน|right ascension|เดคลิเนชัน|declination', 2),
+        ('horizon coordinates', r'มุมเงย|altitude|มุมทิศ|azimuth', 2), ('meridian', r'เมริเดียน|meridian', 1),
+        ('apparent solar time', r'เวลาสุริยคติปรากฏ|apparent solar time', 1), ('mean solar time', r'เวลาสุริยคติปานกลาง|mean solar time', 1),
+        ('time zones', r'เขตเวลา|time zone', 1), ('parallax distance', r'แพรัลแลกซ์|parallax', 2), ('parsec', r'พาร์เซก|parsec', 1),
+        ('elongation of planets', r'มุมห่าง|elongation', 1), ('star map / planisphere', r'แผนที่ดาว|star map|planisphere', 1),
+        ('observing activity', r'สังเกตท้องฟ้า|stargazing|observ', 1)],
+    '12_Geologic_Resources_and_Maps': [
+        ('petroleum formation', r'ปิโตรเลียม|petroleum', 3), ('coal', r'ถ่านหิน|coal', 2), ('exploration methods', r'สำรวจ|exploration|seismic|คลื่นไหวสะเทือน', 2),
+        ('petroleum products', r'กลั่นลำดับส่วน|fractional distillation|ผลิตภัณฑ์', 1), ('Thai sources', r'อ่าวไทย|Gulf of Thailand|แม่เมาะ|Mae Moh', 1),
+        ('topographic map', r'แผนที่ภูมิประเทศ|topographic', 2), ('contour lines', r'เส้นชั้นความสูง|contour', 2),
+        ('geologic map', r'แผนที่ธรณีวิทยา|geologic(al)? map', 2), ('map scale', r'มาตราส่วน|scale', 1)],
+    '09_Diversity_of_Life': [
+        ('origin of the first cells', r'เซลล์เริ่มแรก|first cell|origin of life', 1), ('Miller-Urey experiment', r'Miller|มิลเลอร์', 1),
+        ('endosymbiosis', r'endosymbio|เอนโดซิมไบโอซิส', 1), ('dichotomous key', r'ไดโคโทมัสคีย์|dichotomous key', 2),
+        ('scientific names', r'ชื่อวิทยาศาสตร์|binomial|scientific name', 1)],
+    '07_Ecosystems': [('bioaccumulation', r'สะสมสารพิษ|bioaccumulat|biomagnif|ไบโอแมกนิฟิเคชัน', 2)],
+    '09_Matter_and_Properties': [('polymers', r'พอลิเมอร์|polymer', 2), ('ceramics', r'เซรามิก|ceramic', 2), ('composites', r'วัสดุผสม|composite', 2)],
+    '13_Forces_and_Motion': [('liquid pressure', r'ความดันของของเหลว|liquid pressure|pressure in liquids', 1), ('buoyancy', r'แรงพยุง|buoyan', 2),
+                             ('moment of a force', r'โมเมนต์|moment', 2), ('static and kinetic friction', r'แรงเสียดทานสถิต|static friction', 1)],
+    '16_Light': [('umbra', r'เงามืด|umbra', 1), ('penumbra', r'เงามัว|penumbra', 1), ('illuminance', r'ความสว่าง|illuminance|\blux\b|ลักซ์', 2)],
+    '18_Electricity_and_Magnetism': [('diode', r'ไดโอด|diode', 1), ('transistor', r'ทรานซิสเตอร์|transistor', 1), ('LED', r'\bLED\b|ไดโอดเปล่งแสง', 1),
+                                     ('electrical energy cost', r'W\s*=\s*Pt|kWh|ค่าไฟฟ้า', 1)],
+    '20_Weather_and_Climate': [('weather forecasting', r'พยากรณ์อากาศ|weather forecast', 2)],
+    '21_Solar_System_and_Astronomy': [('star map', r'แผนที่ดาว|star map|planisphere', 1)],
+    '06_Weather_and_Climate': [('weather map symbols', r'สัญลักษณ์ลมฟ้าอากาศ|weather symbol|station model', 1), ('weather map', r'แผนที่อากาศ|weather map', 2)],
+}
