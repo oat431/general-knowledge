@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP01
 title: "Computing Science for ป.1–ม.3"
-status: ready
+status: submitted
 priority: P1
 closes: [F1, F2, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP01"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -380,7 +380,14 @@ The official content statements for each grade (they cover all three notes). Use
 
 ## 10 | Completion Report
 
-_(Implementer fills this in. Format: [[01_Science_Authoring_Spec]] §8.)_
+- **Owner:** edu-agent/WP01
+- **Date:** 2026-11-25
+- **Files created:** `Science/Fundamental/23_Algorithms_and_Programming.md`, `Science/Fundamental/24_Data_and_Information.md`, `Science/Fundamental/25_Digital_Safety_and_Media_Literacy.md`
+- **Files edited:** `Science/improvement plan/SCI-WP01_Computing_Science.md` (frontmatter status/owner and this report only)
+- **Checker:** `--wp SCI-WP01` -> PASS (35 pass, 0 warn, 0 fail)
+- **Mermaid parsed:** yes (5 blocks, mermaid 10.9 with jsdom, all OK)
+- **Hand-offs:** `Science - Overview` needs the ว4.2 ป.1-ม.3 rows and reverse-index rows for notes 23, 24, 25; `00_Fundamental Science - Overview` needs the three notes as concept areas 23-25; `README.md` Science note count rises from 22 to 25 (SCI-WP13 checks it).
+- **Open questions:** none. The brief's section 10 is the Completion Report (the task text said 13); the report is filled there.
 
 ## 11 | Audit Notes
 

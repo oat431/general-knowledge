@@ -7,38 +7,36 @@ tags:
   - ipst
 source: "IPST (สสวท.) Fundamental Science Curriculum, B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-26
+updated: 2026-11-25
 course_codes: ["ว211", "ว212", "ว213"]
+standards: ["ว1.2 ม.1/1-5"]
 ---
 
 # Cells: เซลล์
 
 > *"The cell is the basic unit of life."*
 
-This note covers cell structure, function, and the differences between plant and animal cells. Students learn about cell theory, organelles, and how cells carry out life processes from ม.1 through ม.3.
+This note covers cell structure, function, and the differences between plant and animal cells. Students learn about cell theory, organelles, and how cells carry out life processes in ม.1; cell division returns as a ม.3 topic in [[08_Heredity_and_Evolution]].
 
 ---
 
 ## 1 | Grade Band Breakdown
 
+> Grade placement follows the official 2560 indicators. A grade that is not listed has no indicators for this topic.
+
 ### ป.1–3 (Grades 1–3)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.1–3** | Not directly covered | Students observe living things at macroscopic level; basic awareness that living things are made of parts |
+_No indicators for this topic in ป.1–3; cells start at ม.1._
 
 ### ป.4–6 (Grades 4–6)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.4–6** | Introduction to cells | Basic awareness that living things are made of cells; observing cells with simple microscope (กล้องจุลทรรศน์); simple cell diagram |
+_No indicators for this topic in ป.4–6; cells start at ม.1._
 
 ### ม.1–3 (Grades 7–9)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ม.1** | Cell structure | Plant vs animal cell comparison; organelles and functions; cell membrane, nucleus, cytoplasm |
-| **ม.2** | Cell processes | Cell division (mitosis); diffusion and osmosis (การแพร่และออสโมซิส); photosynthesis and respiration at cellular level |
-| **ม.3** | Cell specialization | Tissues, organs, organ systems; stem cells; cell differentiation |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ม.1** | `ว1.2 ม.1/1-5` | Plant vs animal cell shape and structure; functions of cell wall, cell membrane, cytoplasm (ไซโทพลาซึม), nucleus, vacuole, mitochondria and chloroplast; the light microscope; shape and function; cells to tissues to organs to organ systems to organism; diffusion and osmosis | Comparing plant and animal cells; preparing and observing slides with a light microscope (กล้องจุลทรรศน์ใช้แสง); linking a cell's shape to its job; ordering the levels of organisation (การจัดระบบของสิ่งมีชีวิต); explaining diffusion and osmosis from evidence and everyday examples |
 
 ---
 
@@ -79,7 +77,7 @@ Three fundamental principles:
 
 ---
 
-## 4 | Plant Cell vs Animal Cell
+## 4 | Plant Cell vs Animal Cell · ม.1/1
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%
@@ -115,7 +113,7 @@ graph TD
 
 ---
 
-## 5 | Key Organelles and Functions
+## 5 | Key Organelles and Functions · ม.1/1
 
 | Organelle | Thai | Function | Analogy |
 |---|---|---|---|
@@ -130,11 +128,38 @@ graph TD
 | Vacuole | แวคิวโอล | Storage | Warehouse / โกดัง |
 | Cell wall | ผนังเซลล์ | Support & protection | Brick wall / กำแพงอิฐ |
 
+The ม.1 indicator names seven structures: cell wall, cell membrane, cytoplasm, nucleus, vacuole, mitochondria and chloroplast. Ribosome, endoplasmic reticulum and Golgi apparatus are extra detail here (enrichment); they are studied in upper secondary biology.
+
+### Shape and Function (รูปร่างกับหน้าที่) · ม.1/3
+
+A cell's shape follows its job.
+
+| Cell | Shape | Job |
+|---|---|---|
+| Nerve cell (เซลล์ประสาท) | Long, branched | Carries signals over long distances |
+| Red blood cell (เม็ดเลือดแดง) | Round, flattened, no nucleus | Fits through capillaries, carries oxygen |
+| Root hair cell (เซลล์ราก) | Long thin extension | Increases surface for absorbing water |
+| Palisade cell (เซลล์พาลิเซด) | Tall, packed with chloroplasts | Captures light for photosynthesis |
+| Sperm cell (เซลล์อสุจิ) | Head plus tail | Swims to the egg |
+
+### Using the Light Microscope (กล้องจุลทรรศน์ใช้แสง) · ม.1/2
+
+| Part | Thai | Job |
+|---|---|---|
+| Eyepiece | เลนส์ตา | The lens you look through, usually 10x |
+| Objective lenses | เลนส์ใกล้วัตถุ | 4x, 10x, 40x; multiply by the eyepiece |
+| Stage | แท่นวางสไลด์ | Holds the slide |
+| Coarse focus | ปุ่มปรับภาพหยาบ | Finds the image at low power |
+| Fine focus | ปุ่มปรับภาพละเอียด | Sharpens the image |
+| Diaphragm | ไดอะแฟรม | Controls light through the specimen |
+
+**Steps:** place the slide on the stage, start at the lowest objective, focus with the coarse knob while watching from the side, sharpen with the fine knob, then raise the magnification. Draw what you see and label the parts: the drawing is the evidence the indicator asks for.
+
 ---
 
 ## 6 | Important Processes
 
-### 6.1 Photosynthesis (การสังเคราะห์ด้วยแสง)
+### 6.1 Photosynthesis · ม.1 (enrichment)
 
 $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{light}} \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2$$
 
@@ -142,7 +167,7 @@ $$6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{\text{light}} \text{C}_6\text{
 **Requirements:** Light, water, carbon dioxide
 **Products:** Glucose, oxygen
 
-### 6.2 Cellular Respiration (การหายใจระดับเซลล์)
+### 6.2 Cellular Respiration · ม.1 (enrichment)
 
 $$\text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \rightarrow 6\text{CO}_2 + 6\text{H}_2\text{O} + \text{ATP (energy)}$$
 
@@ -150,7 +175,7 @@ $$\text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \rightarrow 6\text{CO}_2 + 6\t
 **Requirements:** Glucose, oxygen
 **Products:** Carbon dioxide, water, ATP energy
 
-### 6.3 Diffusion and Osmosis
+### 6.3 Diffusion and Osmosis · ม.1/5
 
 | Process | Definition | Example |
 |---|---|---|
@@ -160,6 +185,8 @@ $$\text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \rightarrow 6\text{CO}_2 + 6\t
 ---
 
 ## 7 | Cell Division
+
+_(enrichment here: mitosis and meiosis are assessed at ม.3 in [[08_Heredity_and_Evolution]], ว1.3 ม.3/4)_
 
 ### Mitosis (ไมโทซิส): Somatic Cell Division
 
@@ -179,14 +206,14 @@ graph LR
 
 ---
 
-## 8 | Levels of Organization
+## 8 | Levels of Organization · ม.1/4
 
-```
-เซลล์ (Cell)
-  → เนื้อเยื่อ (Tissue)
-    → อวัยวะ (Organ)
-      → ระบบอวัยวะ (Organ system)
-        → สิ่งมีชีวิต (Organism)
+```mermaid
+flowchart TD
+    A["เซลล์ / Cell"] --> B["เนื้อเยื่อ / Tissue"]
+    B --> C["อวัยวะ / Organ"]
+    C --> D["ระบบอวัยวะ / Organ system"]
+    D --> E["สิ่งมีชีวิต / Organism"]
 ```
 
 ---

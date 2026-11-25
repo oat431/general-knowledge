@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP08
 title: "Fundamental realignment: Life Science (02–08)"
-status: ready
+status: submitted
 priority: P1
 closes: [F14, F10, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP08"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -250,7 +250,27 @@ _No content rules beyond the global gates._
 
 ## 13 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP08
+- **Date:** 2026-11-25
+- **Files created:** none
+- **Files edited:**
+  - `Science/Fundamental/02_Living_Things.md`
+  - `Science/Fundamental/03_Cells.md`
+  - `Science/Fundamental/04_Human_Body_Systems.md`
+  - `Science/Fundamental/05_Plants.md`
+  - `Science/Fundamental/06_Animals.md`
+  - `Science/Fundamental/07_Ecosystems.md`
+  - `Science/Fundamental/08_Heredity_and_Evolution.md`
+- **Checker:** `--wp SCI-WP08` → PASS (15 pass, 0 warn, 0 fail)
+- **Mermaid parsed:** yes (26 blocks, `mermaid.parse()` under Node 24 + jsdom, 0 failures)
+- **Hand-offs:**
+  - None required. If SCI-WP13 builds a topic index, `ว1.2 ม.1/1-5` homes to `03_Cells` and `ว1.3 ม.3/4` to `08_Heredity_and_Evolution`; `03_Cells` already cross-links 08 for cell division.
+  - `06_Animals` now carries the only ป.3 animal indicators, and its ป.4–6 band points readers to `02_Living_Things`, which holds animal grouping (`ว1.3 ป.4/3-4`). No change to other notes is needed.
+- **Open questions:**
+  - `08_Heredity_and_Evolution`: the brief's ม.3 range `/1-/8` does not include evolution, yet the note is titled Heredity and Evolution. Evolution is kept as a labelled (enrichment) section; a rename was avoided per spec §6 (do not rename notes). The auditor may prefer to split evolution into an Advance note.
+  - `04_Human_Body_Systems`: `ว1.2 ม.2/1-17` covers respiratory, excretory, circulatory, nervous and reproductive systems but not skeletal/muscular or immune; skeletal/muscular stays as (enrichment), and the immune term stays in the terminology table only.
+  - `07_Ecosystems`: `ว1.1 ป.5/2` (organism relationships) and `ว1.1 ม.3/2` (relationship patterns) overlap; the symbiosis section is tagged with both codes rather than duplicated.
+  - `05_Plants`: `ว1.2 ม.1/14-15` (mineral nutrients, fertiliser choice) and `/16-18` (propagation, tissue culture) had no content in the old note; short sections were added, which is why that note grew by about 3 KB.
 
 ## 14 | Audit Notes
 

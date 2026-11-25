@@ -7,42 +7,40 @@ tags:
   - ipst
 source: "IPST (สสวท.) Fundamental Science Curriculum, B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-26
+updated: 2026-11-25
 course_codes: ["ว111", "ว112", "ว113", "ว211", "ว212", "ว213"]
+standards: ["ว1.2 ป.1/1-2", "ว1.2 ป.6/1-5", "ว1.2 ม.2/1-17"]
 ---
 
 # Human Body Systems: ระบบต่างๆ ของร่างกาย
 
 > *"The human body is the best picture of the human soul."* (Ludwig Wittgenstein)
 
-This note covers the major organ systems of the human body, their structures, functions, and how they work together to maintain life. Students progress from basic body parts to understanding complex system interactions.
+This note covers the major organ systems of the human body, their structures, functions, and how they work together to maintain life. A child names body parts and how they move together in ป.1, studies nutrients and the digestive system in ป.6, and works through the respiratory, excretory, circulatory, nervous and reproductive systems in ม.2.
 
 ---
 
 ## 1 | Grade Band Breakdown
 
+> Grade placement follows the official 2560 indicators. A grade that is not listed has no indicators for this topic.
+
 ### ป.1–3 (Grades 1–3)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.1** | Body parts | Naming major body parts; five senses (ประสาทสัมผัสทั้งห้า): sight, hearing, touch, taste, smell |
-| **ป.2** | External features | Observing external body features; hygiene (สุขอนามัย); keeping body clean and healthy |
-| **ป.3** | Basic body functions | Eating and digestion basics; breathing; exercise and health (การออกกำลังกาย) |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ป.1** | `ว1.2 ป.1/1-2` | Parts of the human body, and of animals and plants: names, features and jobs; how body parts work together in activities (การทำกิจกรรม); caring for the body correctly, safely and cleanly | Naming and describing parts from data the child collects; showing how parts cooperate when running, eating or writing; explaining how to keep each part safe and clean |
 
 ### ป.4–6 (Grades 4–6)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.4** | Skeletal & muscular | Bones and muscles (กระดูกและกล้ามเนื้อ); body movement; posture |
-| **ป.5** | Digestive & respiratory | Food digestion path; breathing process; nutrition (โภชนาการ); food groups |
-| **ป.6** | Circulatory & excretory | Heart and blood (หัวใจและเลือด); blood vessels; kidneys and waste removal; health practices |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ป.6** | `ว1.2 ป.6/1-5` | Nutrients in the food the child eats and what each type does; a complete diet in the right proportion for sex and age, plus food safety; the digestive system and its organs; digestion and absorption; care of the digestive organs | Identifying nutrients (สารอาหาร) in a day's meals; planning a suitable plate; building a digestive-system model (แบบจำลองระบบย่อยอาหาร); describing what happens to food from mouth to intestine; listing habits that keep the system healthy |
 
 ### ม.1–3 (Grades 7–9)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ม.1** | Major systems | Digestive, respiratory, circulatory, excretory: detailed structure and function |
-| **ม.2** | Nervous & endocrine | Brain and nerves (สมองและประสาท); hormones; senses; reflexes |
-| **ม.3** | Immune & reproductive | Immune system (ระบบภูมิคุ้มกัน); diseases; reproduction; system integration |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ม.2** | `ว1.2 ม.2/1-17` | Respiratory system: organs, breathing mechanism, gas exchange, care. Excretory system: kidneys and waste removal, care. Circulatory system: heart, blood vessels, blood, circulation, heart-rate experiment, care. Nervous system: brain and spinal cord, protection. Reproductive system: male and female organs, sex hormones and puberty, ovulation to birth, contraception, avoiding early pregnancy | Naming organs and their jobs (อวัยวะ); building and using models (แบบจำลอง); designing a heart-rate experiment (อัตราการเต้นของหัวใจ); explaining puberty changes and menstrual cycles; choosing a suitable contraceptive in a given situation |
 
 ---
 
@@ -76,7 +74,20 @@ This note covers the major organ systems of the human body, their structures, fu
 
 ## 3 | Major Body Systems
 
-### 3.1 Digestive System (ระบบย่อยอาหาร)
+### 3.1 Nutrients and a Balanced Diet (สารอาหาร) · ป.6/1-3
+
+| Nutrient | Thai | Job in the body | Thai food source |
+|---|---|---|---|
+| Carbohydrate | คาร์โบไฮเดรต | Main energy supply | ข้าว, ก๋วยเตี๋ยว, มันสำปะหลัง |
+| Protein | โปรตีน | Growth and repair of tissue | ปลา, ไข่, เต้าหู้, ถั่ว |
+| Fat | ไขมัน | Stored energy, carries vitamins | น้ำมันพืช, ถั่ว, ปลาทู |
+| Vitamin | วิตามิน | Regulates body processes | ผัก, ผลไม้ |
+| Mineral | เกลือแร่ | Bones, blood, nerve signals | นม, ปลาเล็กปลาน้อย |
+| Water | น้ำ | Transport, cooling, digestion | น้ำดื่ม |
+
+A complete plate mixes all six in a proportion that fits sex and age: rice for energy, fish or egg for protein, vegetables and fruit for vitamins and minerals, and clean water. Food safety belongs here too: cooked food, clean hands, safe water, and no food past its date.
+
+### 3.2 Digestive System (ระบบย่อยอาหาร) · ป.6/4-5
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%
@@ -105,7 +116,7 @@ graph TD
 | Liver | ตับ | Produces bile, detoxifies |
 | Pancreas | ตับอ่อน | Produces digestive enzymes |
 
-### 3.2 Respiratory System (ระบบหายใจ)
+### 3.3 Respiratory System (ระบบหายใจ) · ม.2/1-3
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%
@@ -121,7 +132,7 @@ graph TD
 
 **Gas Exchange:** O₂ diffuses from alveoli → blood; CO₂ diffuses from blood → alveoli
 
-### 3.3 Circulatory System (ระบบไหลเวียนเลือด)
+### 3.4 Circulatory System (ระบบไหลเวียนเลือด) · ม.2/6-9
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%
@@ -147,7 +158,7 @@ graph TD
 - **Platelets (เกล็ดเลือด):** Blood clotting
 - **Plasma (พลาสมา):** Liquid part, transports nutrients
 
-### 3.4 Nervous System (ระบบประสาท)
+### 3.5 Nervous System (ระบบประสาท) · ม.2/10-11
 
 | Component | Thai | Function |
 |---|---|---|
@@ -158,7 +169,7 @@ graph TD
 
 **Reflex arc:** Stimulus → Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector
 
-### 3.5 Skeletal & Muscular Systems
+### 3.6 Skeletal & Muscular Systems (enrichment)
 
 **Skeletal functions (หน้าที่ของโครงกระดูก):**
 1. Support (ค้ำจุน)
@@ -171,6 +182,41 @@ graph TD
 - **Smooth (กล้ามเนื้อเรียบ):** Involuntary, in organs
 - **Cardiac (กล้ามเนื้อหัวใจ):** Involuntary, heart only
 
+### 3.7 Excretory System (ระบบขับถ่าย) · ม.2/4-5
+
+| Organ | Thai | Job |
+|---|---|---|
+| Kidney | ไต | Filters blood, removes urea and excess water and salt |
+| Ureter | ท่อไต | Carries urine from kidney to bladder |
+| Bladder | กระเพาะปัสสาวะ | Stores urine |
+| Urethra | ท่อปัสสาวะ | Releases urine from the body |
+
+The kidneys are the focus of the ม.2 indicators: they clean the blood and keep water and salt in balance. Care means drinking enough water, not holding urine for long periods, eating less salty food, and treating kidney disease early.
+
+### 3.8 Reproductive System and Puberty (ระบบสืบพันธุ์) · ม.2/12-17
+
+| Sex | Organ | Thai | Job |
+|---|---|---|---|
+| Male | Testis | อัณฑะ | Makes sperm and testosterone |
+| Male | Sperm duct | ท่อนำอสุจิ | Carries sperm |
+| Female | Ovary | รังไข่ | Releases eggs, makes oestrogen and progesterone |
+| Female | Oviduct | ท่อนำไข่ | Site of fertilisation |
+| Female | Uterus | มดลูก | Nurtures the embryo and fetus |
+| Female | Vagina | ช่องคลอด | Birth canal |
+
+**Hormones and puberty:** testosterone (เทสโทสเทอโรน) in males and oestrogen (เอสโทรเจน) with progesterone (โพรเจสเทอโรน) in females drive the changes of puberty: a growth spurt, body hair, a deeper voice in males, breast development, and the start of menstruation in females. The same hormones control the monthly cycle.
+
+**From ovulation to birth:** an egg is released (การตกไข่); if it is not fertilised the lining of the uterus is shed (ประจำเดือน); if sperm meet the egg, fertilisation (การปฏิสนธิ) forms a zygote (ไซโกต), which develops into an embryo, then a fetus, and is born about nine months later.
+
+| Contraceptive | Thai | How it works |
+|---|---|---|
+| Condom | ถุงยางอนามัย | Barrier; also lowers the risk of sexually transmitted infection |
+| Combined pill | ยาเม็ดคุมกำเนิด | Hormones stop ovulation |
+| Intrauterine device | ห่วงอนามัย | Device in the uterus prevents implantation |
+| Injection | ยาฉีดคุมกำเนิด | Hormone injection every few months |
+
+Choosing a method depends on the situation: a condom is the only one that also protects against infection. The indicators also ask for awareness of early pregnancy (การตั้งครรภ์ก่อนวัยอันควร), so the note names the risks to the mother's body, schooling and family, and the value of delaying pregnancy until the body and the situation are ready.
+
 ---
 
 ## 4 | Key Formulas
@@ -179,7 +225,7 @@ graph TD
 
 $$\text{Maximum heart rate} = 220 - \text{age (years)}$$
 
-$$\text{Target heart rate zone} = 50\%–85\% \text{ of max heart rate}$$
+$$\text{Target heart rate zone} = 50\% \text{ to } 85\% \text{ of max heart rate}$$
 
 ### Blood Pressure
 
@@ -187,9 +233,11 @@ $$\text{Blood pressure} = \frac{\text{Systolic}}{\text{Diastolic}} \text{ mmHg}$
 
 Normal: 120/80 mmHg
 
+**Heart-rate experiment · ม.2/8:** count the pulse at the wrist for 15 seconds and multiply by 4, first at rest, then right after 20 squats, then after two minutes of rest. Repeat three times, average the results, and plot resting vs after-exercise rate. The design (fair test, same person, same timing) is what the indicator asks for.
+
 ---
 
-## 5 | System Integration
+## 5 | System Integration (enrichment)
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%

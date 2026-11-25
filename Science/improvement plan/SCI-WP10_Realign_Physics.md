@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP10
 title: "Fundamental realignment: Physics (13–18)"
-status: ready
+status: submitted
 priority: P1
 closes: [F14, F10, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP10"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -249,10 +249,17 @@ standards: ["ว2.2 ป.3/3-4", "ว2.2 ป.6/1", "ว2.3 ป.3/2-3", "ว2.3 �
 
 ---
 
-## 12 | Completion Report
+## 13 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP10
+- **Date:** 2026-11-25
+- **Files created:** none
+- **Files edited:** `Science/Fundamental/13_Forces_and_Motion.md`, `Science/Fundamental/14_Energy.md`, `Science/Fundamental/15_Heat_and_Temperature.md`, `Science/Fundamental/16_Light.md`, `Science/Fundamental/17_Sound.md`, `Science/Fundamental/18_Electricity_and_Magnetism.md`
+- **Checker:** `--wp SCI-WP10` → `=== SCI-WP10: PASS (23 pass, 0 warn, 0 fail)`
+- **Mermaid parsed:** yes (13 blocks, `mermaid.parse` from mermaid 11 with jsdom, Node 24)
+- **Hand-offs:** none. Cross-links added or kept only to existing notes. The simple-machines table now lives in [[14_Energy]] (where `ว2.3 ม.2/2-3` places it); [[13_Forces_and_Motion]] keeps a one-line pointer instead of a duplicate table.
+- **Open questions:** Newton's laws and momentum remain in [[13_Forces_and_Motion]] as enrichment because the 2560 primary indicators for ป.3–ม.2 do not name them; they are likely ม.4 Physics content. Simple machines are treated as a ม.2 topic homed in [[14_Energy]] per `ว2.3 ม.2/2-3`, so 13's old ป.6 row was removed.
 
-## 13 | Audit Notes
+## 14 | Audit Notes
 
 _(Auditor only.)_

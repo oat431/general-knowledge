@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP11
 title: "Fundamental realignment: Earth, Space and Process Skills (01, 19–21)"
-status: ready
+status: submitted
 priority: P1
 closes: [F14, F10, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP11"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -177,7 +177,19 @@ standards: ["ว3.1 ป.1/1-2", "ว3.1 ป.3/1-3", "ว3.1 ป.4/1-3", "ว3.1 
 
 ## 10 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP11
+- **Date:** 2026-11-25
+- **Files created:** none
+- **Files edited:** `Science/Fundamental/01_Scientific_Method.md`, `Science/Fundamental/19_Rocks_Minerals_Soil.md`, `Science/Fundamental/20_Weather_and_Climate.md`, `Science/Fundamental/21_Solar_System_and_Astronomy.md`
+- **Checker:** `--wp SCI-WP11` → PASS (9 pass, 0 warn, 0 fail)
+- **Mermaid parsed:** yes (11 blocks, `mermaid.parse()` on Node 24 with mermaid + jsdom, 11/11 OK)
+- **Hand-offs:** `Science/Advance/Earth Science/09_Solar_System_and_Astronomy.md` still labels its coverage `ม.4-ม.5 (ว341, elective)` although audit §8.2 places Earth Science 09 at ม.6. 21 cites `ว3.1 ม.6/4-7` in prose only and adds no wikilink to that note until its section 1 is rebuilt (SCI-WP13). No other note needs a change for this WP: 19, 20 and 21 link only to notes that already exist.
+- **Open questions:**
+  - 01 homes no indicators, so section 1 is kept as a 3-column process-skill summary (Grade | Scope | Key Skills) with an explicit `standards: []` note, rather than a 4-column table with an empty Indicators column. If the auditor prefers the 4-column shape with "cross-cutting" in the Indicators cell, it is one word per row.
+  - 19, 20 and 21 grew (19: 9.6 to 17.4 KB; 20: 8.6 to 20.2 KB; 21: 10.7 to 20.6 KB). No original section or paragraph was deleted; the growth is content for indicators that had no body text at all (19: fossils, geohazards, Earth's interior, soil measurement; 20: air and wind, water sources, storms, forecasting; 21: the day sky, the star map, gravity, tides). If the length ratio is treated as a hard gate, the sections labelled (enrichment) are the ones to trim first.
+  - Enrichment labelling: 19 §4 (Mohs and identification tests) and §8's magnetic-field sentence, 20 §11 to §12 (climate factors, instruments), 21 §9 to §11 (star life cycle, distances, galaxies). The 21 material is core ม.6 (`ว3.1 ม.6/4-7`), not outside the curriculum.
+  - Thin-topic patches: 20 §9 "Weather Forecasting" (ว3.2 ม.1/4-5: TMD data and models, reading a forecast, making and checking a simple forecast, why it matters) and 21 §6 "Using a Star Map" (ว3.1 ป.5/2: planisphere use, tracing a constellation's yearly path, planets against stars).
+  - One ASCII block (19 §5.3 soil profile) was converted to a quoted-label `flowchart TD`; the existing `graph` diagrams were left as they were.
 
 ## 11 | Audit Notes
 

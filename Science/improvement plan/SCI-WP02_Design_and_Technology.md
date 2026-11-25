@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP02
 title: "Design and Technology (ม.1–ม.5)"
-status: ready
+status: submitted
 priority: P1
 closes: [F3, F4, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP02"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -211,7 +211,14 @@ standards: ["ว4.1 ม.4/1-5", "ว4.1 ม.5/1"]
 
 ## 9 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP02
+- **Date:** 2026-11-25
+- **Files created:** `Science/Advance/Design and Technology/01_Engineering_Design_and_Technology_Projects.md`
+- **Files edited:** `Science/Fundamental/22_Technology_and_Engineering.md`
+- **Checker:** `--wp SCI-WP02` → `=== SCI-WP02: PASS (19 pass, 0 warn, 0 fail)` (exit code 0)
+- **Mermaid parsed:** yes (mermaid 11 with jsdom: 3 blocks in note 22, 1 block in the new note, all parsed)
+- **Hand-offs:** SCI-WP13 to create `body-of-knowledge/Science/06_Design and Technology - Overview.md` and list it under the Science map's children. `body-of-knowledge/Science/Science - Overview.md`: the ว4.1 table covers only ม.1 to ม.3 and links only [[22_Technology_and_Engineering]]; add ม.4 (5 indicators) and ม.5 (1 indicator) rows linked to `01_Engineering_Design_and_Technology_Projects`, and add the new note to the notes index.
+- **Open questions:** ว4.1 has no outcome cells in the baseline, so the new note keeps `course_codes: []` and no `outcomes` field, as the brief requires; its "Official outcomes" line states this. Note 22 grew from 10.5 KB to about 34 KB because the brief requires five new sections and the existing primary enrichment was kept rather than deleted; the auditor may want to confirm that this length is acceptable for an edited Fundamental note.
 
 ## 10 | Audit Notes
 

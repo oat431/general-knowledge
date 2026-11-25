@@ -7,42 +7,36 @@ tags:
   - ipst
 source: "IPST (สสวท.) Fundamental Science Curriculum, B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-26
+updated: 2026-11-25
 course_codes: ["ว111", "ว112", "ว113", "ว121", "ว122", "ว123", "ว211", "ว212", "ว213"]
+standards: ["ว1.2 ป.3/1-4"]
 ---
 
 # Animals: สัตว์
 
 > *"The greatness of a nation and its moral progress can be judged by the way its animals are treated."* (Mahatma Gandhi)
 
-This note covers animal classification, body structures, behaviors, and adaptations. Students progress from recognizing familiar animals to understanding complex classification systems and ecological roles.
+This note covers what animals need, how their life cycles work, and how they are grouped. At ป.3 the child describes what humans and animals need to live and grow, compares animal life cycles, and learns to value animal life. The classification, adaptation and conservation sections go beyond the indicators and are marked (enrichment).
 
 ---
 
 ## 1 | Grade Band Breakdown
 
+> Grade placement follows the official 2560 indicators. A grade that is not listed has no indicators for this topic.
+
 ### ป.1–3 (Grades 1–3)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.1** | Familiar animals | Naming common animals; identifying where they live (บ้านของสัตว์); animal sounds |
-| **ป.2** | Animal features | Body coverings: fur, feathers, scales, skin (ขน ขนนก เกล็ด ผิวหนัง); movement types |
-| **ป.3** | Animal groups | Vertebrates vs invertebrates; grouping by features (มีปีก ว่ายน้ำ เดิน 4 ขา) |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ป.3** | `ว1.2 ป.3/1-4` | What humans and animals need in order to live and grow (อาหาร น้ำ อากาศ); caring for yourself and for animals; the life cycle of animals and how some life cycles differ; valuing animal life | Describing needs from data the child collects; building a life-cycle model (แบบจำลองวัฏจักรชีวิตของสัตว์); comparing the life cycles of two animals; explaining why a life cycle should not be disturbed |
 
 ### ป.4–6 (Grades 4–6)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.4** | Vertebrate groups | Fish, amphibians, reptiles, birds, mammals: characteristics and examples |
-| **ป.5** | Invertebrate groups | Insects, spiders, worms, mollusks, crustaceans; insect body parts |
-| **ป.6** | Animal life cycles | Metamorphosis (การเปลี่ยนแปลงรูปร่าง); egg-laying vs live birth; animal behavior |
+_No indicators for this topic in ป.4–6; grouping animals continues in [[02_Living_Things]] at ป.4._
 
 ### ม.1–3 (Grades 7–9)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ม.1** | Classification | Taxonomic classification; phyla of invertebrates; comparison across groups |
-| **ม.2** | Adaptation | Structural and behavioral adaptations; camouflage (อำพราง); mimicry |
-| **ม.3** | Ecology | Animal roles in ecosystems; endangered species of Thailand; conservation |
+_No indicators for this topic in ม.1–3; the animal topic is assessed at ป.3._
 
 ---
 
@@ -67,7 +61,7 @@ This note covers animal classification, body structures, behaviors, and adaptati
 | การเลียนแบบ | Mimicry | Resembling another species |
 | การอพยพ | Migration | Seasonal movement |
 | การจำศีล | Hibernation | Winter dormancy |
-| สัตว์เลือดอ้าง | Cold-blooded (ectotherm) | Body temp follows environment |
+| สัตว์เลือดเย็น | Cold-blooded (ectotherm) | Body temp follows environment |
 | สัตว์เลือดอุ่น | Warm-blooded (endotherm) | Constant body temperature |
 | กระดูกสันหลัง | Backbone/Spine | Series of vertebrae |
 | เหงือก | Gills | Breathing organs in fish |
@@ -75,7 +69,9 @@ This note covers animal classification, body structures, behaviors, and adaptati
 
 ---
 
-## 3 | Animal Classification
+## 3 | Animal Classification (enrichment)
+
+Classification is assessed at ป.4 in [[02_Living_Things]]. The tables below go further than that indicator and are here for reference.
 
 ### 3.1 Vertebrate Groups
 
@@ -120,9 +116,20 @@ graph TD
 
 ---
 
-## 4 | Metamorphosis (การเปลี่ยนแปลงรูปร่าง)
+## 4 | Needs and Life Cycles (วัฏจักรชีวิต) · ป.3
 
-### 4.1 Complete Metamorphosis (การเปลี่ยนแปลงสมบูรณ์)
+### 4.1 What Animals and Humans Need · ป.3/1-2
+
+| Need | Thai | What happens without it |
+|---|---|---|
+| Food | อาหาร | No energy and no growth |
+| Water | น้ำ | Cells dry out, the body cannot cool itself |
+| Air | อากาศ | Cells cannot release energy from food |
+| Shelter | ที่อยู่อาศัย | Heat, rain and predators harm the animal |
+
+Caring for an animal means clean water, suitable food, enough space, shade, and a vet when it is sick. The same list applies to the child's own body, which is what `ป.3/2` asks for.
+
+### 4.2 Complete Metamorphosis (การเปลี่ยนแปลงสมบูรณ์)
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%
@@ -134,7 +141,7 @@ graph LR
 
 **Examples:** Butterfly (ผีเสื้อ), beetle (ด้วง), mosquito (ยุง)
 
-### 4.2 Incomplete Metamorphosis (การเปลี่ยนแปลงไม่สมบูรณ์)
+### 4.3 Incomplete Metamorphosis (การเปลี่ยนแปลงไม่สมบูรณ์)
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%
@@ -145,9 +152,23 @@ graph LR
 
 **Examples:** Cockroach (แมลงสาบ), dragonfly (แมลงปอ), grasshopper (ตั๊กแตน)
 
+### 4.4 Comparing Life Cycles · ป.3/3
+
+| Animal | Stages | Young looks like adult? | Where the eggs are laid |
+|---|---|---|---|
+| Butterfly (ผีเสื้อ) | Egg, larva, pupa, adult | No (complete metamorphosis) | On a host leaf |
+| Grasshopper (ตั๊กแตน) | Egg, nymph, adult | Yes, smaller and wingless (incomplete) | In soil |
+| Frog (กบ) | Egg, tadpole, froglet, adult | No, tadpole has gills and a tail | In water |
+| Chicken (ไก่) | Egg, chick, adult | Yes, chick is a small chicken | In a nest |
+| Human (มนุษย์) | Zygote, embryo, fetus, baby, adult | Yes, grows and matures | Not laid: the embryo develops inside the mother |
+
+A life-cycle model can be a circle of cards or a clay sequence. Comparing two rows is what the indicator asks for: the number of stages, whether the young looks like the adult, and where the eggs are laid.
+
 ---
 
-## 5 | Adaptations (การปรับตัว)
+## 5 | Adaptations · การปรับตัว (enrichment)
+
+Adaptation is assessed at ป.5 in [[07_Ecosystems]]; the tables below collect examples for reference.
 
 ### 5.1 Structural Adaptations
 
@@ -171,7 +192,7 @@ graph LR
 
 ---
 
-## 6 | Thai Wildlife
+## 6 | Thai Wildlife (enrichment)
 
 | Animal | Thai | Status | Habitat |
 |---|---|---|---|

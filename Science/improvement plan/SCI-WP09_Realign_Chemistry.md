@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP09
 title: "Fundamental realignment: Chemistry (09–12)"
-status: ready
+status: submitted
 priority: P1
 closes: [F14, F10, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP09"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -165,7 +165,24 @@ _No content rules beyond the global gates._
 
 ## 10 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP09
+- **Date:** 2026-11-25
+- **Files created:** none
+- **Files edited:**
+  - `Science/Fundamental/09_Matter_and_Properties.md` (section 1 rebuilt with all 10 ranges across 9 grades; new section 7 "Materials: Polymers, Ceramics and Composites" with the ม.3/1-2 patch; separation table now labelled ป.6 vs ม.2; older grade claims in sections 3-6 corrected; enrichment labelled)
+  - `Science/Fundamental/10_Atoms_Elements_and_Compounds.md` (section 1 rebuilt for ม.1 only, with the one-line no-indicator notes for ป.1-3, ป.4-6 and the ม.2/ม.3 line; new section 5 on metals, non-metals, metalloids, radioactive elements and safe use; periodic table and bonding moved to enrichment)
+  - `Science/Fundamental/11_Chemical_Reactions.md` (section 1 rebuilt for ป.5 and ม.3; new section 3 on rearrangement and word equations, section 5 on conservation of mass with evidence, section 9 on benefits, harms and design; reaction types, balancing and rate labelled enrichment)
+  - `Science/Fundamental/12_Acids_Bases_and_Salts.md` (section 1 rebuilt for ม.3 only; the seven indicator reactions now each have a section and a word equation: acid + metal, acid + base, base + metal, rusting, combustion, acid rain, photosynthesis; pH and property lists labelled enrichment; the CJK characters in the old pH sketch removed and replaced by a mermaid scale)
+  - `Science/improvement plan/SCI-WP09_Realign_Chemistry.md` (this report, frontmatter status/owner)
+- **Checker:** `--wp SCI-WP09` → `=== SCI-WP09: PASS (11 pass, 0 warn, 0 fail)`, exit code 0
+- **Mermaid parsed:** yes (mermaid 11 + jsdom, `mermaid.parse()` on all 9 blocks in the four notes: 9/9 OK)
+- **Hand-offs:**
+  - `body-of-knowledge/02_Chemistry - Overview.md` (owned by SCI-WP13) can now link the four notes by grade band, since their section 1 is authoritative.
+  - Note 10 marks ionic/covalent bonding as enrichment and points to the ม.4 course; whichever WP owns the ม.4 bonding note should link back to [[10_Atoms_Elements_and_Compounds]].
+- **Open questions:**
+  - The 2560 indicators do not name the pH scale, litmus/indicator tests, the periodic table groups, reaction-rate factors or reaction types. They are kept as labelled "(enrichment)" rather than deleted, per the brief's "no content deleted" rule.
+  - `updated: 2026-11-25` was added to all four notes; `created` was left unchanged.
+  - The `course_codes` on notes 10-12 still list the ม.1 codes (ว211, ว212, ว213) although those topics are now placed at ม.3 only; the spec §2 template gives every Fundamental note the full six-code list and the brief supplied no replacement, so they were left as they were. A follow-up could align the codes with the new grade placement.
 
 ## 11 | Audit Notes
 

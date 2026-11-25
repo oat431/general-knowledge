@@ -7,7 +7,9 @@ tags:
   - ipst
 source: "IPST (สสวท.) Fundamental Science Curriculum, B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-26
+updated: 2026-11-25
 course_codes: ["ว111", "ว112", "ว113", "ว121", "ว122", "ว123", "ว211", "ว212", "ว213"]
+standards: []
 ---
 
 # Scientific Method: กระบวนการทางวิทยาศาสตร์
@@ -20,29 +22,31 @@ This note covers the scientific method and process skills that form the backbone
 
 ## 1 | Grade Band Breakdown
 
+> No core indicator is homed in this note (`standards: []`). Process skills are cross-cutting: they are practised inside the indicators of every other science note, so this table summarises how the skills grow by band and names one topic where each grade already uses them. It assigns no indicator codes.
+
 ### ป.1–3 (Grades 1–3)
 
 | Grade | Scope | Key Skills |
 |---|---|---|
-| **ป.1** | Observe and describe | Using five senses (ประสาทสัมผัสทั้งห้า) to observe objects; simple classification; asking "what?" questions |
-| **ป.2** | Compare and contrast | Observing similarities and differences (เปรียบเทียบ); recording observations with drawings; simple measuring with non-standard units |
-| **ป.3** | Simple investigation | Forming questions; making predictions (คาดคะเน); simple experiments with one variable; recording data in tables |
+| **ป.1** | Observe and describe | Using the five senses (ประสาทสัมผัสทั้งห้า) to describe a rock, a plant or the night sky; sorting objects by one visible feature |
+| **ป.2** | Compare, classify, record | Similarities and differences (เปรียบเทียบ); grouping soils by texture (เนื้อดิน) and by how they stick together (การจับตัว); recording what was seen with drawings |
+| **ป.3** | Ask, predict, explain from evidence | Turning an observation into a question; prediction (การพยากรณ์); explaining how wind forms from evidence (หลักฐานเชิงประจักษ์); simple measurement of rain and temperature |
 
 ### ป.4–6 (Grades 4–6)
 
 | Grade | Scope | Key Skills |
 |---|---|---|
-| **ป.4** | Process skills I | Observing systematically; classifying (จำแนกประเภท); measuring with standard tools; inferring (อ้างอิง) |
-| **ป.5** | Process skills II | Hypothesizing (ตั้งสมมติฐาน); designing simple experiments; controlling variables (ตัวแปร); interpreting data |
-| **ป.6** | Process skills III | Planning investigations; predicting outcomes; communicating results (สื่อสาร); drawing conclusions from evidence |
+| **ป.4** | Models and standard measurement | Building a model of the Moon's changing shape (แบบจำลอง); measuring with standard units; recording results in a table |
+| **ป.5** | Variables and model-based comparison | Comparing planets with stars from a model; the water-cycle model; changing one thing and keeping the rest the same in a fair test |
+| **ป.6** | Models of processes and inference | Rock-cycle and greenhouse-effect models; a fossil model plus what it says about the past (การลงความคิดเห็นจากข้อมูล); reading space-technology data |
 
 ### ม.1–3 (Grades 7–9)
 
 | Grade | Scope | Key Skills |
 |---|---|---|
-| **ม.1** | Scientific method formal | Full scientific method cycle; identifying variables (independent, dependent, controlled); forming hypotheses |
-| **ม.2** | Experiment design | Designing controlled experiments; data analysis (mean, mode, range); error analysis; graphing data |
-| **ม.3** | Advanced inquiry | Evaluating experimental validity; identifying sources of error; scientific argumentation; applying process skills across disciplines |
+| **ม.1** | Explain with models and data | Atmosphere-layer and air-pressure models; picking out the factors that change the weather from collected data; making a simple forecast |
+| **ม.2** | Measure, model, evaluate | Measuring soil properties with suitable instruments; Earth-interior and geohazard models; judging whether the data support the claim |
+| **ม.3** | Quantitative reasoning and argument | Using an equation to explain an orbit ($F = Gm_1m_2/r^2$); testing a model against evidence; writing a scientific argument |
 
 ---
 
@@ -95,22 +99,25 @@ graph TD
 
 ## 4 | Key Concepts & Properties
 
-### 4.1 Process Skills Framework (ทักษะกระบวนการ)
+### 4.1 The Thirteen Process Skills (ทักษะกระบวนการทางวิทยาศาสตร์)
 
-**Basic Process Skills (ทักษะกระบวนการพื้นฐาน):**
-1. **Observing (สังเกต):** Using senses to gather information
-2. **Classifying (จำแนก):** Grouping objects/events by properties
-3. **Measuring (วัด):** Using tools and standard units
-4. **Communicating (สื่อสาร):** Describing observations clearly
-5. **Inferring (อ้างอิง):** Making logical explanations
-6. **Predicting (คาดคะเน):** Foreseeing outcomes based on patterns
+IPST groups the process skills into eight basic skills and five higher-order skills. The grade bands in section 1 follow this order.
 
-**Integrated Process Skills (ทักษะกระบวนการเชิงบูรณาการ):**
-1. **Identifying variables:** Recognizing independent, dependent, and controlled variables
-2. **Formulating hypotheses:** Writing testable if-then statements
-3. **Designing experiments:** Planning fair tests
-4. **Interpreting data:** Reading tables, graphs, drawing conclusions
-5. **Operational definitions:** Defining how to measure a concept
+| Group | Skill | Thai |
+|---|---|---|
+| Basic (ทักษะพื้นฐาน) | Observing | การสังเกต |
+| Basic | Measuring | การวัด |
+| Basic | Classifying | การจำแนกประเภท |
+| Basic | Using space and time relationships | การหาความสัมพันธ์ระหว่างสเปสกับเวลา |
+| Basic | Calculating | การคำนวณ |
+| Basic | Organising and communicating data | การจัดกระทำและสื่อความหมายข้อมูล |
+| Basic | Inferring | การลงความคิดเห็นจากข้อมูล |
+| Basic | Predicting | การพยากรณ์ |
+| Higher-order (ทักษะขั้นสูง) | Hypothesising | การตั้งสมมติฐาน |
+| Higher-order | Operational definition | การกำหนดนิยามเชิงปฏิบัติการ |
+| Higher-order | Identifying and controlling variables | การกำหนดและควบคุมตัวแปร |
+| Higher-order | Experimenting | การทดลอง |
+| Higher-order | Interpreting data and drawing conclusions | การตีความหมายข้อมูลและลงข้อสรุป |
 
 ### 4.2 Variables in Experiments
 
@@ -141,7 +148,7 @@ A good hypothesis follows the **If... then... because** format:
 
 ## 5 | Data Analysis Tools
 
-### 5.1 Measures of Central Tendency (ม.2)
+### 5.1 Measures of Central Tendency (ม.1–3)
 
 $$\text{Mean (ค่าเฉลี่ย)} = \frac{\sum x_i}{n}$$
 
@@ -151,12 +158,14 @@ $$\text{Range (พิสัย)} = \text{Maximum} - \text{Minimum}$$
 
 ### 5.2 Data Display Methods
 
-| Method | Best For | Grade Level |
+| Method | Best For | First used around |
 |---|---|---|
-| Table (ตาราง) | Organizing raw data | ป.3+ |
-| Bar graph (กราฟแท่ง) | Comparing categories | ป.4+ |
-| Line graph (กราฟเส้น) | Showing change over time | ป.5+ |
-| Pie chart (กราฟวงกลม) | Showing proportions | ม.1+ |
+| Table (ตาราง) | Organizing raw data | ป.3 |
+| Bar graph (กราฟแท่ง) | Comparing categories | ป.4 |
+| Line graph (กราฟเส้น) | Showing change over time | ป.5 |
+| Pie chart (กราฟวงกลม) | Showing proportions | ม.1 |
+
+_The grade hints in this table describe a teaching sequence for the skills, not official indicator placements: the indicators name the data a grade must collect, not the chart it must draw._
 
 ---
 
@@ -175,5 +184,7 @@ $$\text{Range (พิสัย)} = \text{Maximum} - \text{Minimum}$$
 - [[09_Matter_and_Properties]]: Measuring and comparing physical properties
 - [[13_Forces_and_Motion]]: Designing experiments with variables
 - [[14_Energy]]: Investigating energy transformations
-- [[20_Weather_and_Climate]]: Collecting and analyzing weather data
+- [[19_Rocks_Minerals_Soil]]: Observing rocks at ป.1, building the rock-cycle model at ป.6, measuring soil at ม.2
+- [[20_Weather_and_Climate]]: Collecting and analyzing weather data, forecasting at ม.1
+- [[21_Solar_System_and_Astronomy]]: Model building from the Moon at ป.4 to orbits at ม.3
 - [[22_Technology_and_Engineering]]: Engineering design process parallels scientific method

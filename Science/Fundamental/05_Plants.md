@@ -7,42 +7,40 @@ tags:
   - ipst
 source: "IPST (สสวท.) Fundamental Science Curriculum, B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-26
+updated: 2026-11-25
 course_codes: ["ว111", "ว112", "ว113", "ว121", "ว122", "ว123", "ว211", "ว212", "ว213"]
+standards: ["ว1.2 ป.2/1-3", "ว1.2 ป.4/1", "ว1.2 ม.1/6-18"]
 ---
 
 # Plants: พืช
 
 > *"The creation of a thousand forests is in one acorn."* (Ralph Waldo Emerson)
 
-This note covers plant structure, function, classification, and the vital role plants play in ecosystems. Students progress from observing basic plant parts to understanding photosynthesis, reproduction, and plant biotechnology.
+This note covers plant structure, function, reproduction and the role plants play in ecosystems. A child finds out in ป.2 that plants need light and water, describes the job of each plant part in ป.4, and works through photosynthesis, transport, reproduction, mineral nutrition and propagation in ม.1.
 
 ---
 
 ## 1 | Grade Band Breakdown
 
+> Grade placement follows the official 2560 indicators. A grade that is not listed has no indicators for this topic.
+
 ### ป.1–3 (Grades 1–3)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.1** | Parts of a plant | Root, stem, leaves, flowers (ราก ลำต้น ใบ ดอก); observing plants around school |
-| **ป.2** | Plant needs | Water, sunlight, air, soil (น้ำ แสงแดด อากาศ ดิน); growing simple plants; observing growth |
-| **ป.3** | Plant groups | Classification by size: herbs, shrubs, trees (ไม้ล้มลุก ไม้พุ่ม ไม้ยืนต้น); edible plant parts |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ป.2** | `ว1.2 ป.2/1-3` | Plants need light and water to grow; caring for plants so they get enough of both; the life cycle of a flowering plant (วัฏจักรชีวิตของพืชดอก) | Showing from evidence (หลักฐานเชิงประจักษ์) that a plant given light and water grows and one without does not; watering and placing plants properly; making a life-cycle model from seed to seed |
 
 ### ป.4–6 (Grades 4–6)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.4** | Plant functions I | Root functions (ดูดน้ำ); stem transport; leaf functions; transpiration (การคายน้ำ) |
-| **ป.5** | Plant functions II | Photosynthesis basics; flower parts and pollination (การผสมเกสร); seed dispersal (การแพร่กระจายเมล็ด) |
-| **ป.6** | Plant reproduction | Sexual vs asexual reproduction; seed germination (การงอก); plant growth and tropism (การหันเห) |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ป.4** | `ว1.2 ป.4/1` | The job of each part of a flowering plant: root, stem, leaf and flower | Describing each part's function (หน้าที่ของราก ลำต้น ใบ ดอก) from data the child collects: roots absorb, stems carry, leaves make food, flowers make seeds |
 
 ### ม.1–3 (Grades 7–9)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ม.1** | Plant structure | Tissue types; vascular vs non-vascular; monocot vs dicot |
-| **ม.2** | Plant processes | Photosynthesis equation; transpiration pull; mineral absorption; plant hormones |
-| **ม.3** | Plant ecology | Plant adaptations; economic plants of Thailand; plant biotechnology; GMOs |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ม.1** | `ว1.2 ม.1/6-18` | Photosynthesis: what it needs and produces, and why it matters; xylem and phloem and the direction of transport; sexual and asexual reproduction of flowering plants; flower structure for pollination, fertilisation, fruit and seed, dispersal, germination; animal pollinators; mineral nutrients and fertilisers; propagation methods and tissue culture | Proving photosynthesis factors from evidence; drawing a transport diagram (แผนภาพการลำเลียงสาร); explaining pollination to germination; choosing a fertiliser (ปุ๋ย) and a propagation method for a given plant; explaining why tissue culture (การเพาะเลี้ยงเนื้อเยื่อพืช) is useful |
 
 ---
 
@@ -56,17 +54,17 @@ This note covers plant structure, function, classification, and the vital role p
 | ดอก | Flower | Reproductive structure |
 | ผล | Fruit | Mature ovary, contains seeds |
 | เมล็ด | Seed | Embryo plant with food supply |
-| ชั้นเนื้อเยื่อลำเลียง | Vascular tissue | Xylem and phloem |
-| ท่อลำเลียงน้ำ | Xylem | Transports water upward |
-| ท่อลำเลียงอาหาร | Phloem | Transports sugars downward |
+| เนื้อเยื่อลำเลียง | Vascular tissue | Xylem and phloem together |
+| ไซเล็ม | Xylem | Transports water and minerals upward (ท่อลำเลียงน้ำ) |
+| โฟลเอ็ม | Phloem | Transports sugars (ท่อลำเลียงอาหาร) |
 | การสังเคราะห์ด้วยแสง | Photosynthesis | Making food from light |
 | การหายใจระดับเซลล์ | Cellular respiration | Using food for energy |
 | การคายน้ำ | Transpiration | Water loss from leaves |
 | การผสมเกสร | Pollination | Transfer of pollen |
 | การปฏิสนธิ | Fertilization | Union of egg and sperm |
 | การงอก | Germination | Seed sprouting |
-| การหันเหเข้าหาแสง | Phototropism | Growth toward light |
-| การหันเหตามแรงโน้มถ่วง | Gravitropism | Growth response to gravity |
+| การเบนเข้าหาแสง | Phototropism | Growth toward light |
+| การเบนตามแรงโน้มถ่วง | Gravitropism | Growth response to gravity |
 | ไม้ล้มลุก | Herb | Soft-stemmed plant |
 | ไม้พุ่ม | Shrub | Multi-stemmed, medium height |
 | ไม้ยืนต้น | Tree | Woody, single trunk |
@@ -75,9 +73,9 @@ This note covers plant structure, function, classification, and the vital role p
 
 ---
 
-## 3 | Plant Structure
+## 3 | Plant Structure (โครงสร้างพืช) · ป.4
 
-### 3.1 Parts and Functions
+### 3.1 Parts and Functions · ป.4/1
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#19362D','primaryTextColor':'#CDD3D1','primaryBorderColor':'#1FB854','lineColor':'#1FB854','background':'#1B1717','mainBkg':'#19362D','clusterBkg':'#161212','edgeLabelBackground':'#161212','titleColor':'#1FB854','fontSize':'14px'}}}%%
@@ -101,7 +99,7 @@ graph TD
 | Fruit | ผล | Protect seeds, aid dispersal |
 | Seed | เมล็ด | Embryo, food for germination |
 
-### 3.2 Leaf Structure (ม.1)
+### 3.2 Leaf Structure · ม.1 (enrichment)
 
 ```
 Upper epidermis (ผิวใบด้านบน)
@@ -115,16 +113,38 @@ Lower epidermis (ผิวใบด้านล่าง)
   → Guard cells (เซลล์คุม): open/close stomata
 ```
 
-### 3.3 Vascular Tissue
+### 3.3 Vascular Tissue · ม.1/9-10
 
 | Tissue | Thai | Direction | Contents |
 |---|---|---|---|
-| Xylem | ท่อลำเลียงน้ำ | Upward (ราก → ใบ) | Water + dissolved minerals |
-| Phloem | ท่อลำเลียงอาหาร | Bidirectional | Sugars (sucrose) |
+| Xylem | ไซเล็ม (ท่อลำเลียงน้ำ) | Upward (ราก → ใบ) | Water + dissolved minerals |
+| Phloem | โฟลเอ็ม (ท่อลำเลียงอาหาร) | Both directions, source to sink | Sugars (sucrose) |
+
+**Transport diagram (แผนภาพการลำเลียงสาร) · ม.1/10**
+
+```mermaid
+flowchart LR
+    R["ราก / Root: absorbs water and minerals"] --> X["ไซเล็ม / Xylem: upward"]
+    X --> L["ใบ / Leaf: makes sugar"]
+    L --> P["โฟลเอ็ม / Phloem: to growing parts and roots"]
+    P --> R
+```
+
+### 3.4 Mineral Nutrients and Fertilisers (ธาตุอาหารพืช) · ม.1/14-15
+
+| Nutrient | Thai | What it does | Deficiency sign |
+|---|---|---|---|
+| Nitrogen | ไนโตรเจน (N) | Leaves and stems, protein | Pale yellow older leaves, stunted growth |
+| Phosphorus | ฟอสฟอรัส (P) | Roots, flowers, fruit, energy transfer | Dark purple leaves, weak roots |
+| Potassium | โพแทสเซียม (K) | Water balance, disease resistance | Brown leaf edges, weak stems |
+| Calcium | แคลเซียม (Ca) | Cell walls, new growth | Curled, damaged young leaves |
+| Magnesium | แมกนีเซียม (Mg) | Centre of the chlorophyll molecule | Yellow between the veins |
+
+**Choosing a fertiliser (ปุ๋ย):** a leaf crop such as ผักบุ้ง wants more nitrogen; a fruiting crop such as มะเขือเทศ wants more phosphorus and potassium; a plant in a pot with old soil may need a complete fertiliser. The indicator asks for a choice matched to the plant, not the strongest formula.
 
 ---
 
-## 4 | Photosynthesis (การสังเคราะห์ด้วยแสง)
+## 4 | Photosynthesis (การสังเคราะห์ด้วยแสง) · ม.1/6-7
 
 ### 4.1 Equation
 
@@ -152,9 +172,11 @@ graph LR
 - Glucose (กลูโคส): food/energy storage
 - Oxygen (ออกซิเจน): released into atmosphere
 
+**Why it matters (ม.1/7):** photosynthesis is the entry point of energy into almost every food chain, it supplies the oxygen that animals and plants respire, and it removes carbon dioxide from the air. Without it the food web in [[07_Ecosystems]] would have no producer at its base.
+
 ---
 
-## 5 | Plant Reproduction
+## 5 | Plant Reproduction · ม.1/11-13
 
 ### 5.1 Flower Structure
 
@@ -183,6 +205,8 @@ graph TD
 - **Cross-pollination (การผสมเกสรข้าม):** Different flowers, same species
 - **Agents:** Wind (ลม), insects (แมลง), birds (นก), water (น้ำ)
 
+The 2560 textbook calls the transfer itself การถ่ายเรณู: pollen moves from the anther of the stamen to the stigma of the pistil. Animals that carry pollen are protected because `ม.1/13` asks the student not to destroy them; bats, bees and birds are the main pollinators of Thai fruit trees.
+
 ### 5.3 Seed Dispersal Methods
 
 | Method | Thai | Examples |
@@ -192,9 +216,23 @@ graph TD
 | Animals | สัตว์ | Burdock (hooks), cherry (eaten) |
 | Explosive | การระเบิด | Touch-me-not (ไมยราบ) |
 
+### 5.4 Propagation Methods and Tissue Culture · ม.1/16-18
+
+**Sexual vs asexual (ม.1/11):** a seed comes from fertilisation, so the offspring varies; cuttings, layering, grafting, suckers, bulbs and tissue culture are asexual, so the offspring is identical to the parent.
+
+| Method | Thai | Best for | Why farmers choose it |
+|---|---|---|---|
+| Seed | เมล็ด | Rice, maize, vegetables | Cheap, easy to store and transport |
+| Cutting | การปักชำ | Rose, cassava, sweet potato | Keeps the exact variety |
+| Layering | การตอนกิ่ง | Mango, lychee, longan | Fruit trees that are hard to root from cuttings |
+| Grafting | การทาบกิ่ง | Citrus, durian | Strong rootstock plus a good fruiting top |
+| Suckers and bulbs | หน่อและหัว | Banana, onion, garlic | Fast, true to type |
+
+**Tissue culture (การเพาะเลี้ยงเนื้อเยื่อพืช) · ม.1/17:** a small piece of shoot tip is grown on a sterile nutrient gel to make many identical plantlets. Thai orchid nurseries use it to multiply กล้วยไม้ and to produce virus-free stock; it is also how commercial planting material for กุหลาบ and สตรอว์เบอร์รี is multiplied. The advantage is speed and uniformity; the cost is sterile equipment and trained staff.
+
 ---
 
-## 6 | Monocots vs Dicots
+## 6 | Monocots vs Dicots (enrichment)
 
 | Feature | Monocot (ใบเลี้ยงเดี่ยว) | Dicot (ใบเลี้ยงคู่) |
 |---|---|---|
@@ -207,7 +245,7 @@ graph TD
 
 ---
 
-## 7 | Thai Economic Plants
+## 7 | Thai Economic Plants (enrichment)
 
 | Plant | Thai | Use |
 |---|---|---|

@@ -69,17 +69,17 @@ flowchart LR
 
 | WP | Title | Closes | Priority | Depends on | Owner | Status |
 |---|---|---|---|---|---|---|
-| [[SCI-WP01_Computing_Science\|SCI-WP01]] | Computing Science for ป.1–ม.3 | F1, F2 | P1 | none | | ⬜ Ready |
-| [[SCI-WP02_Design_and_Technology\|SCI-WP02]] | Design and Technology (ม.1–ม.5) | F3, F4 | P1 | none | | ⬜ Ready |
+| [[SCI-WP01_Computing_Science\|SCI-WP01]] | Computing Science for ป.1–ม.3 | F1, F2 | P1 | none | edu-agent/WP01 | 🟦 Submitted |
+| [[SCI-WP02_Design_and_Technology\|SCI-WP02]] | Design and Technology (ม.1–ม.5) | F3, F4 | P1 | none | edu-agent/WP02 | 🟦 Submitted |
 | [[SCI-WP03_Physics_Elasticity_and_Fluids\|SCI-WP03]] | Physics: Elasticity and Fluid Mechanics | F5 | P2 | none | | ⬜ Ready |
 | [[SCI-WP04_Chemistry_Lab_Skills\|SCI-WP04]] | Chemistry: Lab Skills, Safety and Problem Solving | F6 | P2 | none | | ⬜ Ready |
 | [[SCI-WP05_Celestial_Sphere_and_Timekeeping\|SCI-WP05]] | Earth: Celestial Sphere and Timekeeping | F7 | P2 | none | | ⬜ Ready |
 | [[SCI-WP06_Geologic_Resources_and_Maps\|SCI-WP06]] | Earth: Geologic Resources and Maps | F8 | P2 | none | | ⬜ Ready |
 | [[SCI-WP07_Biology_Origin_and_Taxonomy\|SCI-WP07]] | Biology: Origin of Life and Dichotomous Keys | F9, F15 (one note) | P3 | none | | ⬜ Ready |
-| [[SCI-WP08_Realign_Life_Science\|SCI-WP08]] | Fundamental realignment: Life Science (02–08) | F14, F10, F11 | P1 | none | | ⬜ Ready |
-| [[SCI-WP09_Realign_Chemistry\|SCI-WP09]] | Fundamental realignment: Chemistry (09–12) | F14, F10, F11 | P1 | none | | ⬜ Ready |
-| [[SCI-WP10_Realign_Physics\|SCI-WP10]] | Fundamental realignment: Physics (13–18) | F14, F10, F11 | P1 | none | | ⬜ Ready |
-| [[SCI-WP11_Realign_Earth_and_Space\|SCI-WP11]] | Fundamental realignment: Earth, Space and Process Skills (01, 19–21) | F14, F10, F11 | P1 | none | | ⬜ Ready |
+| [[SCI-WP08_Realign_Life_Science\|SCI-WP08]] | Fundamental realignment: Life Science (02–08) | F14, F10, F11 | P1 | none | edu-agent/WP08 | 🟦 Submitted |
+| [[SCI-WP09_Realign_Chemistry\|SCI-WP09]] | Fundamental realignment: Chemistry (09–12) | F14, F10, F11 | P1 | none | edu-agent/WP09 | 🟦 Submitted |
+| [[SCI-WP10_Realign_Physics\|SCI-WP10]] | Fundamental realignment: Physics (13–18) | F14, F10, F11 | P1 | none | edu-agent/WP10 | 🟦 Submitted |
+| [[SCI-WP11_Realign_Earth_and_Space\|SCI-WP11]] | Fundamental realignment: Earth, Space and Process Skills (01, 19–21) | F14, F10, F11 | P1 | none | edu-agent/WP11 | 🟦 Submitted |
 | [[SCI-WP12_Advance_Metadata_and_Years\|SCI-WP12]] | Advance metadata and year alignment | F15, F11, F12, F10 | P2 | SCI-WP03 to SCI-WP07 claimed first (file ownership) | | ⬜ Ready |
 | [[SCI-WP13_Baseline_Sync\|SCI-WP13]] | Baseline sync (body-of-knowledge) and README | F12, F13 | P3 | all other WPs 🟦 | | ⬜ Ready |
 

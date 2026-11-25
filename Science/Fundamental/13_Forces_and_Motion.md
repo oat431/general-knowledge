@@ -8,42 +8,47 @@ tags:
   - ipst
 source: "IPST (สสวท.) Fundamental Science Curriculum, B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-26
+updated: 2026-11-25
 course_codes: ["ว111", "ว112", "ว113", "ว211", "ว212", "ว213"]
+standards: ["ว2.2 ป.3/1-2", "ว2.2 ป.4/1-3", "ว2.2 ป.5/1-5", "ว2.2 ม.2/1-15"]
 ---
 
 # Forces and Motion: แรงและการเคลื่อนที่
 
 > *"An object at rest stays at rest, and an object in motion stays in motion."* (Newton's First Law)
 
-This note covers Newton's laws of motion, types of forces, speed, velocity, acceleration, and momentum. Students progress from pushing and pulling objects to calculating forces and analyzing motion.
+Force is a push or a pull; motion is how position changes with time. The 2560 indicators start at ป.3 with the visible effects of force, add gravity and resultant forces in ป.4–ป.5, and become quantitative in ม.2 with liquid pressure, buoyancy, friction, moments, fields, speed and velocity.
 
 ---
 
 ## 1 | Grade Band Breakdown
 
+> Grade placement follows the official 2560 indicators. A grade that is not listed has no indicators for this topic.
+
 ### ป.1–3 (Grades 1–3)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.1** | Push and pull | Observing pushes and pulls (แรงดันและแรงดึง); making objects move and stop |
-| **ป.2** | Types of motion | Fast/slow (เร็ว/ช้า); straight/curved; rolling, sliding, spinning |
-| **ป.3** | Measuring motion | Distance and time; comparing speeds; simple measurement with rulers and timers |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ป.3** | `ว2.2 ป.3/1-2` | How force changes motion; contact and non-contact forces | Observing from evidence that a push or pull starts, stops or changes motion; comparing contact and non-contact forces (แรงสัมผัส, แรงไม่สัมผัส) and giving examples of both |
+
+_ป.1 and ป.2 have no indicators for this topic; it starts at ป.3._
 
 ### ป.4–6 (Grades 4–6)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ป.4** | Forces I | Types of forces: gravity, friction, magnetic, elastic (แรงโน้มถ่วง แรงเสียดทาน แรงแม่เหล็ก แรงยืดหยุ่น) |
-| **ป.5** | Forces II | Balanced vs unbalanced forces; effect of forces on motion; weight vs mass |
-| **ป.6** | Simple machines | Lever, pulley, inclined plane, wheel and axle; mechanical advantage |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ป.4** | `ว2.2 ป.4/1-3` | Gravity acting on objects; weight measured with a spring balance; how mass affects motion | Measuring weight (น้ำหนัก) with a spring balance (เครื่องชั่งสปริง); describing from evidence that mass (มวล) changes how motion responds to a force |
+| **ป.5** | `ว2.2 ป.5/1-5` | Resultant force along one line; force diagrams; measuring force; friction | Finding the resultant force (แรงลัพธ์) on a stationary object; drawing force diagrams that include friction (แรงเสียดทาน); using a spring balance to measure force |
+
+_ป.6 has no indicators for this topic._
 
 ### ม.1–3 (Grades 7–9)
 
-| Grade | Scope | Key Skills |
-|---|---|---|
-| **ม.1** | Newton's laws | First law (inertia); second law (F=ma); third law (action-reaction) |
-| **ม.2** | Motion calculations | Speed, velocity, acceleration; distance-time and velocity-time graphs |
-| **ม.3** | Momentum | Momentum = mv; conservation of momentum; impulse |
+| Grade | Indicators | Scope | Key Skills |
+|---|---|---|---|
+| **ม.2** | `ว2.2 ม.2/1-15` | Predicting motion from the resultant force; force diagrams; liquid pressure; buoyancy and sinking or floating; static and kinetic friction; the moment of a force; magnetic, electric and gravitational fields; speed and velocity | Designing experiments on pressure, friction and moments and calculating $M = Fl$; drawing force diagrams for objects in liquids and fields; comparing field strength at different distances; calculating speed and velocity and drawing displacement and velocity diagrams |
+
+_ม.1 and ม.3 have no indicators for this topic._
 
 ---
 
@@ -52,6 +57,8 @@ This note covers Newton's laws of motion, types of forces, speed, velocity, acce
 | Thai | English | Notes |
 |---|---|---|
 | แรง | Force | Push or pull (N) |
+| แรงสัมผัส | Contact force | Force applied by touching |
+| แรงไม่สัมผัส | Non-contact force | Gravity, magnetic, electric |
 | การเคลื่อนที่ | Motion | Change in position |
 | ระยะทาง | Distance | Total path length (m) |
 | การกระจัด | Displacement | Straight-line distance with direction (m) |
@@ -60,171 +67,214 @@ This note covers Newton's laws of motion, types of forces, speed, velocity, acce
 | ความเร่ง | Acceleration | Change in velocity ÷ time (m/s²) |
 | แรงโน้มถ่วง | Gravity | Attractive force between masses |
 | แรงเสียดทาน | Friction | Force opposing motion |
+| แรงเสียดทานสถิต | Static friction | Friction before an object starts to slide |
+| แรงเสียดทานจลน์ | Kinetic friction | Friction while an object slides |
+| ความดันของของเหลว | Liquid pressure | Pressure due to depth and density |
+| แรงพยุง | Buoyant force | Upward force from a fluid |
+| โมเมนต์ของแรง | Moment of a force | Turning effect, $M = Fl$ |
 | มวล | Mass | Amount of matter (kg) |
 | น้ำหนัก | Weight | Force of gravity on mass (N) |
-| โมเมนตัม | Momentum | Mass × velocity (kg·m/s) |
-| แรงกระทำ | Action force | Newton's third law |
-| แรงปฏิกิริยา | Reaction force | Equal and opposite force |
-| ความเฉื่อย | Inertia | Tendency to resist change in motion |
 | แรงลัพธ์ | Net force | Sum of all forces |
-| แรงยืดหยุ่น | Elastic force | Force from stretched/compressed object |
-| คาน | Lever | Simple machine with fulcrum |
-| รอก | Pulley | Wheel with rope for lifting |
+| แรงยืดหยุ่น | Elastic force | Force from a stretched or compressed object |
 
 ---
 
-## 3 | Newton's Laws of Motion
+## 3 | Forces and Their Effects (ป.3–ป.5)
 
-### 3.1 First Law (กฎข้อที่ 1): Inertia
+### 3.1 What a force does
 
-> An object at rest stays at rest; an object in motion stays in motion at constant velocity, unless acted upon by a net external force.
+A force (แรง) is a push or a pull. Evidence shows that a force can:
 
-**Thai:** วัตถุจะคงสภาพเดิม (หยุดนิ่งหรือเคลื่อนที่) เว้นแต่จะมีแรงลัพธ์มากระทำ
+1. start an object moving, or stop it,
+2. make it speed up or slow down,
+3. change the direction of its motion,
+4. change its shape.
 
-**Examples:**
-- Seatbelt prevents body from continuing forward when car stops
-- Coin on card stays in place when card is pulled quickly
+### 3.2 Contact and non-contact forces
 
-### 3.2 Second Law (กฎข้อที่ 2): F = ma
-
-$$F = ma$$
-
-Where:
-- $F$ = net force (Newtons, N)
-- $m$ = mass (kilograms, kg)
-- $a$ = acceleration (m/s²)
-
-**Example:** A 10 kg object accelerating at 2 m/s²
-$$F = 10 \times 2 = 20 \text{ N}$$
-
-### 3.3 Third Law (กฎข้อที่ 3): Action-Reaction
-
-> For every action, there is an equal and opposite reaction.
-
-$$F_{\text{action}} = -F_{\text{reaction}}$$
-
-**Examples:**
-- Rocket pushes gas down; gas pushes rocket up
-- Walking: foot pushes ground back; ground pushes foot forward
-
----
-
-## 4 | Types of Forces
-
-| Force | Thai | Description | Formula |
+| Type | Thai | Acts by | Examples |
 |---|---|---|---|
-| Gravity | แรงโน้มถ่วง | Attraction between masses | $W = mg$ |
-| Friction | แรงเสียดทาน | Opposes motion | Depends on surfaces |
-| Normal | แรงปฏิกิริยาตั้งฉาก | Support from surface | Perpendicular to surface |
-| Tension | แรงตึง | Pull through rope/string | Along rope direction |
-| Applied | แรงภายนอก | External push/pull | Applied by person |
-| Elastic | แรงยืดหยุ่น | Spring force | $F = kx$ (Hooke's law) |
-| Magnetic | แรงแม่เหล็ก | Attraction/repulsion | Between magnets |
-| Buoyancy | แรงลอยตัว | Upward force in fluid | Archimedes' principle |
+| Contact | แรงสัมผัส | Touching the object | Push, pull, friction, normal force (แรงปฏิกิริยาตั้งฉาก), tension (แรงตึง) |
+| Non-contact | แรงไม่สัมผัส | Acting at a distance | Gravity (แรงโน้มถ่วง), magnetic force (แรงแม่เหล็ก), electric force (แรงไฟฟ้า) |
 
----
+A stretched spring adds an elastic force (แรงยืดหยุ่น) that obeys Hooke's law, $F = kx$.
 
-## 5 | Key Formulas
+### 3.3 Gravity, mass and weight
 
-### 5.1 Speed and Velocity
+Gravity pulls every object toward the Earth. The force it produces is the object's weight (น้ำหนัก), measured in newtons with a spring balance (เครื่องชั่งสปริง). Mass (มวล) is the amount of matter and does not change with place; weight changes with the strength of gravity.
 
-$$\text{Speed} = \frac{\text{Distance}}{\text{Time}} = \frac{d}{t}$$
+| Quantity | Thai | Unit | Measured with | Changes with location? |
+|---|---|---|---|---|
+| Mass | มวล | kilogram (kg) | Balance | No |
+| Weight | น้ำหนัก | newton (N) | Spring balance | Yes |
 
-$$\text{Velocity} = \frac{\text{Displacement}}{\text{Time}}$$
+The greater the mass, the harder it is to change an object's motion: a loaded cart needs a bigger push than an empty one.
 
-### 5.2 Acceleration
+### 3.4 Resultant force and fields
 
-$$a = \frac{v - u}{t}$$
+When several forces act on a stationary object along the same line, they can be replaced by one resultant force (แรงลัพธ์). Forces in the same direction add; forces in opposite directions subtract. If the resultant is zero, the object stays at rest.
 
-Where:
-- $v$ = final velocity (m/s)
-- $u$ = initial velocity (m/s)
-- $t$ = time (s)
-
-### 5.3 Newton's Second Law
-
-$$F = ma$$
-
-### 5.4 Weight
-
-$$W = mg$$
-
-Where $g = 9.8 \text{ m/s}^2 \approx 10 \text{ m/s}^2$
-
-### 5.5 Momentum
-
-$$p = mv$$
-
-### 5.6 Conservation of Momentum
-
-$$m_1v_1 + m_2v_2 = m_1v_1' + m_2v_2'$$
-
-### 5.7 Hooke's Law (แรงยืดหยุ่น)
-
-$$F = kx$$
-
-Where $k$ = spring constant (N/m), $x$ = extension (m)
-
----
-
-## 6 | Graphs of Motion
-
-### 6.1 Distance-Time Graph
-
-```
-Distance
-    ↑     /  ← Constant speed
-    |    /
-    |   /
-    |  /
-    | /
-    |/_____________ Time
+```mermaid
+flowchart LR
+    A["แรง 6 N ไปทางขวา<br/>6 N to the right"] --> R["แรงลัพธ์ 4 N ไปทางขวา<br/>Resultant 4 N right"]
+    B["แรง 2 N ไปทางซ้าย<br/>2 N to the left"] --> R
 ```
 
-### 6.2 Velocity-Time Graph
+A force diagram (แผนภาพแรง) draws the object as a box or dot with an arrow for each force; the arrow length shows the size and the arrowhead the direction.
 
+Beyond contact, forces act through fields: a gravitational field around every mass, an electric field around every charge, and a magnetic field around a magnet or a current. Each field weakens with distance, which is why a magnet holds a clip at its pole but not across the room.
+
+### 3.5 Friction in everyday motion
+
+Friction (แรงเสียดทาน) acts where two surfaces touch and opposes sliding or the attempt to slide. It lets shoes grip the floor and bicycle brakes stop a wheel, but it also wears out machine parts and wastes energy as heat.
+
+---
+
+## 4 | Pressure in Liquids and Buoyancy (ม.2)
+
+### 4.1 Pressure in a liquid
+
+Liquid pressure (ความดันของของเหลว) pushes on every surface in contact with the liquid, in all directions. Experiments with a pressure sensor or a hole in a bottle show two factors:
+
+- **Depth:** the deeper the point, the greater the pressure, because more liquid presses down from above.
+- **Density of the liquid:** a denser liquid gives greater pressure at the same depth.
+
+The relationship can be written (enrichment formula):
+
+$$P = \rho g h$$
+
+Where $\rho$ is the liquid density (kg/m³), $g = 9.8$ m/s² and $h$ is the depth (m). For water at 2 m depth, $P = 1000 \times 10 \times 2 = 20{,}000$ Pa. This is why a dam is thicker at the bottom and why water pressure hurts your ears at the bottom of a swimming pool.
+
+### 4.2 Buoyant force
+
+A buoyant force (แรงพยุง) pushes an object upward in a liquid. It exists because the pressure on the bottom surface of the object is greater than the pressure on its top surface. Archimedes' principle states that the buoyant force equals the weight of the liquid displaced by the object.
+
+```mermaid
+flowchart TD
+    O["วัตถุในของเหลว<br/>Object in a liquid"] --> W["น้ำหนัก W = mg<br/>Weight, downward"]
+    O --> F["แรงพยุง F_B<br/>Buoyant force, upward"]
+    W --> C{"เทียบ W กับ F_B<br/>Compare W and F_B"}
+    F --> C
+    C -->|"W มากกว่า F_B"| S["จม<br/>Sinks"]
+    C -->|"W เท่ากับ F_B"| N["ลอยนิ่ง<br/>Floats in equilibrium"]
+    C -->|"W น้อยกว่า F_B"| L["ลอยขึ้น<br/>Rises and floats"]
 ```
-Velocity
-    ↑     /  ← Constant acceleration
-    |    /
-    |   /
-    |  /
-    | /
-    |/_____________ Time
+
+### 4.3 Sinking and floating
+
+| Case | Condition | Example |
+|---|---|---|
+| Sinks | Object density greater than liquid density | Iron nail in water |
+| Floats | Object density less than liquid density | Wood in water |
+| Floats with part above the surface | Average density less than liquid density | Boat, ship |
+
+A steel ship floats because the hull encloses air, so the average density of the ship is less than that of water.
+
+---
+
+## 5 | Friction: Static and Kinetic (ม.2)
+
+| Feature | Static friction (แรงเสียดทานสถิต) | Kinetic friction (แรงเสียดทานจลน์) |
+|---|---|---|
+| When it acts | Object at rest, force applied but no sliding yet | Object already sliding |
+| Size | Grows with the applied force up to a maximum | Roughly constant while sliding |
+| Compared with each other | Maximum static friction is larger | Kinetic friction is smaller |
+
+Experiments with a spring balance show that the size of friction depends on:
+
+- the force pressing the surfaces together (the weight of the object),
+- the roughness of the two surfaces,
+- the materials in contact.
+
+```mermaid
+flowchart LR
+    P["แรงผลัก F<br/>Push"] --> B["วัตถุบนพื้น<br/>Object on a surface"]
+    B --> F["แรงเสียดทาน f<br/>Friction, opposite to motion"]
+    B --> N["แรงปฏิกิริยาตั้งฉาก N<br/>Normal force"]
 ```
 
-**Slope of distance-time graph** = Speed
-**Slope of velocity-time graph** = Acceleration
-**Area under velocity-time graph** = Distance
+Friction is useful when you want grip: shoe treads, car tyres on a wet road, chalk on a blackboard, the knot of a rope. It is a problem when it wears parts or wastes energy, so machines use oil, bearings and smooth surfaces to reduce it.
 
 ---
 
-## 7 | Simple Machines
+## 6 | Moment of a Force (ม.2)
 
-| Machine | Thai | Mechanical Advantage | Example |
-|---|---|---|---|
-| Lever | คาน | MA = effort arm ÷ load arm | See-saw, crowbar |
-| Pulley | รอก | MA = number of rope sections | Flagpole, crane |
-| Inclined plane | ระนาบเอียง | MA = length ÷ height | Ramp, stairs |
-| Wheel and axle | ล้อและเพลา | MA = wheel radius ÷ axle radius | Door handle, steering wheel |
-| Screw | สกรู | Rotational to linear motion | Bolt, jar lid |
-| Wedge | ลิ่ม | Splits objects | Axe, knife |
+A force can turn an object around a pivot (fulcrum, จุดหมุน). The turning effect is the moment of the force (โมเมนต์ของแรง), calculated as force times perpendicular distance from the pivot:
+
+$$M = Fl$$
+
+Where $M$ is the moment (N·m), $F$ the force (N) and $l$ the distance from the pivot (m).
+
+An object is in equilibrium against rotation (สมดุลต่อการหมุน) when the total clockwise moment equals the total anticlockwise moment.
+
+**Example:** a see-saw has a 30 kg child 2 m from the pivot. Where must a 20 kg child sit on the other side?
+
+$$30g \times 2 = 20g \times l \quad\Rightarrow\quad l = 3 \text{ m}$$
+
+```mermaid
+flowchart LR
+    L["แรงกด 30g ที่ 2 m<br/>Load, 30g at 2 m"] --> P["จุดหมุน<br/>Pivot"]
+    E["แรงกด 20g ที่ 3 m<br/>Load, 20g at 3 m"] --> P
+```
+
+The same idea explains why a long spanner loosens a tight nut and why a door handle sits far from the hinge.
 
 ---
 
-## 8 | Real-World Examples
+## 7 | Newton's Laws of Motion (enrichment)
 
-1. **Seatbelts:** Inertia keeps body moving when car stops suddenly
-2. **Bicycle:** Multiple simple machines working together
-3. **Rocket launch:** Newton's third law
-4. **Car brakes:** Friction converts kinetic energy to heat
-5. **Trampoline:** Elastic force and Hooke's law
+- **First law (ความเฉื่อย):** an object stays at rest, or keeps moving at constant velocity, unless a net force acts on it. A seatbelt works because of this.
+- **Second law:** $F = ma$. A 10 kg object accelerating at 2 m/s² needs $F = 20$ N.
+- **Third law:** every action has an equal and opposite reaction ($F_{\text{action}} = -F_{\text{reaction}}$). A rocket pushes gas down and the gas pushes the rocket up.
+
+Thai summary: วัตถุจะคงสภาพเดิม (หยุดนิ่งหรือเคลื่อนที่) เว้นแต่จะมีแรงลัพธ์มากระทำ
 
 ---
 
-## 9 | Cross-Links
+## 8 | Key Formulas
 
-- [[14_Energy]]: Kinetic and potential energy from motion
-- [[18_Electricity_and_Magnetism]]: Magnetic forces
-- [[22_Technology_and_Engineering]]: Simple machines in engineering
-- [[13_Forces_and_Motion]] → [[14_Energy]]: Work and energy
+### 8.1 Motion
+
+$$\text{Speed} = \frac{d}{t} \qquad \text{Velocity} = \frac{\text{displacement}}{t}$$
+
+$$a = \frac{v - u}{t} \quad \text{(enrichment)}$$
+
+### 8.2 Force
+
+$$F = ma \qquad W = mg \qquad F = kx$$
+
+Where $g = 9.8 \text{ m/s}^2 \approx 10 \text{ m/s}^2$, $k$ is the spring constant (N/m) and $x$ the extension (m).
+
+### 8.3 Momentum (enrichment)
+
+$$p = mv \qquad m_1v_1 + m_2v_2 = m_1v_1' + m_2v_2'$$
+
+---
+
+## 9 | Graphs of Motion (enrichment)
+
+A distance-time graph shows speed as its slope: a straight line means constant speed. A velocity-time graph shows acceleration as its slope, and the area under it is the distance travelled. A horizontal line on a distance-time graph means the object is at rest.
+
+---
+
+## 10 | Simple Machines (enrichment)
+
+Simple machines are studied with work and power in [[14_Energy]]: the lever (คาน), inclined plane (พื้นเอียง), single pulley (รอกเดี่ยว), wedge (ลิ่ม), screw (สกรู) and wheel and axle (ล้อและเพลา).
+
+---
+
+## 11 | Real-World Examples
+
+1. **Seatbelts:** inertia keeps the body moving when a car stops suddenly.
+2. **Boat on the Chao Phraya:** buoyancy balances the weight of the boat.
+3. **Dams and water tanks:** liquid pressure grows with depth, so the base is thicker.
+4. **Bicycle brakes:** friction converts kinetic energy to heat.
+
+---
+
+## 12 | Cross-Links
+
+- [[14_Energy]]: work, power and simple machines
+- [[18_Electricity_and_Magnetism]]: magnetic and electric forces
+- [[22_Technology_and_Engineering]]: simple machines in engineering
+- [[15_Heat_and_Temperature]]: friction and thermal energy
