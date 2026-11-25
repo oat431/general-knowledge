@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Chemistry Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว312"]
+standards: []
+outcomes: ["เคมี ม.5 G2"]
 ---
 
 # Acids and Bases: กรดและเบส

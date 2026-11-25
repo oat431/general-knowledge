@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว301"]
+updated: 2026-11-25
+course_codes: ["ว302"]
+standards: ["ว2.3 ม.5/3-4"]
+outcomes: ["ฟิสิกส์ ม.5 G2"]
 ---
 
 # Waves: คลื่น
@@ -21,7 +24,7 @@ This note covers wave properties (amplitude, wavelength, frequency, period, spee
 
 ## 1 | Course Coverage
 
-### ม.4 (ว301)
+### ม.5 (ว302)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

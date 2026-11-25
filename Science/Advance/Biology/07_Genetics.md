@@ -7,7 +7,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว321"]
+standards: ["ว1.3 ม.4/2-4"]
+outcomes: ["ชีววิทยา ม.4 G2"]
 ---
 
 # Genetics: พันธุศาสตร์

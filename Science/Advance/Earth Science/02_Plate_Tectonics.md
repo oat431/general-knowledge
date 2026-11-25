@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Earth Science Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว341"]
+standards: ["ว3.2 ม.6/1-3"]
+outcomes: ["โลก ม.4 G1"]
 ---
 
 # Plate Tectonics: การเคลื่อนที่ของแผ่นธรณีภาค
@@ -21,7 +24,7 @@ This note traces the theory from Wegener's continental drift (การเคล
 
 ## 1 | Course Coverage
 
-### ม.4-ม.5 (ว341, elective)
+### ม.4 (ว341)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

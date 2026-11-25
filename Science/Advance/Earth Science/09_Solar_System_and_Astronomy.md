@@ -8,7 +8,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Earth Science Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว341"]
+updated: 2026-11-25
+course_codes: ["ว343"]
+standards: ["ว3.1 ม.6/8-10"]
+outcomes: ["โลก ม.6 G3"]
 ---
 
 # Solar System and Astronomy: ระบบสุริยะและดาราศาสตร์
@@ -23,7 +26,7 @@ Our Sun (ดวงอาทิตย์) is a medium-sized star in the **main se
 
 ## 1 | Course Coverage
 
-### ม.4-ม.5 (ว341, elective)
+### ม.6 (ว343)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

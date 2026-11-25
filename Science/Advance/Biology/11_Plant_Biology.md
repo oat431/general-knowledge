@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว322"]
+standards: ["ว1.2 ม.4/8-12"]
+outcomes: ["ชีววิทยา ม.5 G3"]
 ---
 
 # Plant Biology: ชีววิทยาของพืช

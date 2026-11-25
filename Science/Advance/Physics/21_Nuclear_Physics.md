@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว303"]
+standards: ["ว2.1 ม.5/24-25", "ว2.3 ม.5/1"]
+outcomes: ["ฟิสิกส์ ม.6 G4"]
 ---
 
 # Nuclear Physics: ฟิสิกส์นิวเคลียร์

@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว303"]
+standards: []
+outcomes: ["ฟิสิกส์ ม.6 G4"]
 ---
 
 # Atomic Physics: ฟิสิกส์ปรมาณู

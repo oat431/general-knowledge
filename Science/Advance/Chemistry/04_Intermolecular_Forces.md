@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Chemistry Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว311"]
+standards: ["ว2.1 ม.5/10-11", "ว2.1 ม.5/17"]
+outcomes: ["เคมี ม.4 G1"]
 ---
 
 # Intermolecular Forces: แรงระหว่างโมเลกุล
@@ -199,4 +202,4 @@ Example: $n$-butanol BP = 117°C > isobutanol BP = 108°C (linear has greater su
 - [[03_Chemical_Bonding]]: Bond polarity determines molecular polarity and IMF type
 - [[06_Solutions]]: "Like dissolves like" governs solubility
 - [[02_Periodic_Table]]: High EN (N,O,F) enables H-bonding
-- [[../../Advance/biology/04_Water_Properties|Biology Water Properties]]: Effects of H-bonding on living systems
+- [[03_Biomolecules|Biology: Water and Biomolecules]]: Effects of H-bonding on living systems

@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Earth Science Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว341"]
+standards: []
+outcomes: ["โลก ม.4 G1"]
 ---
 
 # Weathering and Erosion: การผุพังและการพังทลาย
@@ -21,7 +24,7 @@ This note covers the two great families of weathering: **mechanical (การ�
 
 ## 1 | Course Coverage
 
-### ม.4-ม.5 (ว341, elective)
+### ม.4 (ว341)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

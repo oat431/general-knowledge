@@ -7,7 +7,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Earth Science Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว341"]
+updated: 2026-11-25
+course_codes: ["ว342"]
+standards: ["ว3.2 ม.6/11-12"]
+outcomes: ["โลก ม.5 G2"]
 ---
 
 # Oceanography: สมุทรศาสตร์
@@ -22,7 +25,7 @@ The ocean is not uniform; it has distinct zones based on depth, light penetratio
 
 ## 1 | Course Coverage
 
-### ม.4-ม.5 (ว341, elective)
+### ม.5 (ว342)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

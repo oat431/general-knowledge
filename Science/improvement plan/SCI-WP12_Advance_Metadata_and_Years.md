@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP12
 title: "Advance metadata and year alignment"
-status: ready
+status: submitted
 priority: P2
 closes: [F15, F11, F12, F10]
 depends: "SCI-WP03 to SCI-WP07 claimed (file ownership settled)"
-owner: ""
+owner: "edu-agent/WP12"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -159,7 +159,29 @@ Every note in the table below. **Not** in scope: notes owned by SCI-WP03 to SCI-
 
 ## 8 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP12
+- **Date:** 2026-11-25
+- **Files created:** none
+- **Files edited:** 84 notes (all rows of the §2 table) plus this brief:
+  - `Science/Advance/Biology/` 19 notes (01-20 except 09, which SCI-WP06 owns)
+  - `Science/Advance/Chemistry/` 20 notes (01-20; 21 is SCI-WP04's)
+  - `Science/Advance/Computer Science/` 12 notes (01-12)
+  - `Science/Advance/Earth Science/` 10 notes (01-10; 11-12 are SCI-WP05's)
+  - `Science/Advance/Physics/` 23 notes (01-23; 24 is SCI-WP03's)
+  - What changed in each: `standards` / `outcomes` / `course_codes` set from the table, `updated: 2026-11-25` added, `enrichment: true` on the six keep (enrichment) notes (Bioethics, Thermochemistry, Biochemistry, Qualitative Analysis, Relativity, Astrophysics), Computer Science got `standards` only with `course_codes` untouched and no `outcomes`.
+  - Section 1: year headings set to the Years column and the code in parentheses matched to `course_codes`; 17 notes changed year (Evolution, Microbiology, Immune System, Biotechnology, Gases, Weather and Climate, Oceanography, Water Cycle, Solar System, Climate Change, Oscillations, Waves, Sound, Heat and Thermodynamics, Magnetism, EM Induction, EM Waves), Animal Biology and Human Body Systems split into two headings (ม.5 + ม.6) with the table rows divided between them, and Earth Science 01-05 narrowed from the old `ม.4-ม.5` span to `ม.4`.
+  - Grade/code mentions fixed: Human Body Systems ("At the ม.5 and ม.6 levels"), Oscillations (ว301 to ว302), Magnetism, EM Induction and EM Waves (ว302 to ว303).
+  - Broken links repaired: Climate Change to `20_Industrial_and_Applied_Chemistry`, Intermolecular Forces to `03_Biomolecules`, Digital Citizenship to `22_Applied_Ethics_Today`.
+  - Weather patch: Weather and Climate gained §3.5 Weather Maps and Station Models (station-model field table, chart symbols, four-step forecast, Thai monsoon context), 4 terminology rows, and section-1 scope mentioning weather-map symbols; the old climate section became §3.6. Rule counts now 10 for `สัญลักษณ์ลมฟ้าอากาศ|weather symbol|station model` and 11 for `แผนที่อากาศ|weather map`.
+  - Hygiene: two pre-existing CJK characters removed (Microbiology: bacteriophage transliterated as แบคทีริโอเฟจ; Behavioral Biology: สังคม).
+- **Checker:** `--wp SCI-WP12` → PASS (224 pass, 0 warn, 0 fail)
+- **Mermaid parsed:** no. No mermaid block was added, edited or moved; existing blocks untouched.
+- **Hand-offs:** SCI-WP13 must update the year-by-year tables in `01_Physics - Overview`, `02_Chemistry - Overview`, `03_Biology - Overview`, `04_Earth Science - Overview` and `Body of Knowledge - Overview` to the new labels (Earth Science is now ว341 for ม.4, ว342 for ม.5, ว343 for ม.6, not one code for three years).
+- **Open questions:**
+  - Enrichment notes have `-` in the Years column, so their section-1 year heading and `course_codes` were left as they were (Bioethics stays ม.6 with ว323, Biochemistry stays ม.6 with ว313, Thermochemistry stays ม.5, Relativity and Astrophysics stay ม.6). If SCI-WP13 wants a different convention, it needs a baseline change.
+  - Earth Science 01-05 previously used the heading `ม.4-ม.5 (ว341, elective)`; the table's Years column says ม.4, so the heading is now `ม.4 (ว341)`. The note bodies still describe the elective as a two-semester course.
+  - Physics 13-15 keep their old "Semester 1 / Semester 2" row labels now under a ม.6 heading; the checker does not gate semester labels, so only the year was changed.
+  - `--all` at submission: WP01 to WP12 all PASS (WP04 and WP05 were completed by their own WPs while this one ran). WP13 (baseline) is not part of this WP and still fails its own checks.
 
 ## 9 | Audit Notes
 

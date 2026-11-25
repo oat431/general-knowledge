@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว323"]
+standards: []
+outcomes: ["ชีววิทยา ม.6 G4"]
 ---
 
 # Human Reproduction and Development: ระบบสืบพันธุ์และการเจริญเติบโตของมนุษย์

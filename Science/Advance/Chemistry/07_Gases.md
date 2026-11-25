@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Chemistry Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว311"]
+updated: 2026-11-25
+course_codes: ["ว312"]
+standards: []
+outcomes: ["เคมี ม.5 G1"]
 ---
 
 # Gases: แก๊ส
@@ -19,7 +22,7 @@ Gases (แก๊ส) are a state of matter in which the particles are far apart,
 
 ## 1 | Course Coverage
 
-### ม.4 (ว311)
+### ม.5 (ว312)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

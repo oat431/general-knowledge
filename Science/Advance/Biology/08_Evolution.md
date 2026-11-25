@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว322"]
+updated: 2026-11-25
+course_codes: ["ว321"]
+standards: ["ว1.3 ม.4/6"]
+outcomes: ["ชีววิทยา ม.4 G2"]
 ---
 
 # Evolution: วิวัฒนาการ
@@ -21,7 +24,7 @@ Understanding evolution is foundational to all modern biology; it unifies fields
 
 ## 1 | Course Coverage
 
-### ม.5 (ว322)
+### ม.4 (ว321)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

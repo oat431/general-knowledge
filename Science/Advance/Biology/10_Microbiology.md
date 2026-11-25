@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว322"]
+updated: 2026-11-25
+course_codes: ["ว323"]
+standards: []
+outcomes: ["ชีววิทยา ม.6 G2"]
 ---
 
 # Microbiology: จุลชีววิทยา
@@ -21,7 +24,7 @@ The study of microorganisms bridges medicine, ecology, and industry. Understandi
 
 ## 1 | Course Coverage
 
-### ม.5 (ว322)
+### ม.6 (ว323)
 
 | Semester | Scope | Key Skills |
 |---|---|---|
@@ -62,7 +65,7 @@ Bacteria (แบคทีเรีย) are prokaryotic: no membrane-bound nucleu
 
 ### 3.2 Bacterial Reproduction
 
-**Binary fission** (การแบ่งตัวแบบทวิภาค): asexual reproduction producing two identical daughter cells; can occur every 20 minutes under ideal conditions. **Genetic variation** mechanisms include: **transformation** (การแปลงสภาพ, uptake of free DNA), **transduction** (การถ่ายทอดโดย噬菌体, transfer via bacteriophage), **conjugation** (การจับคู่ถ่ายทอด, direct transfer via pili), and **transposons** (ทรานสโพซอน, jumping genes).
+**Binary fission** (การแบ่งตัวแบบทวิภาค): asexual reproduction producing two identical daughter cells; can occur every 20 minutes under ideal conditions. **Genetic variation** mechanisms include: **transformation** (การแปลงสภาพ, uptake of free DNA), **transduction** (การถ่ายทอดโดยแบคทีริโอเฟจ, transfer via bacteriophage), **conjugation** (การจับคู่ถ่ายทอด, direct transfer via pili), and **transposons** (ทรานสโพซอน, jumping genes).
 
 ### 3.3 Viral Structure and Replication
 

@@ -8,7 +8,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Earth Science Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว341"]
+updated: 2026-11-25
+course_codes: ["ว342"]
+standards: ["ว3.2 ม.6/7-10", "ว3.2 ม.6/14"]
+outcomes: ["โลก ม.5 G2"]
 ---
 
 # Weather and Climate: อากาศและภูมิอากาศ
@@ -23,11 +26,11 @@ The atmosphere (บรรยากาศ) is a layered envelope of gases surroun
 
 ## 1 | Course Coverage
 
-### ม.4-ม.5 (ว341, elective)
+### ม.5 (ว342)
 
 | Semester | Scope | Key Skills |
 |---|---|---|
-| **Semester 1** | Atmospheric layers, atmospheric pressure, wind systems, humidity and cloud formation | Reading weather maps (แผนที่อากาศ), interpreting pressure data, identifying cloud types |
+| **Semester 1** | Atmospheric layers, atmospheric pressure, wind systems, humidity and cloud formation, weather-map symbols and station models | Reading weather maps (แผนที่อากาศ), decoding station models, interpreting pressure data, identifying cloud types |
 | **Semester 2** | Weather fronts, pressure systems, climate classification, El Niño/La Niña oscillations | Analyzing climate data, understanding global circulation patterns, interpreting climate graphs |
 
 ---
@@ -50,6 +53,10 @@ The atmosphere (บรรยากาศ) is a layered envelope of gases surroun
 | แนวปะทะอากาศ | Weather front | Boundary between air masses |
 | ภูมิอากาศ | Climate | 30-year weather average |
 | ปรากฏการณ์เอลนีโญ | El Niño | ENSO warm phase |
+| แผนที่อากาศ | Weather map (synoptic chart) | Plots many stations at one moment |
+| แบบจำลองสถานี | Station model | Fixed layout for a station's data |
+| สัญลักษณ์ลมฟ้าอากาศ | Weather symbol | Cloud cover, wind barb, present weather |
+| ไอโซบาร์ | Isobar | Line of equal sea-level pressure |
 
 ---
 
@@ -125,7 +132,33 @@ A **front** is the boundary between two air masses (มวลอากาศ) of
 - **Low pressure** (ต่ำกด): cyclone (พายุหมุน): rising air, clouds, storms
 - **High pressure** (สูงกด): anticyclone: sinking air, clear skies
 
-### 3.5 Climate Zones and ENSO (เขตภูมิอากาศและ ENSO)
+### 3.5 Weather Maps and Station Models (แผนที่อากาศและแบบจำลองสถานี)
+
+A **weather map** (แผนที่อากาศ), also called a synoptic chart, plots observations from many stations taken at the same moment, so that pressure systems, fronts, and air masses can be compared at a glance. The charts issued by the Thai Meteorological Department (กรมอุตุนิยมวิทยา) use the same international conventions as charts elsewhere.
+
+**Station model (แบบจำลองสถานี).** Each station is drawn as a small circle with fixed positions for its data, so a trained reader decodes a whole observation in seconds:
+
+| Position | Weather symbol (สัญลักษณ์ลมฟ้าอากาศ) | Meaning |
+|---|---|---|
+| Upper left | Number, e.g. 31 | Air temperature (°C) |
+| Lower left | Number, e.g. 24 | Dew point (°C); a small gap from temperature means humid air |
+| Upper right | Number, e.g. 1008 | Sea-level pressure (hPa) |
+| Right side | $+2$, $-1$ | Pressure tendency over the last 3 hours (rising or falling) |
+| Centre circle | Empty, half filled, filled | Cloud cover (0%, 50%, 100%) |
+| Shaft with feathers | Barb pointing into the wind | Wind direction; each full feather is 10 knots |
+
+**Chart symbols.** Isobars (ไอโซบาร์) join points of equal sea-level pressure: widely spaced isobars mean light wind, closely spaced isobars mean a steep pressure gradient and strong wind. **H** and **L** mark high and low pressure centres. A cold front is drawn with triangles and a warm front with semicircles, each on the side toward which the front is moving. Shading and hatched marks indicate rain, showers, or thunderstorms.
+
+**Making a basic forecast (การพยากรณ์อากาศเบื้องต้น).** Read a weather map in four steps:
+
+1. Find the pressure centres: air flows outward clockwise around **H** and inward anticlockwise around **L** in the Northern Hemisphere.
+2. Compare isobar spacing near your station: the closer the lines, the stronger the wind.
+3. Identify the nearest front: an approaching cold front brings thunderstorms and a sharp temperature drop, while a warm front brings prolonged light rain.
+4. Read the wind barb: a northeasterly barb in the cool season means the Northeast Monsoon (ลมมรสุมตะวันออกเฉียงเหนือ), dry and cool; a southwesterly barb in the rainy season means the Southwest Monsoon (ลมมรสุมตะวันตกเฉียงใต้), humid and wet.
+
+These two skills, reading symbols on a weather map and forecasting from it, are the practical core of `โลก ม.5 G2/12-13`.
+
+### 3.6 Climate Zones and ENSO (เขตภูมิอากาศและ ENSO)
 
 **Köppen climate classification** divides Earth into zones:
 

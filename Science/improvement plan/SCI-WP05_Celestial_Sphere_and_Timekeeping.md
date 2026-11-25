@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP05
 title: "Earth: Celestial Sphere and Timekeeping"
-status: ready
+status: submitted
 priority: P2
 closes: [F7, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP05"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -100,7 +100,14 @@ course_codes: ["ว343"]
 
 ## 7 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP05
+- **Date:** 2026-11-25
+- **Files created:** `Science/Advance/Earth Science/11_Celestial_Sphere_and_Timekeeping.md` (13,989 bytes)
+- **Files edited:** `Science/improvement plan/SCI-WP05_Celestial_Sphere_and_Timekeeping.md` (status, owner, this report)
+- **Checker:** `--wp SCI-WP05` → PASS (15 pass, 0 warn, 0 fail)
+- **Mermaid parsed:** yes, one `flowchart LR` block parsed with mermaid 11 and jsdom: OK (`flowchart-v2`)
+- **Hand-offs:** `04_Earth Science - Overview` and `Science - Overview` (Earth group 3) still need `[[11_Celestial_Sphere_and_Timekeeping]]`; collected by SCI-WP13
+- **Open questions:** none
 
 ## 8 | Audit Notes
 

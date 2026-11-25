@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว301"]
+updated: 2026-11-25
+course_codes: ["ว302"]
+standards: []
+outcomes: ["ฟิสิกส์ ม.5 G2"]
 ---
 
 # Oscillations: การแกว่ง
@@ -15,13 +18,13 @@ course_codes: ["ว301"]
 
 Oscillations (การแกว่ง) are motions that repeat about an equilibrium position. They are ubiquitous in nature: from the swing of a pendulum to the vibration of atoms in a crystal. The simplest and most important case is **simple harmonic motion (SHM)**, in which the restoring force is directly proportional to the displacement. SHM provides the mathematical foundation for understanding springs, pendulums, and, in the next topic, waves.
 
-This note covers simple harmonic motion, Hooke's law, the mass-spring system, the simple pendulum, energy in SHM, damped oscillations, driven oscillations, and resonance. Together with waves (topic 08), this completes Semester 2 of the ว301 curriculum.
+This note covers simple harmonic motion, Hooke's law, the mass-spring system, the simple pendulum, energy in SHM, damped oscillations, driven oscillations, and resonance. Together with waves (topic 08), this completes Semester 2 of the ว302 curriculum.
 
 ---
 
 ## 1 | Course Coverage
 
-### ม.4 (ว301)
+### ม.5 (ว302)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

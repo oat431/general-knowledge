@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP07
 title: "Biology: Origin of Life and Dichotomous Keys"
-status: ready
+status: submitted
 priority: P3
 closes: [F9, F15, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP07"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -54,16 +54,16 @@ course_codes: ["ว323"]
 4. **Add a section "Building a Dichotomous Key":** rules for paired statements, a worked key of 6–8 organisms as a table or mermaid flowchart (outcome 5).
 5. **Check** that outcomes 1, 3 and 4 (biodiversity levels, the major groups, ranks and scientific names) are present; patch if thin.
 
-- [ ] **origin of the first cells**: at least 1 match(es) of `เซลล์เริ่มแรก|first cell|origin of life`
-- [ ] **Miller-Urey experiment**: at least 1 match(es) of `Miller|มิลเลอร์`
-- [ ] **endosymbiosis**: at least 1 match(es) of `endosymbio|เอนโดซิมไบโอซิส`
-- [ ] **dichotomous key**: at least 2 match(es) of `ไดโคโทมัสคีย์|dichotomous key`
-- [ ] **scientific names**: at least 1 match(es) of `ชื่อวิทยาศาสตร์|binomial|scientific name`
+- [x] **origin of the first cells**: at least 1 match(es) of `เซลล์เริ่มแรก|first cell|origin of life`
+- [x] **Miller-Urey experiment**: at least 1 match(es) of `Miller|มิลเลอร์`
+- [x] **endosymbiosis**: at least 1 match(es) of `endosymbio|เอนโดซิมไบโอซิส`
+- [x] **dichotomous key**: at least 2 match(es) of `ไดโคโทมัสคีย์|dichotomous key`
+- [x] **scientific names**: at least 1 match(es) of `ชื่อวิทยาศาสตร์|binomial|scientific name`
 
 ## 5 | Acceptance Criteria
 
-- [ ] `python "Science/improvement plan/tools/science_check.py" --wp SCI-WP07` → PASS
-- [ ] Global gates G1–G8 met; scientific names in italics with correct binomial format
+- [x] `python "Science/improvement plan/tools/science_check.py" --wp SCI-WP07` → PASS
+- [x] Global gates G1–G8 met; scientific names in italics with correct binomial format
 
 ## 6 | Hand-offs Expected
 
@@ -73,7 +73,14 @@ course_codes: ["ว323"]
 
 ## 7 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP07
+- **Date:** 2026-11-25
+- **Files created:** none
+- **Files edited:** `Science/Advance/Biology/09_Diversity_of_Life.md`
+- **Checker:** `python "Science/improvement plan/tools/science_check.py" --wp SCI-WP07` → `=== SCI-WP07: PASS (8 pass, 0 warn, 0 fail)`, exit 0
+- **Mermaid parsed:** yes: both `flowchart TD` blocks parsed with mermaid 12.3.0 under jsdom
+- **Hand-offs:** none. SCI-WP13 should confirm the baseline still maps `09_Diversity_of_Life` to `ชีววิทยา ม.6 G2`.
+- **Open questions:** The note is about 23 KB, above the 7–14 KB new-note band, because one note now homes all five G2 outcomes and two new topics. Section 1 keeps a single Semester 1 row, matching the old note's single-semester label; if the school splits the outcomes across two semesters, that row can be re-split without touching the content sections.
 
 ## 8 | Audit Notes
 

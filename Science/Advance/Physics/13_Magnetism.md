@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว302"]
+updated: 2026-11-25
+course_codes: ["ว303"]
+standards: ["ว2.2 ม.5/7-8"]
+outcomes: ["ฟิสิกส์ ม.6 G3"]
 ---
 
 # Magnetism: แม่เหล็กไฟฟ้า
@@ -15,13 +18,13 @@ course_codes: ["ว302"]
 
 Magnetism arises from moving electric charges. A magnetic field exerts forces on other moving charges and on current-carrying conductors. The Biot-Savart law and Ampère's law provide the tools for calculating magnetic fields from current distributions. The force on a charged particle in a magnetic field leads to circular motion: the basis of mass spectrometers and particle accelerators. The Earth's magnetic field protects life from solar radiation and enables navigation.
 
-In ว302, magnetism completes the static picture: electrostatics describes charges at rest, while magnetism describes charges in motion. Together they set the stage for electromagnetic induction and Maxwell's equations, which unify electricity and magnetism into a single framework.
+In ว303, magnetism completes the static picture: electrostatics describes charges at rest, while magnetism describes charges in motion. Together they set the stage for electromagnetic induction and Maxwell's equations, which unify electricity and magnetism into a single framework.
 
 ---
 
 ## 1 | Course Coverage
 
-### ม.5 (ว302)
+### ม.6 (ว303)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

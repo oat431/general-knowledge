@@ -7,7 +7,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว302"]
+updated: 2026-11-25
+course_codes: ["ว303"]
+standards: ["ว2.2 ม.5/9"]
+outcomes: ["ฟิสิกส์ ม.6 G3"]
 ---
 
 # Electromagnetic Induction: การเหนี่ยวนำแม่เหล็กไฟฟ้า
@@ -16,13 +19,13 @@ course_codes: ["ว302"]
 
 Electromagnetic induction is the generation of an electromotive force (EMF) by a changing magnetic flux. Faraday's law quantifies this relationship, and Lenz's law determines the direction of the induced current: always opposing the change that produced it. This principle underlies generators, transformers, inductors, and the entire technology of electrical power. Inductance is the magnetic analog of capacitance, and together they form the LC circuits central to AC theory.
 
-In ว302 Semester 2, students connect the static electricity and magnetism of Semester 1 to dynamic systems. Generators convert mechanical energy to electrical energy, while transformers step voltages up and down for efficient power transmission. AC circuit analysis introduces impedance, resonant frequency, and the power factor: concepts essential to all modern electrical engineering.
+In ว303 Semester 2, students connect the static electricity and magnetism of Semester 1 to dynamic systems. Generators convert mechanical energy to electrical energy, while transformers step voltages up and down for efficient power transmission. AC circuit analysis introduces impedance, resonant frequency, and the power factor: concepts essential to all modern electrical engineering.
 
 ---
 
 ## 1 | Course Coverage
 
-### ม.5 (ว302)
+### ม.6 (ว303)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

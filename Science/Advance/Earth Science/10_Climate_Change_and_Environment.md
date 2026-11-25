@@ -8,7 +8,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Earth Science Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว341"]
+updated: 2026-11-25
+course_codes: ["ว342"]
+standards: ["ว3.2 ม.6/13"]
+outcomes: ["โลก ม.5 G2"]
 ---
 
 # Climate Change and Environment: การเปลี่ยนแปลงสภาพภูมิอากาศและสิ่งแวดล้อม
@@ -23,7 +26,7 @@ The **greenhouse effect** (ปรากฏการณ์เรือนกร�
 
 ## 1 | Course Coverage
 
-### ม.4-ม.5 (ว341, elective)
+### ม.5 (ว342)
 
 | Semester | Scope | Key Skills |
 |---|---|---|
@@ -231,4 +234,4 @@ This means $1$ kg of methane has the same warming impact as $28$ kg of $\ce{CO2}
 - [[08_Water_Cycle_and_Hydrology]]: changing precipitation patterns
 - [[09_Solar_System_and_Astronomy]]: solar radiation as energy input
 - [[../../Advance/Biology/16_Ecology|Biology: Ecology]]: ecosystem impacts and biodiversity
-- [[../../Advance/Chemistry/15_Environmental_Chemistry|Chemistry: Environmental]]: greenhouse gas chemistry
+- [[20_Industrial_and_Applied_Chemistry|Chemistry: Industrial and Environmental]]: greenhouse gas chemistry

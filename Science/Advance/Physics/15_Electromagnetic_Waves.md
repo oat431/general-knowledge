@@ -7,7 +7,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว302"]
+updated: 2026-11-25
+course_codes: ["ว303"]
+standards: ["ว2.3 ม.5/11-12"]
+outcomes: ["ฟิสิกส์ ม.6 G3"]
 ---
 
 # Electromagnetic Waves: คลื่นแม่เหล็กไฟฟ้า
@@ -16,13 +19,13 @@ course_codes: ["ว302"]
 
 Electromagnetic (EM) waves are self-propagating oscillations of electric and magnetic fields that travel through space at the speed of light. Unlike mechanical waves, they require no medium and can traverse a vacuum. Maxwell's equations unify electricity, magnetism, and optics into a single framework, predicting that light is an electromagnetic wave. The EM spectrum spans from low-frequency radio waves to high-frequency gamma rays, each region with distinct applications from communication to medical imaging.
 
-In ว302, students learn that EM waves are the natural consequence of accelerating charges. The concepts of wavelength, frequency, and speed apply universally across the spectrum. This topic bridges the gap between the circuit-level electromagnetism of earlier chapters and the wave optics of the following chapters, establishing that visible light is simply a narrow band of the broader EM spectrum.
+In ว303, students learn that EM waves are the natural consequence of accelerating charges. The concepts of wavelength, frequency, and speed apply universally across the spectrum. This topic bridges the gap between the circuit-level electromagnetism of earlier chapters and the wave optics of the following chapters, establishing that visible light is simply a narrow band of the broader EM spectrum.
 
 ---
 
 ## 1 | Course Coverage
 
-### ม.5 (ว302)
+### ม.6 (ว303)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

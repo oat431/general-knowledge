@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP04
 title: "Chemistry: Lab Skills, Safety and Problem Solving"
-status: ready
+status: submitted
 priority: P2
 closes: [F6, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP04"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -102,7 +102,14 @@ course_codes: ["ว311", "ว313"]
 
 ## 7 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP04
+- **Date:** 2026-11-25
+- **Files created:** `Science/Advance/Chemistry/21_Lab_Skills_Safety_and_Problem_Solving.md` (13,998 bytes)
+- **Files edited:** `Science/improvement plan/SCI-WP04_Chemistry_Lab_Skills.md` (status, owner, this report)
+- **Checker:** `--wp SCI-WP04` → PASS (13 pass, 0 warn, 0 fail)
+- **Mermaid parsed:** yes (mermaid 11 + jsdom, 1/1 block)
+- **Hand-offs:** `02_Chemistry - Overview` and `Science - Overview` (Chemistry group 3) should link `[[21_Lab_Skills_Safety_and_Problem_Solving]]`; both files belong to SCI-WP13.
+- **Open questions:** the brief gives personal protective equipment its own subsection; the note keeps PPE inside 3.1 (rule plus a one-line PPE list) to stay inside the 8-14 KB cap. For the same reason the GHS table lists the eight pictograms a school store room actually uses and omits GHS04 (gas under pressure). One mermaid flowchart is used, at the lower end of the 1-2 the spec allows.
 
 ## 8 | Audit Notes
 

@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว303"]
+standards: ["ว2.2 ม.5/10"]
+outcomes: ["ฟิสิกส์ ม.6 G4"]
 ---
 
 # Particle Physics: ฟิสิกส์อนุภาค

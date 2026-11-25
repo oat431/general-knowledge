@@ -7,7 +7,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว302"]
+standards: []
+outcomes: ["ฟิสิกส์ ม.5 G3"]
 ---
 
 # Electrostatics: ไฟฟ้าสถิต

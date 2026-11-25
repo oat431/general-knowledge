@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว323"]
+updated: 2026-11-25
+course_codes: ["ว322"]
+standards: ["ว1.2 ม.4/5-7"]
+outcomes: ["ชีววิทยา ม.5 G4"]
 ---
 
 # Immune System: ระบบภูมิคุ้มกัน
@@ -21,7 +24,7 @@ The adaptive immune system relies on lymphocytes: B cells (เซลล์บี
 
 ## 1 | Course Coverage
 
-### ม.6 (ว323)
+### ม.5 (ว322)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

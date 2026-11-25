@@ -2,11 +2,11 @@
 type: work-package
 id: SCI-WP06
 title: "Earth: Geologic Resources and Maps"
-status: ready
+status: submitted
 priority: P2
 closes: [F8, F11]
 depends: none
-owner: ""
+owner: "edu-agent/WP06"
 created: 2026-11-22
 tags: [improvement-plan, science, work-package]
 ---
@@ -87,7 +87,14 @@ course_codes: ["ว341"]
 
 ## 7 | Completion Report
 
-_(Implementer fills this in.)_
+- **Owner:** edu-agent/WP06
+- **Date:** 2026-11-25
+- **Files created:** `Science/Advance/Earth Science/12_Geologic_Resources_and_Maps.md`
+- **Files edited:** `Science/improvement plan/SCI-WP06_Geologic_Resources_and_Maps.md` (status, owner and this report only)
+- **Checker:** `--wp SCI-WP06` → PASS (12 pass, 0 warn, 0 fail)
+- **Mermaid parsed:** yes (mermaid 11 + jsdom under Node 24; 1 block, OK)
+- **Hand-offs:** SCI-WP13 to add `[[12_Geologic_Resources_and_Maps]]` to `body-of-knowledge/Science/04_Earth Science - Overview.md` and `body-of-knowledge/Science/Science - Overview.md`; re-point `[[Natural Resources]]` in `body-of-knowledge/Science/Earth Science/02_Astronomy_and_Environment - Overview.md` to this note.
+- **Open questions:** none.
 
 ## 8 | Audit Notes
 

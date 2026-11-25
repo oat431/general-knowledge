@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Chemistry Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว311"]
+standards: ["ว2.1 ม.5/8-9", "ว2.1 ม.5/12"]
+outcomes: ["เคมี ม.4 G1"]
 ---
 
 # Chemical Bonding: พันธะเคมี

@@ -6,7 +6,9 @@ tags:
   - ipst
 source: "IPST (สสวท.) Computer Science Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว333"]
+standards: ["ว4.2 ม.6/1"]
 ---
 
 # Digital Citizenship: พลเมืองดิจิทัล
@@ -212,4 +214,4 @@ print(password_score("P@ssw0rd!2024"))   # (6, 'Strong')
 - [[09_Computer_Systems_and_Networks]]: network/security concepts underpin online safety
 - [[11_Artificial_Intelligence]]: AI ethics, deepfakes, misinformation
 - [[01_Computational_Thinking]]: ethical computing from the start
-- [[../../Foundation/Society/03_Ethics|Social Science: Ethics]]: broader ethical reasoning
+- [[22_Applied_Ethics_Today|Philosophy: Applied Ethics]]: broader ethical reasoning

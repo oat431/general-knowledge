@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว323"]
+standards: []
+outcomes: ["ชีววิทยา ม.6 G4"]
 ---
 
 # Behavioral Biology: พฤติกรรมวิทยา
@@ -88,7 +91,7 @@ Animals communicate through:
 - **Auditory**: bird songs, whale calls, frog mating calls
 - **Tactile**: grooming, honeybee waggle dance (combines tactile and chemical)
 
-### 3.5 Social Behavior (พฤติกรรมทางสัง셜)
+### 3.5 Social Behavior (พฤติกรรมทางสังคม)
 
 Social behaviors involve interactions between individuals of the same species:
 - **Altruism** (พฤติกรรมเห็นแก่ประโยชน์ผู้อื่น): self-sacrificing behavior explained by kin selection (Hamilton's rule: rB > C)

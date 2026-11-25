@@ -6,7 +6,11 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
+updated: 2026-11-25
 course_codes: ["ว303"]
+standards: ["ว3.1 ม.6/1-7"]
+outcomes: []
+enrichment: true
 ---
 
 # Astrophysics and Cosmology: ฟิสิกส์ดาราศาสตร์และจักรวาลวิทยา

@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว322"]
+updated: 2026-11-25
+course_codes: ["ว322", "ว323"]
+standards: ["ว1.2 ม.4/2-4"]
+outcomes: ["ชีววิทยา ม.5 G4", "ชีววิทยา ม.6 G4"]
 ---
 
 # Human Body Systems: ระบบต่างๆ ของร่างกายมนุษย์
@@ -15,7 +18,7 @@ course_codes: ["ว322"]
 
 The human body (ร่างกายมนุษย์) is organized into multiple organ systems that work together to maintain life. Each system has specialized organs performing coordinated functions: from breaking down food (ระบบย่อยอาหาร) to circulating blood (ระบบไหลเวียน), exchanging gases (ระบบหายใจ), filtering waste (ระบบขับถ่าย), transmitting signals (ระบบประสาท), and regulating hormones (ระบบต่อมไร้ท่อ). The overarching principle is **homeostasis** (สภาวะสมดุล), the maintenance of stable internal conditions.
 
-Understanding human body systems is critical for medicine, health sciences, and biology. At the ม.5 level, students study each system's structure and function in depth, connecting organ-level physiology to cellular processes and chemical principles learned in earlier courses.
+Understanding human body systems is critical for medicine, health sciences, and biology. At the ม.5 and ม.6 levels, students study each system's structure and function in depth, connecting organ-level physiology to cellular processes and chemical principles learned in earlier courses.
 
 ---
 
@@ -26,6 +29,11 @@ Understanding human body systems is critical for medicine, health sciences, and 
 | Semester | Scope | Key Skills |
 |---|---|---|
 | **Semester 2** | Digestive system (organs, enzymes); circulatory system (heart, blood vessels, blood components); respiratory system (gas exchange) | Labeling diagrams, tracing blood flow, analyzing enzyme action and pH effects |
+
+### ม.6 (ว323)
+
+| Semester | Scope | Key Skills |
+|---|---|---|
 | **Semester 2** | Excretory system (kidney, nephron); nervous system (neurons, brain, reflex arc); endocrine system (glands, hormones); reproductive system; homeostasis | Explaining kidney filtration, drawing reflex arcs, matching hormones to functions, analyzing feedback loops |
 
 ---

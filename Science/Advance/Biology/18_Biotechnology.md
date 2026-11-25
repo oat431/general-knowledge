@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว323"]
+updated: 2026-11-25
+course_codes: ["ว321"]
+standards: ["ว1.3 ม.4/5"]
+outcomes: ["ชีววิทยา ม.4 G2"]
 ---
 
 # Biotechnology: เทคโนโลยีชีวภาพ
@@ -21,7 +24,7 @@ Applications range from producing human insulin in bacteria to creating genetica
 
 ## 1 | Course Coverage
 
-### ม.6 (ว323)
+### ม.4 (ว321)
 
 | Semester | Scope | Key Skills |
 |---|---|---|

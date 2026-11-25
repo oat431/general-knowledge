@@ -6,7 +6,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Biology Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว322"]
+updated: 2026-11-25
+course_codes: ["ว322", "ว323"]
+standards: []
+outcomes: ["ชีววิทยา ม.5 G4", "ชีววิทยา ม.6 G4"]
 ---
 
 # Animal Biology: ชีววิทยาของสัตว์
@@ -26,6 +29,11 @@ The study begins with animal tissues (เนื้อเยื่อสัตว
 | Semester | Scope | Key Skills |
 |---|---|---|
 | **Semester 2** | Animal tissues (epithelial, connective, muscle, nervous); invertebrate diversity (Porifera through Arthropoda) | Identifying tissue types microscopically, comparing body plans, analyzing evolutionary trends |
+
+### ม.6 (ว323)
+
+| Semester | Scope | Key Skills |
+|---|---|---|
 | **Semester 2** | Invertebrate diversity (Mollusca, Echinodermata); vertebrate classes (fish through mammals); organ systems overview | Classifying animals by characteristics, comparing organ systems across phyla |
 
 ---

@@ -7,7 +7,10 @@ tags:
   - ipst
 source: "IPST (สสวท.) Physics Curriculum B.E. 2551 (2008, revised 2560/2017)"
 created: 2026-07-30
-course_codes: ["ว301"]
+updated: 2026-11-25
+course_codes: ["ว303"]
+standards: []
+outcomes: ["ฟิสิกส์ ม.6 G4"]
 ---
 
 # Heat and Thermodynamics: ความร้อนและอุณหพลศาสตร์
@@ -22,7 +25,7 @@ For Thai high school physics, students learn the mechanisms of heat transfer, th
 
 ## 1 | Course Coverage
 
-### ม.4 (ว301)
+### ม.6 (ว303)
 
 | Semester | Scope | Key Skills |
 |---|---|---|
