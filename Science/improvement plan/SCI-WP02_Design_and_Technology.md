@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP02
 title: "Design and Technology (ม.1–ม.5)"
-status: submitted
+status: audited
 priority: P1
 closes: [F3, F4, F11]
 depends: none
@@ -222,4 +222,4 @@ standards: ["ว4.1 ม.4/1-5", "ว4.1 ม.5/1"]
 
 ## 10 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.

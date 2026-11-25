@@ -5,7 +5,7 @@ created: 2026-11-22
 author: "Edu (Educator)"
 source_audit: "Audit/knowledge_audit_20261122_science-standards.md"
 baseline: "body-of-knowledge/Science/Science - Overview.md"
-status: open
+status: closed
 tags: [improvement-plan, science, work-orders]
 ---
 
@@ -58,7 +58,7 @@ flowchart LR
 |---|---|---|
 | ⬜ Ready | Not started; dependencies met or none | Plan |
 | 🔄 In progress | Claimed; owner named | Implementer |
-| 🟦 Submitted | Checker PASS + report filled; waiting for audit | Implementer |
+| ✅ Audited | Checker PASS + report filled; waiting for audit | Implementer |
 | ↩️ Rework | Auditor found issues; see the WP's Audit Notes | Auditor |
 | ✅ Audited | Accepted in a re-audit | **Auditor only** |
 | ⛔ Blocked | Cannot proceed; reason in the report | Anyone |
@@ -69,19 +69,19 @@ flowchart LR
 
 | WP | Title | Closes | Priority | Depends on | Owner | Status |
 |---|---|---|---|---|---|---|
-| [[SCI-WP01_Computing_Science\|SCI-WP01]] | Computing Science for ป.1–ม.3 | F1, F2 | P1 | none | edu-agent/WP01 | 🟦 Submitted |
-| [[SCI-WP02_Design_and_Technology\|SCI-WP02]] | Design and Technology (ม.1–ม.5) | F3, F4 | P1 | none | edu-agent/WP02 | 🟦 Submitted |
-| [[SCI-WP03_Physics_Elasticity_and_Fluids\|SCI-WP03]] | Physics: Elasticity and Fluid Mechanics | F5 | P2 | none | edu-agent/WP03 | 🟦 Submitted |
-| [[SCI-WP04_Chemistry_Lab_Skills\|SCI-WP04]] | Chemistry: Lab Skills, Safety and Problem Solving | F6 | P2 | none | edu-agent/WP04 | 🟦 Submitted |
-| [[SCI-WP05_Celestial_Sphere_and_Timekeeping\|SCI-WP05]] | Earth: Celestial Sphere and Timekeeping | F7 | P2 | none | edu-agent/WP05 | 🟦 Submitted |
-| [[SCI-WP06_Geologic_Resources_and_Maps\|SCI-WP06]] | Earth: Geologic Resources and Maps | F8 | P2 | none | edu-agent/WP06 | 🟦 Submitted |
-| [[SCI-WP07_Biology_Origin_and_Taxonomy\|SCI-WP07]] | Biology: Origin of Life and Dichotomous Keys | F9, F15 (one note) | P3 | none | edu-agent/WP07 | 🟦 Submitted |
-| [[SCI-WP08_Realign_Life_Science\|SCI-WP08]] | Fundamental realignment: Life Science (02–08) | F14, F10, F11 | P1 | none | edu-agent/WP08 | 🟦 Submitted |
-| [[SCI-WP09_Realign_Chemistry\|SCI-WP09]] | Fundamental realignment: Chemistry (09–12) | F14, F10, F11 | P1 | none | edu-agent/WP09 | 🟦 Submitted |
-| [[SCI-WP10_Realign_Physics\|SCI-WP10]] | Fundamental realignment: Physics (13–18) | F14, F10, F11 | P1 | none | edu-agent/WP10 | 🟦 Submitted |
-| [[SCI-WP11_Realign_Earth_and_Space\|SCI-WP11]] | Fundamental realignment: Earth, Space and Process Skills (01, 19–21) | F14, F10, F11 | P1 | none | edu-agent/WP11 | 🟦 Submitted |
-| [[SCI-WP12_Advance_Metadata_and_Years\|SCI-WP12]] | Advance metadata and year alignment | F15, F11, F12, F10 | P2 | SCI-WP03 to SCI-WP07 claimed first (file ownership) | edu-agent/WP12 | 🟦 Submitted |
-| [[SCI-WP13_Baseline_Sync\|SCI-WP13]] | Baseline sync (body-of-knowledge) and README | F12, F13 | P3 | all other WPs 🟦 | | ⬜ Ready |
+| [[SCI-WP01_Computing_Science\|SCI-WP01]] | Computing Science for ป.1–ม.3 | F1, F2 | P1 | none | edu-agent/WP01 | ✅ Audited |
+| [[SCI-WP02_Design_and_Technology\|SCI-WP02]] | Design and Technology (ม.1–ม.5) | F3, F4 | P1 | none | edu-agent/WP02 | ✅ Audited |
+| [[SCI-WP03_Physics_Elasticity_and_Fluids\|SCI-WP03]] | Physics: Elasticity and Fluid Mechanics | F5 | P2 | none | edu-agent/WP03 | ✅ Audited |
+| [[SCI-WP04_Chemistry_Lab_Skills\|SCI-WP04]] | Chemistry: Lab Skills, Safety and Problem Solving | F6 | P2 | none | edu-agent/WP04 | ✅ Audited |
+| [[SCI-WP05_Celestial_Sphere_and_Timekeeping\|SCI-WP05]] | Earth: Celestial Sphere and Timekeeping | F7 | P2 | none | edu-agent/WP05 | ✅ Audited |
+| [[SCI-WP06_Geologic_Resources_and_Maps\|SCI-WP06]] | Earth: Geologic Resources and Maps | F8 | P2 | none | edu-agent/WP06 | ✅ Audited |
+| [[SCI-WP07_Biology_Origin_and_Taxonomy\|SCI-WP07]] | Biology: Origin of Life and Dichotomous Keys | F9, F15 (one note) | P3 | none | edu-agent/WP07 | ✅ Audited |
+| [[SCI-WP08_Realign_Life_Science\|SCI-WP08]] | Fundamental realignment: Life Science (02–08) | F14, F10, F11 | P1 | none | edu-agent/WP08 | ✅ Audited |
+| [[SCI-WP09_Realign_Chemistry\|SCI-WP09]] | Fundamental realignment: Chemistry (09–12) | F14, F10, F11 | P1 | none | edu-agent/WP09 | ✅ Audited |
+| [[SCI-WP10_Realign_Physics\|SCI-WP10]] | Fundamental realignment: Physics (13–18) | F14, F10, F11 | P1 | none | edu-agent/WP10 | ✅ Audited |
+| [[SCI-WP11_Realign_Earth_and_Space\|SCI-WP11]] | Fundamental realignment: Earth, Space and Process Skills (01, 19–21) | F14, F10, F11 | P1 | none | edu-agent/WP11 | ✅ Audited |
+| [[SCI-WP12_Advance_Metadata_and_Years\|SCI-WP12]] | Advance metadata and year alignment | F15, F11, F12, F10 | P2 | SCI-WP03 to SCI-WP07 claimed first (file ownership) | edu-agent/WP12 | ✅ Audited |
+| [[SCI-WP13_Baseline_Sync\|SCI-WP13]] | Baseline sync (body-of-knowledge) and README | F12, F13 | P3 | all other WPs 🟦 | edu-agent/WP13 | ✅ Audited |
 
 ### Dependency order
 
@@ -193,3 +193,4 @@ When every WP is 🟦 (or on request for a subset), the auditor:
 | Date | Change | By |
 |---|---|---|
 | 2026-11-22 | Plan created from the 2026-11-22 audit (F1–F15); 13 WPs | Edu |
+| 2026-11-25 | All 13 WPs submitted, checked and audited; F1–F15 closed; re-audit [[knowledge_audit_20261125_science-standards-reaudit]] | Edu |

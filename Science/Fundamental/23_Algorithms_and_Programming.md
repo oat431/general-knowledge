@@ -241,5 +241,5 @@ Each row is a complete problem: an input, a rule and an output.
 - [[06_Algorithms]]: formal algorithm design, sorting and searching
 - [[04_Programming_Fundamentals]]: variables and control flow at ม.4 depth
 - [[22_Technology_and_Engineering]]: the design process the ม.3 application follows
-- `24_Data_and_Information`: the inputs and outputs of every program here
-- `25_Digital_Safety_and_Media_Literacy`: keeping accounts safe while coding
+- [[24_Data_and_Information]]: the inputs and outputs of every program here
+- [[25_Digital_Safety_and_Media_Literacy]]: keeping accounts safe while coding

@@ -103,7 +103,7 @@ def strip_code(text):
 def broken_links(text):
     bad = []
     for raw in re.findall(r'\[\[([^\]]+)\]\]', strip_code(text)):
-        target = re.split(r'\\?\||#', raw, 1)[0].strip()
+        target = re.split(r'[|#]', raw.replace('\\', ''), 1)[0].strip()
         if not target:
             continue
         if target in NAMES or target.split('/')[-1] in NAMES or target in PATHS:

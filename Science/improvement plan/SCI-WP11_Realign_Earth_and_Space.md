@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP11
 title: "Fundamental realignment: Earth, Space and Process Skills (01, 19–21)"
-status: submitted
+status: audited
 priority: P1
 closes: [F14, F10, F11]
 depends: none
@@ -193,4 +193,4 @@ standards: ["ว3.1 ป.1/1-2", "ว3.1 ป.3/1-3", "ว3.1 ป.4/1-3", "ว3.1 
 
 ## 11 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.

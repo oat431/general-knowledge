@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP09
 title: "Fundamental realignment: Chemistry (09–12)"
-status: submitted
+status: audited
 priority: P1
 closes: [F14, F10, F11]
 depends: none
@@ -186,4 +186,4 @@ _No content rules beyond the global gates._
 
 ## 11 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.

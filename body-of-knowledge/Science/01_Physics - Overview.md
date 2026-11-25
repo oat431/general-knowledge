@@ -6,7 +6,7 @@ tags: [overview, physics, math-sci, high-school, ipst]
 
 > **Subject Area:** Physical Sciences for Science-Math High School (สายวิทย์-คณิต ม.4–ม.6)
 > **Course Codes:** ว301 (ม.4), ว302 (ม.5), ว303 (ม.6) | 3 credits each
-> **Total Topics:** ~23 | **Duration:** 3 years (6 semesters)
+> **Total Topics:** ~24 | **Duration:** 3 years (6 semesters)
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Foundation for:** Engineering, Physical Sciences, Earth Science, Astrophysics
 > **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade)
@@ -17,30 +17,31 @@ Physics is the fundamental science of matter, energy, and their interactions. Fo
 
 The curriculum follows สสวท./IPST standards and emphasizes both conceptual understanding and mathematical problem-solving. Laboratory work and real-world applications are integrated throughout. IPST textbooks are freely available at [ipst.ac.th](https://www.ipst.ac.th).
 
-## The ~23 Topic Areas
+## The ~24 Topic Areas
 
-### 🔧 ม.4 (ว301) — Classical Mechanics & Thermodynamics
+### 🔧 ม.4 (ว301): Classical Mechanics
 - [[01_Measurement_and_Scientific_Method]] — SI units, significant figures, dimensional analysis, error analysis, scientific method
 - [[02_Kinematics]] — Displacement, velocity, acceleration, projectile motion, free fall
 - [[03_Dynamics]] — Newton's laws, friction, inclined planes, circular motion, gravity
 - [[04_Work_Energy_and_Power]] — KE, PE, work-energy theorem, conservation of energy, power
 - [[05_Momentum]] — Impulse, conservation of momentum, collisions (elastic, inelastic)
 - [[06_Rotational_Motion]] — Torque, angular velocity, moment of inertia, angular momentum
+
+### ⚡ ม.5 (ว302): Oscillations, Waves, Sound, Electricity and Optics
 - [[07_Oscillations]] — Simple harmonic motion, springs, pendulums, damped oscillations
 - [[08_Waves]] — Wave properties, types (transverse, longitudinal), superposition, standing waves, resonance
 - [[09_Sound]] — Speed of sound, Doppler effect, beats, musical acoustics
-- [[10_Heat_and_Thermodynamics]] — Temperature, heat transfer, thermal expansion, ideal gas law, laws of thermodynamics, entropy, heat engines
-
-### ⚡ ม.5 (ว302) — Electricity, Magnetism & Optics
 - [[11_Electrostatics]] — Coulomb's law, electric field, Gauss's law, electric potential, capacitors
 - [[12_Electric_Circuits]] — Ohm's law, series/parallel circuits, Kirchhoff's laws, RC circuits
-- [[13_Magnetism]] — Magnetic fields, magnetic force on charges/currents, Earth's magnetic field
-- [[14_Electromagnetic_Induction]] — Faraday's law, Lenz's law, generators, transformers, inductance
-- [[15_Electromagnetic_Waves]] — EM spectrum, properties, light as EM wave
 - [[16_Light_and_Optics]] — Reflection, refraction, Snell's law, lenses, mirrors, optical instruments
 - [[17_Wave_Optics]] — Interference, diffraction, polarization
 
-### 🔬 ม.6 (ว303) — Modern Physics
+### 🔬 ม.6 (ว303): Heat, Electromagnetism, Fluids and Modern Physics
+- [[10_Heat_and_Thermodynamics]] — Temperature, heat transfer, thermal expansion, ideal gas law, laws of thermodynamics, entropy, heat engines
+- [[13_Magnetism]] — Magnetic fields, magnetic force on charges/currents, Earth's magnetic field
+- [[14_Electromagnetic_Induction]] — Faraday's law, Lenz's law, generators, transformers, inductance
+- [[15_Electromagnetic_Waves]] — EM spectrum, properties, light as EM wave
+- [[24_Elasticity_and_Fluid_Mechanics]]: Stress, strain, Young's modulus, fluid pressure, buoyancy, surface tension, viscosity, continuity and Bernoulli
 - [[18_Special_Relativity]] — Postulates, time dilation, length contraction, mass-energy equivalence
 - [[19_Quantum_Physics]] — Photoelectric effect, wave-particle duality, de Broglie, uncertainty principle
 - [[20_Atomic_Physics]] — Bohr model, hydrogen atom, energy levels, emission/absorption spectra
@@ -52,15 +53,15 @@ The curriculum follows สสวท./IPST standards and emphasizes both conceptu
 
 | Year | Code | Semester 1 | Semester 2 |
 |---|---|---|---|
-| **ม.4** | ว301 | Measurement, Kinematics, Dynamics, Work/Energy | Momentum, Rotation, Oscillations, Waves, Sound, Thermo |
-| **ม.5** | ว302 | Electrostatics, DC Circuits, Magnetism | EM Induction, EM Waves, Light/Optics, Wave Optics |
-| **ม.6** | ว303 | Special Relativity, Quantum Physics, Atomic Physics | Nuclear Physics, Particle Physics, Astrophysics |
+| **ม.4** | ว301 | Measurement, Kinematics, Dynamics, Work and Energy | Momentum, Rotational Motion |
+| **ม.5** | ว302 | Oscillations, Waves, Sound, Electrostatics | Electric Circuits, Light and Optics, Wave Optics |
+| **ม.6** | ว303 | Heat and Thermodynamics, Elasticity and Fluids, Magnetism | EM Induction, EM Waves, Relativity, Quantum, Atomic, Nuclear, Particle, Astrophysics |
 
 ## Prerequisites
 
 - **Before ม.4:** Basic algebra, trigonometry, unit conversion
 - **Before ม.5:** Kinematics, forces, energy (ว301 physics) + limits/derivatives (ค301 math)
-- **Before ม.6:** Waves, E&M (ว302 physics) + integration (ค302 math)
+- **Before ม.6:** Waves, optics and circuits (ว302 physics) + integration (ค302 math)
 
 ## How Topics Connect
 
@@ -106,7 +107,8 @@ flowchart TD
 - **E&M track:** 11 → 12 → 13 → 14 → 15
 - **Optics:** 16 → 17
 - **Modern physics:** 18 → 19 → 20 → 21 → 22 → 23
-- **Full sequence (recommended):** 01 through 23 in order
+- **Elasticity and fluids:** 24 (needs 03 and 04 first)
+- **Full sequence (recommended):** 01 through 24 in order
 
 ## Related
 

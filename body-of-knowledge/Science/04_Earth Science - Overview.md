@@ -4,9 +4,9 @@ tags: [overview, earth-science, math-sci, high-school, ipst]
 
 # Earth Science — วิทยาศาสตร์โลก
 
-> **Subject Area:** Earth and Space Sciences for Science-Math High School (สายวิทย์-คณิต ม.4–ม.5)
-> **Course Code:** ว341 (elective) | 1.5 credits
-> **Total Topics:** ~10 | **Duration:** 1 year (elective in ม.4 or ม.5)
+> **Subject Area:** Earth and Space Sciences for Science-Math High School (สายวิทย์-คณิต ม.4–ม.6)
+> **Course Codes:** ว341 (ม.4), ว342 (ม.5), ว343 (ม.6) | 1.5 credits each
+> **Total Topics:** ~12 | **Duration:** 3 years (6 semesters)
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Foundation for:** Environmental Science, Geology, Meteorology, Astronomy, Geography
 > **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade)
@@ -15,9 +15,9 @@ tags: [overview, earth-science, math-sci, high-school, ipst]
 
 Earth Science (วิทยาศาสตร์โลก) is the study of our planet — its structure, processes, and place in the universe. For วิทย์-คณิต students, it applies principles from physics, chemistry, and biology to understand the Earth system. The curriculum covers geology, meteorology, oceanography, and astronomy, helping students understand natural phenomena from earthquakes to climate change.
 
-While offered as an elective (ว341) in the Thai วิทย์-คณิต track, earth science concepts are also integrated into physics, chemistry, and biology curricula. The course is typically 1.5 credits and taken in ม.4 or ม.5. IPST textbooks are freely available at [ipst.ac.th](https://www.ipst.ac.th).
+The additional course runs across all three upper-secondary years: geology and geologic resources in ม.4 (ว341), the atmosphere, ocean and climate in ม.5 (ว342), and astronomy in ม.6 (ว343). Earth science concepts are also integrated into physics, chemistry and biology curricula. Each year is typically 1.5 credits. IPST textbooks are freely available at [ipst.ac.th](https://www.ipst.ac.th).
 
-## The ~10 Topic Areas
+## The ~12 Topic Areas
 
 ### 🪨 Geosphere
 - [[01_Minerals_and_Rocks]] — Mineral identification, rock types (igneous, sedimentary, metamorphic), rock cycle
@@ -25,6 +25,7 @@ While offered as an elective (ว341) in the Thai วิทย์-คณิต t
 - [[03_Earthquakes_and_Volcanoes]] — Seismic waves, earthquake measurement (Richter/Mercalli), volcanic types, hazards
 - [[04_Weathering_and_Erosion]] — Weathering types, mass wasting, erosion, soil formation
 - [[05_Earth_History]] — Geological time scale, fossils, dating methods (radiometric, relative)
+- [[12_Geologic_Resources_and_Maps]]: Petroleum and coal formation, exploration and products; topographic and geologic maps
 
 ### 🌤️ Atmosphere & Hydrosphere
 - [[06_Weather_and_Climate]] — Atmospheric layers, weather patterns, fronts, pressure systems, climate zones
@@ -34,14 +35,15 @@ While offered as an elective (ว341) in the Thai วิทย์-คณิต t
 ### 🌌 Astronomy & Environment
 - [[09_Solar_System_and_Astronomy]] — Planets, moons, asteroids, comets, stars, galaxies, cosmology
 - [[10_Climate_Change_and_Environment]] — Greenhouse effect, global warming, carbon cycle, natural resources, hazards, sustainability
+- [[11_Celestial_Sphere_and_Timekeeping]]: Celestial sphere, horizon and equatorial coordinates, solar time, time zones, parallax, star maps
 
 ## Topic Distribution
 
-| Category | Topics |
-|---|---|
-| **Geosphere** | Minerals/Rocks, Plate Tectonics, Earthquakes/Volcanoes, Weathering/Erosion, Earth History |
-| **Atmosphere & Hydrosphere** | Weather/Climate, Oceanography, Water Cycle |
-| **Astronomy & Environment** | Solar System, Climate Change |
+| Year | Code | Topics |
+|---|---|---|
+| **ม.4** | ว341 | Geosphere: Minerals/Rocks, Plate Tectonics, Earthquakes/Volcanoes, Weathering/Erosion, Earth History, Geologic Resources and Maps |
+| **ม.5** | ว342 | Atmosphere and Hydrosphere: Weather/Climate, Oceanography, Water Cycle, Climate Change |
+| **ม.6** | ว343 | Astronomy: Solar System, Celestial Sphere and Timekeeping, Stars and Galaxies, Cosmology |
 
 ## Prerequisites
 
@@ -77,10 +79,10 @@ flowchart TD
 
 ## Reading Paths
 
-- **Geology track:** 01 → 02 → 03 → 04 → 05
+- **Geology track:** 01 → 02 → 03 → 04 → 05 → 12
 - **Environmental track:** 06 → 07 → 08 → 10
-- **Astronomy track:** 09
-- **Full sequence (recommended):** 01 through 10 in order
+- **Astronomy track:** 09 → 11
+- **Full sequence (recommended):** 01 through 12 in order
 
 ## Related
 

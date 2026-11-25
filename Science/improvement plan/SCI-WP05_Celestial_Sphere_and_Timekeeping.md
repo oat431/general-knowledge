@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP05
 title: "Earth: Celestial Sphere and Timekeeping"
-status: submitted
+status: audited
 priority: P2
 closes: [F7, F11]
 depends: none
@@ -111,4 +111,4 @@ course_codes: ["ว343"]
 
 ## 8 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.

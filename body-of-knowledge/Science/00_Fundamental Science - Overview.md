@@ -6,20 +6,20 @@ tags: [overview, fundamental-science, math-sci, primary, lower-secondary, ipst]
 
 > **Subject Area:** Integrated Science for Primary & Lower Secondary (ป.1–ม.3)
 > **Course Codes:** ว111–ว116 (ป.1–ป.6), ว211–ว213 (ม.1–ม.3)
-> **Total Concept Areas:** ~22 | **Duration:** 9 years
+> **Total Concept Areas:** ~25 | **Duration:** 9 years
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
-> **Leads to:** [[01_Physics - Overview|Physics]], [[02_Chemistry - Overview|Chemistry]], [[03_Biology - Overview|Biology]], [[04_Earth Science - Overview|Earth Science]] — ม.4–ม.6
+> **Leads to:** [[01_Physics - Overview|Physics]], [[02_Chemistry - Overview|Chemistry]], [[03_Biology - Overview|Biology]], [[04_Earth Science - Overview|Earth Science]], [[05_Computer Science - Overview|Computer Science]]: ม.4–ม.6; [[06_Design and Technology - Overview|Design and Technology]]: ม.1–ม.5
 > **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade)
 
 ## What Is This?
 
-Fundamental Science (วิทยาศาสตร์พื้นฐาน) is the **integrated** science curriculum covering ป.1 through ม.3 — the nine years before students enter the specialized วิทย์-คณิต track. Unlike ม.4–ม.6 (which splits into Physics, Chemistry, Biology, Earth Science), this level treats all sciences as one connected subject.
+Fundamental Science (วิทยาศาสตร์พื้นฐาน) is the **integrated** science curriculum covering ป.1 through ม.3 — the nine years before students enter the specialized วิทย์-คณิต track. Unlike ม.4–ม.6 (which splits into Physics, Chemistry, Biology, Earth Science, Computer Science and Design and Technology), this level treats all sciences as one connected subject.
 
 A single unit might explore how plants grow (biology), what soil is made of (chemistry/earth science), and how sunlight provides energy (physics) — all together. This integration reflects how the real world works: nature doesn't separate itself into textbook chapters.
 
 The curriculum develops scientific process skills (observing, hypothesizing, experimenting, concluding) alongside content knowledge, building the scientific literacy foundation that all later specialization rests on.
 
-## The ~22 Concept Areas
+## The ~25 Concept Areas
 
 ### 🔬 Process Skills
 - [[Fundamental/01_Scientific_Method]] — Observing, questioning, classifying, measuring, inferring, predicting, hypothesizing, experimenting, variables, data analysis, scientific writing
@@ -53,6 +53,11 @@ The curriculum develops scientific process skills (observing, hypothesizing, exp
 - [[Fundamental/21_Solar_System_and_Astronomy]] — Sun, Moon, stars, planets, Earth's rotation/revolution, Moon phases, constellations, star life cycle (overview), galaxies, light-years
 - [[Fundamental/22_Technology_and_Engineering]] — Tools, simple machines, engineering design process, materials science (intro), STEM applications
 
+### 💻 Computing Science (ว4.2)
+- [[23_Algorithms_and_Programming]]: Computational thinking, algorithms, sequence and loops, conditions, simple programs, debugging
+- [[24_Data_and_Information]]: Data vs information, files and storage, internet search, processing and presenting data, computer systems
+- [[25_Digital_Safety_and_Media_Literacy]]: Safe and ethical ICT use, accounts and passwords, digital rights, licences and copyright, Thai computer law, media literacy
+
 ## Concept Area Progression
 
 | Concept Area | ป.1–3 | ป.4–6 | ม.1–ม.3 |
@@ -79,24 +84,29 @@ The curriculum develops scientific process skills (observing, hypothesizing, exp
 | **Weather & Climate** | Observation, seasons | Water cycle, instruments | Atmosphere, greenhouse effect |
 | **Solar System** | Sun, Moon, stars | Planets, rotation/revolution | Galaxies, star life cycle |
 | **Technology** | Tools, daily life | Simple machines, engineering design | STEM, materials science |
+| **Algorithms & Programming** | Sequence steps, simple programs | Logical reasoning, programs with conditions | Algorithms, programs for problems |
+| **Data & Information** | Store and find files | Search, collect and present data | Data processing, computer systems |
+| **Digital Safety** | Safe ICT use | Digital rights, netiquette | Licences, law, credibility of sources |
 
 ## How This Connects to ม.4–ม.6
 
-The integrated science at this level **directly feeds** into the four specialized subjects:
+The integrated science at this level **directly feeds** into the specialized subjects:
 
 | Fundamental Science Concept | ม.4–ม.6 Subject |
 |---|---|
 | Forces, Motion, Energy, Heat, Light, Sound, Electricity | [[01_Physics - Overview\|Physics (ว301–ว303)]] |
 | Matter, Atoms, Reactions, Acids/Bases | [[02_Chemistry - Overview\|Chemistry (ว311–ว313)]] |
 | Living Things, Cells, Human Body, Plants, Ecosystems | [[03_Biology - Overview\|Biology (ว321–ว323)]] |
-| Rocks, Weather, Solar System, Climate | [[04_Earth Science - Overview\|Earth Science (ว341)]] |
+| Rocks, Weather, Solar System, Climate | [[04_Earth Science - Overview\|Earth Science (ว341–ว343)]] |
+| Algorithms, Data, Digital Safety | [[05_Computer Science - Overview\|Computer Science (ว331–ว333)]] |
+| Technology, Engineering Design | [[06_Design and Technology - Overview\|Design and Technology (ว4.1 ม.1–ม.5)]] |
 
 ## Prerequisites
 
 - **Before ป.1:** Curiosity, basic observation skills, ability to follow instructions
 - **Before ป.4:** Basic classification, measurement, understanding of living vs non-living
 - **Before ม.1:** Ecosystems, basic chemistry, forces, energy concepts
-- **Before ม.4 (ว301/ว311/ว321):** All 22 concept areas at ม.3 level
+- **Before ม.4 (ว301/ว311/ว321):** All 25 concept areas at ม.3 level
 
 ## How Concept Areas Connect
 
@@ -145,14 +155,17 @@ flowchart TD
 - **Chemistry track:** 09 → 10 → 11 → 12
 - **Physics track:** 13 → 14 → 15 → 16 → 17 → 18
 - **Earth science track:** 19 → 20 → 21 → 22
-- **Full sequence (recommended):** 01 through 22 in order
+- **Computing track:** 23 → 24 → 25
+- **Full sequence (recommended):** 01 through 25 in order
 
 ## Related
 
 - [[Body of Knowledge - Overview|← Back to Math-Sci Overview]]
-- [[00_Fundamental Mathematics - Overview|Fundamental Mathematics]] — Math foundation (ป.1–ม.3)
-- [[01_Physics - Overview|Physics]] — The next level for forces, energy, waves (ว301–ว303)
-- [[02_Chemistry - Overview|Chemistry]] — The next level for matter, atoms, reactions (ว311–ว313)
-- [[03_Biology - Overview|Biology]] — The next level for life sciences (ว321–ว323)
-- [[04_Earth Science - Overview|Earth Science]] — The next level for geology, astronomy (ว341)
+- [[00_Fundamental Mathematics - Overview|Fundamental Mathematics]]: Math foundation (ป.1–ม.3)
+- [[01_Physics - Overview|Physics]]: The next level for forces, energy, waves (ว301–ว303)
+- [[02_Chemistry - Overview|Chemistry]]: The next level for matter, atoms, reactions (ว311–ว313)
+- [[03_Biology - Overview|Biology]]: The next level for life sciences (ว321–ว323)
+- [[04_Earth Science - Overview|Earth Science]]: The next level for geology, astronomy (ว341–ว343)
+- [[05_Computer Science - Overview|Computer Science]]: The next level for algorithms, data and digital safety (ว331–ว333)
+- [[06_Design and Technology - Overview|Design and Technology]]: The next level for engineering design projects (ว4.1 ม.4–ม.5)
 - **IPST Textbooks:** [ipst.ac.th](https://www.ipst.ac.th) — Free PDF textbooks for all levels

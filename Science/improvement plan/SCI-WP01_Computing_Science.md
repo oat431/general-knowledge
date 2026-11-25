@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP01
 title: "Computing Science for ป.1–ม.3"
-status: submitted
+status: audited
 priority: P1
 closes: [F1, F2, F11]
 depends: none
@@ -391,4 +391,4 @@ The official content statements for each grade (they cover all three notes). Use
 
 ## 11 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.

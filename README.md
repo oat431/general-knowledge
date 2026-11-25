@@ -16,7 +16,7 @@ The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 lear
 |---|---|---:|
 | [ภาษาไทย/](https://github.com/oat431/general-knowledge/tree/main/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2) | Thai Language: 5 learning strands, reading to literature | 99 |
 | [English Skill/](https://github.com/oat431/general-knowledge/tree/main/English%20Skill) | English: 4 strands + a teaching-ordered grammar/skills guide (01 to 19) | 90 |
-| [Science/](https://github.com/oat431/general-knowledge/tree/main/Science) | Fundamental + Physics, Chemistry, Biology, Earth Science, Computer Science, with cheat sheets (count excludes `improvement plan/`) | 114 |
+| [Science/](https://github.com/oat431/general-knowledge/tree/main/Science) | Fundamental + Physics, Chemistry, Biology, Earth Science, Computer Science, Design and Technology, with cheat sheets (count excludes `improvement plan/`) | 122 |
 | [Mathematics/](https://github.com/oat431/general-knowledge/tree/main/Mathematics) | Fundamental (ป.1–ม.3) + Advanced Sci-Math (ม.4–ม.6), with cheat sheets | 51 |
 | [Social Studies/](https://github.com/oat431/general-knowledge/tree/main/Social%20Studies) | 5 strands: Religion, Civics, Economics, History, Geography | 68 |
 | [work-careers-technology/](https://github.com/oat431/general-knowledge/tree/main/work-careers-technology) | 5 strands: Home Economics, Agriculture, Crafts & Industry, Career Education, Technology | 27 |
@@ -39,7 +39,7 @@ The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 lear
 
 | Folder | What lives there | Notes |
 |---|---|---:|
-| [body-of-knowledge/](https://github.com/oat431/general-knowledge/tree/main/body-of-knowledge) | Curriculum BOK maps: per-area overviews with strands and course codes | 61 |
+| [body-of-knowledge/](https://github.com/oat431/general-knowledge/tree/main/body-of-knowledge) | Curriculum BOK maps: per-area overviews with strands and course codes | 62 |
 | [Audit/](https://github.com/oat431/general-knowledge/tree/main/Audit) | Gap audits and build specs that drive expansions | 6 |
 | `<Subject>/improvement plan/` | Work orders that close audit findings, one folder per subject: plan + tracker, shared spec, one brief per work package, official-indicator reference, checker tool. Current: [Science/improvement plan/](https://github.com/oat431/general-knowledge/tree/main/Science/improvement%20plan) | 16 |
 
@@ -94,11 +94,11 @@ flowchart TD
 
 ### Curriculum core
 
-Entry map: [Body of Knowledge: Overview](https://github.com/oat431/general-knowledge/blob/main/body-of-knowledge/Body%20of%20Knowledge%20-%20Overview.md) (strands, concept-area counts, and course codes ค111–ค303, ว111–ว341).
+Entry map: [Body of Knowledge: Overview](https://github.com/oat431/general-knowledge/blob/main/body-of-knowledge/Body%20of%20Knowledge%20-%20Overview.md) (strands, concept-area counts, and course codes ค111–ค303, ว111–ว343).
 
 - **[ภาษาไทย/](https://github.com/oat431/general-knowledge/tree/main/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2)** ([ภาพรวม](https://github.com/oat431/general-knowledge/blob/main/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2/00_%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%A3%E0%B8%A7%E0%B8%A1.md)): 5 strands, การอ่าน, การเขียน, การฟัง การดู และการพูด, หลักการใช้ภาษาไทย, วรรณคดีและวรรณกรรม, about 75 concept areas.
 - **[English Skill/](https://github.com/oat431/general-knowledge/tree/main/English%20Skill)** ([English Skill Content](https://github.com/oat431/general-knowledge/blob/main/English%20Skill/English%20Skill%20Content.md)): a practical guide for teaching English to Thai adults who rarely speak it. Numbered in teaching order: 01–08 grammar foundation, 09–14 TOEFL/IELTS prep, 15 TOEIC, 16–19 the national 4-strand curriculum (OBEC standards).
-- **[Science/](https://github.com/oat431/general-knowledge/tree/main/Science)** ([Cheat Sheet Index](https://github.com/oat431/general-knowledge/blob/main/Science/Cheat_Sheet/00_Index.md)): fundamental science (ป.1–ม.3) then the 5 specialized tracks of ม.4–ม.6: Physics, Chemistry, Biology, Earth Science, Computer Science.
+- **[Science/](https://github.com/oat431/general-knowledge/tree/main/Science)** ([Cheat Sheet Index](https://github.com/oat431/general-knowledge/blob/main/Science/Cheat_Sheet/00_Index.md)): fundamental science (ป.1–ม.3) then the 6 specialized tracks of ม.4–ม.6: Physics, Chemistry, Biology, Earth Science, Computer Science, Design and Technology.
 - **[Mathematics/](https://github.com/oat431/general-knowledge/tree/main/Mathematics)** ([Cheat Sheet Index](https://github.com/oat431/general-knowledge/blob/main/Mathematics/Cheat_Sheet/00_Index.md)): fundamental mathematics (ป.1–ม.3) then advanced Sci-Math (ม.4–ม.6).
 - **[Social Studies/](https://github.com/oat431/general-knowledge/tree/main/Social%20Studies)**: Religion/Morality/Ethics, Civics, Economics (including sufficiency economy), History, Geography: about 94 concept areas.
 - **[work-careers-technology/](https://github.com/oat431/general-knowledge/tree/main/work-careers-technology)**, **[Art/](https://github.com/oat431/general-knowledge/tree/main/Art)**, **[Health-PE/](https://github.com/oat431/general-knowledge/tree/main/Health-PE)**: one `00_overview` per strand, ป.1 through ม.6.

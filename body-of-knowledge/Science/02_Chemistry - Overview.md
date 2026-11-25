@@ -6,7 +6,7 @@ tags: [overview, chemistry, math-sci, high-school, ipst]
 
 > **Subject Area:** Chemical Sciences for Science-Math High School (สายวิทย์-คณิต ม.4–ม.6)
 > **Course Codes:** ว311 (ม.4), ว312 (ม.5), ว313 (ม.6) | 3 credits each
-> **Total Topics:** ~20 | **Duration:** 3 years (6 semesters)
+> **Total Topics:** ~21 | **Duration:** 3 years (6 semesters)
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Foundation for:** Medicine, Pharmacy, Chemical Engineering, Materials Science, Biochemistry
 > **Parent map:** [[Science - Overview|Science: Strands and Standards Map]] (official standards ว1.1–ว4.2 by grade)
@@ -17,18 +17,19 @@ Chemistry is the science of matter — its composition, structure, properties, a
 
 The curriculum follows สสวท./IPST standards with emphasis on both theoretical understanding and laboratory skills. Students learn to think at the molecular level while connecting to real-world applications. IPST textbooks are freely available at [ipst.ac.th](https://www.ipst.ac.th).
 
-## The ~20 Topic Areas
+## The ~21 Topic Areas
 
-### 🧱 ม.4 (ว311) — Foundations & Physical Chemistry
+### 🧱 ม.4 (ว311): Foundations and Physical Chemistry
 - [[01_Atomic_Structure]] — Subatomic particles, electron configuration, quantum numbers, periodic trends
 - [[02_Periodic_Table]] — Groups, periods, properties, trends (electronegativity, ionization energy, atomic radius)
 - [[03_Chemical_Bonding]] — Ionic, covalent, metallic bonds, Lewis structures, VSEPR, molecular geometry
 - [[04_Intermolecular_Forces]] — Van der Waals, hydrogen bonding, dipole-dipole, effects on physical properties
 - [[05_Stoichiometry]] — Mole concept, molar mass, balancing equations, limiting reagent, percent yield
 - [[06_Solutions]] — Concentration units, solubility, colligative properties, dilution
-- [[07_Gases]] — Gas laws (Boyle, Charles, Avogadro, ideal gas law), kinetic molecular theory
+- [[21_Lab_Skills_Safety_and_Problem_Solving]]: Lab safety and GHS pictograms, Safety Data Sheets, equipment and measurement, planning and reporting an experiment (ม.4); integrated chemistry problem solving (ม.6)
 
-### ⚗️ ม.5 (ว312) — Reactions & Equilibrium
+### ⚗️ ม.5 (ว312): Gases, Reactions and Equilibrium
+- [[07_Gases]] — Gas laws (Boyle, Charles, Avogadro, ideal gas law), kinetic molecular theory
 - [[08_Acids_and_Bases]] — Arrhenius, Brønsted-Lowry, Lewis theories, pH, buffers, titration
 - [[09_Chemical_Equilibrium]] — Le Chatelier's principle, equilibrium constants (Kc, Kp), ICE tables
 - [[10_Ionic_Equilibrium]] — Solubility product (Ksp), common ion effect, precipitation
@@ -36,7 +37,7 @@ The curriculum follows สสวท./IPST standards with emphasis on both theore
 - [[12_Reaction_Kinetics]] — Rate laws, order of reactions, activation energy, Arrhenius equation, catalysis
 - [[13_Electrochemistry]] — Galvanic cells, electrolytic cells, standard electrode potentials, Nernst equation, electrolysis, corrosion
 
-### 🧬 ม.6 (ว313) — Organic & Applied Chemistry
+### 🧬 ม.6 (ว313): Organic and Applied Chemistry
 - [[14_Organic_Fundamentals]] — Hydrocarbons, functional groups, nomenclature (IUPAC), isomerism
 - [[15_Organic_Reactions]] — Addition, substitution, elimination, oxidation-reduction of organic compounds
 - [[16_Organic_Compounds_by_Functional_Group]] — Alcohols, aldehydes, ketones, carboxylic acids, esters, amines, amides
@@ -49,8 +50,8 @@ The curriculum follows สสวท./IPST standards with emphasis on both theore
 
 | Year | Code | Semester 1 | Semester 2 |
 |---|---|---|---|
-| **ม.4** | ว311 | Atomic Structure, Periodic Table, Bonding, IMFs | Stoichiometry, Solutions, Gases |
-| **ม.5** | ว312 | Acids & Bases, Equilibrium, Ionic Equilibrium | Thermochemistry, Kinetics, Electrochemistry |
+| **ม.4** | ว311 | Atomic Structure, Periodic Table, Bonding, IMFs, Lab Safety | Stoichiometry, Solutions |
+| **ม.5** | ว312 | Gases, Acids and Bases, Equilibrium, Ionic Equilibrium | Thermochemistry, Kinetics, Electrochemistry |
 | **ม.6** | ว313 | Organic Fundamentals, Organic Reactions, Functional Groups | Polymers, Biochemistry, Qual Analysis, Industrial |
 
 ## Prerequisites
@@ -96,11 +97,11 @@ flowchart TD
 
 ## Reading Paths
 
-- **Foundations first:** 01 → 02 → 03 → 04 → 05 → 06 → 07
+- **Foundations first:** 21 → 01 → 02 → 03 → 04 → 05 → 06 → 07
 - **Reactions track:** 08 → 09 → 10 → 11 → 12 → 13
 - **Organic track:** 14 → 15 → 16 → 17 → 18 → 19 → 20
 - **Medicine/Pharma prep:** 01 → 03 → 05 → 08 → 14 → 16 → 18
-- **Full sequence (recommended):** 01 through 20 in order
+- **Full sequence (recommended):** 01 through 21 in order
 
 ## Related
 

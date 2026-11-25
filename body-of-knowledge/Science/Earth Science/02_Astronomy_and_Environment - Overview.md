@@ -4,7 +4,7 @@ tags: [overview, advanced-science, earth-science, astronomy, environment, high-s
 
 # Astronomy and Environment — ดาราศาสตร์และสิ่งแวดล้อม
 
-> **Category:** Earth Science (ว341, elective)
+> **Category:** Earth Science (ว342, ว343)
 > **Covering:** Solar System, Stars/Galaxies/Cosmology, Climate Change, Natural Resources, Hazards
 
 ## Overview
@@ -20,16 +20,16 @@ Astronomy takes us beyond Earth — to planets, stars, and galaxies. Environment
 | # | Topic | Thai | Key Content |
 |---|---|---|---|
 | 09 | [[09_Solar_System_and_Astronomy|Solar System]] | ระบบสุริยะ | Planets, moons, asteroids, comets, formation theories |
-| 10 | [[Stars and Galaxies]] | ดาวฤกษ์และกาแล็กซี | Stellar evolution, H-R diagram, galaxies, Big Bang, cosmology |
-| 11 | [[Space Exploration]] | การสำรวจอวกาศ | Telescopes, satellites, space missions, Thai space program |
+| 10 | [[23_Astrophysics_and_Cosmology\|Stars and Galaxies]] | ดาวฤกษ์และกาแล็กซี | Stellar evolution, H-R diagram, galaxies, Big Bang, cosmology |
+| 11 | [[09_Solar_System_and_Astronomy\|Space Exploration]] | การสำรวจอวกาศ | Telescopes, satellites, space missions, Thai space program |
 
 ### Environment
 
 | # | Topic | Thai | Key Content |
 |---|---|---|---|
 | 12 | [[10_Climate_Change_and_Environment|Climate Change]] | การเปลี่ยนแปลงสภาพภูมิอากาศ | Greenhouse effect, global warming, carbon cycle, mitigation |
-| 13 | [[Natural Resources]] | ทรัพยากรธรรมชาติ | Renewable/non-renewable, energy resources, minerals, forests |
-| 14 | [[Natural Hazards]] | ภัยพิบัติทางธรรมชาติ | Floods, tsunamis, landslides, drought, preparedness |
+| 13 | [[12_Geologic_Resources_and_Maps\|Natural Resources]] | ทรัพยากรธรรมชาติ | Renewable/non-renewable, energy resources, minerals, forests |
+| 14 | [[03_Earthquakes_and_Volcanoes\|Natural Hazards]] | ภัยพิบัติทางธรรมชาติ | Floods, tsunamis, landslides, drought, preparedness |
 
 ---
 

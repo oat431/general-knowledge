@@ -10,14 +10,14 @@ source: "ตัวชี้วัดและสาระการเรีย�
 > **Official structure:** 4 strands (สาระ), 10 standards (มาตรฐาน ว1.1–ว4.2), **415 core indicators (ตัวชี้วัด)**, plus **315 additional learning outcomes (ผลการเรียนรู้เพิ่มเติม)** for the ม.4–ม.6 science track
 > **Source:** OBEC/IPST indicator book, revised B.E. 2560 (2017), under the Basic Education Core Curriculum B.E. 2551
 > **Coverage audit:** [[knowledge_audit_20261122_science-standards]] (how well the vault covers these standards: marks, gaps, findings)
-> **Children of this map:** [[00_Fundamental Science - Overview|Fundamental Science]], [[01_Physics - Overview|Physics]], [[02_Chemistry - Overview|Chemistry]], [[03_Biology - Overview|Biology]], [[04_Earth Science - Overview|Earth Science]], [[05_Computer Science - Overview|Computer Science]]
+> **Children of this map:** [[00_Fundamental Science - Overview|Fundamental Science]], [[01_Physics - Overview|Physics]], [[02_Chemistry - Overview|Chemistry]], [[03_Biology - Overview|Biology]], [[04_Earth Science - Overview|Earth Science]], [[05_Computer Science - Overview|Computer Science]], [[06_Design and Technology - Overview|Design and Technology]]
 
 ## What Is This?
 
-The six overviews in this folder organize science **by topic**, the way the vault is built. The Thai curriculum organizes it **by standard**: every report card, lesson plan and school curriculum document says things like `ว 2.3 ม.3/6`. This note puts the two side by side.
+The seven overviews in this folder organize science **by topic**, the way the vault is built. The Thai curriculum organizes it **by standard**: every report card, lesson plan and school curriculum document says things like `ว 2.3 ม.3/6`. This note puts the two side by side.
 
 - **Official lens:** 4 strands → 10 standards → indicators per grade
-- **Vault lens:** `Science/Fundamental` (22 notes) + `Science/Advance` (5 tracks, 85 notes)
+- **Vault lens:** `Science/Fundamental` (25 notes) + `Science/Advance` (6 tracks, 90 notes)
 - **This map:** one grid (standard × grade), with each cell linked to the notes that teach it
 - **Not in this map:** coverage judgments. Whether those notes are complete is audited separately in [[knowledge_audit_20261122_science-standards]]
 
@@ -77,8 +77,8 @@ The vault's `Advance/` tracks map to the **additional** layer. Computing has no 
 | **ว2.3** | พลังงาน การถ่ายโอนพลังงาน คลื่น เสียง แสง คลื่นแม่เหล็กไฟฟ้า | Energy, heat, electricity, waves, sound, light | [[14_Energy]], [[15_Heat_and_Temperature]], [[16_Light]], [[17_Sound]], [[18_Electricity_and_Magnetism]] |
 | **ว3.1** | เอกภพ กาแล็กซี ดาวฤกษ์ ระบบสุริยะ เทคโนโลยีอวกาศ | Universe, stars, solar system, space technology | [[21_Solar_System_and_Astronomy]] |
 | **ว3.2** | ระบบโลก การเปลี่ยนแปลงภายในโลกและบนผิวโลก ธรณีพิบัติภัย ลมฟ้าอากาศและภูมิอากาศ | Earth systems, geology, hazards, weather and climate | [[19_Rocks_Minerals_Soil]], [[20_Weather_and_Climate]] |
-| **ว4.1** | เทคโนโลยีเพื่อการดำรงชีวิต กระบวนการออกแบบเชิงวิศวกรรม | Design and Technology (การออกแบบและเทคโนโลยี) | [[22_Technology_and_Engineering]] |
-| **ว4.2** | แนวคิดเชิงคำนวณ การแก้ปัญหาอย่างเป็นขั้นตอน ใช้ ICT อย่างรู้เท่าทันและมีจริยธรรม | Computing Science (วิทยาการคำนวณ) | `Advance/Computer Science` (ม.4+) |
+| **ว4.1** | เทคโนโลยีเพื่อการดำรงชีวิต กระบวนการออกแบบเชิงวิศวกรรม | Design and Technology (การออกแบบและเทคโนโลยี) | [[22_Technology_and_Engineering]], [[01_Engineering_Design_and_Technology_Projects]] |
+| **ว4.2** | แนวคิดเชิงคำนวณ การแก้ปัญหาอย่างเป็นขั้นตอน ใช้ ICT อย่างรู้เท่าทันและมีจริยธรรม | Computing Science (วิทยาการคำนวณ) | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]], `Advance/Computer Science` (ม.4+) |
 
 **Cross-cutting:** [[01_Scientific_Method]] has no standard of its own. Science process skills are built into the indicators of every standard (verbs such as สังเกต, ทดลอง, สร้างแบบจำลอง, สืบค้นข้อมูล).
 
@@ -246,22 +246,22 @@ Each row lists what the indicators ask for and the vault notes that teach it. "n
 | ม.1 | 5 | Core ideas of technology; identify a problem; design, test and improve a solution; use materials, tools, mechanisms and electronics safely | [[22_Technology_and_Engineering]] |
 | ม.2 | 5 | Predict technology trends; community problems; same design cycle at greater depth | [[22_Technology_and_Engineering]] |
 | ม.3 | 5 | Technology change and its causes; community or local problems; design cycle with justification; sensors, microcontrollers | [[22_Technology_and_Engineering]] |
-| ม.4 | 5 | Technology systems and their effects; engineering design for real problems | none |
-| ม.5 | 1 | Interdisciplinary technology project | none |
+| ม.4 | 5 | Technology systems and their effects; engineering design for real problems | [[01_Engineering_Design_and_Technology_Projects]] |
+| ม.5 | 1 | Interdisciplinary technology project | [[01_Engineering_Design_and_Technology_Projects]] |
 
 #### ว4.2: Computing Science (วิทยาการคำนวณ)
 
 | Grade | # | What students do | Vault notes |
 |---|---|---|---|
-| ป.1 | 5 | Trial-and-error problem solving; sequence steps; simple programs (unplugged or software); store and retrieve files; safe ICT use | none |
-| ป.2 | 4 | Sequence steps; simple programs; organize and search files; safe ICT use | none |
-| ป.3 | 5 | Algorithms; simple programs; search the internet; collect, process and present data; safe ICT use | none |
-| ป.4 | 5 | Logical reasoning; design and write programs (e.g. Scratch); evaluate search results; present data; digital rights | none |
-| ป.5 | 5 | Logical reasoning; programs with conditions; communicate online; data and information; netiquette | none |
-| ป.6 | 4 | Logical reasoning in design; programs to solve problems; effective search; collaborate online safely | none |
-| ม.1 | 4 | Abstraction in algorithms; programs for math and science problems; primary data processing; safe IT and licensing | [[01_Computational_Thinking]], [[04_Programming_Fundamentals]] |
-| ม.2 | 4 | Computational thinking in algorithms; programs with logic and functions; how computer and communication systems work; safe IT | [[06_Algorithms]], [[05_Functions_and_Modularity]], [[09_Computer_Systems_and_Networks]] |
-| ม.3 | 4 | Build an application integrated with another subject; data processing; evaluate credibility and media literacy; safe IT | [[10_Databases]], [[12_Digital_Citizenship]] |
+| ป.1 | 5 | Trial-and-error problem solving; sequence steps; simple programs (unplugged or software); store and retrieve files; safe ICT use | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]] |
+| ป.2 | 4 | Sequence steps; simple programs; organize and search files; safe ICT use | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]] |
+| ป.3 | 5 | Algorithms; simple programs; search the internet; collect, process and present data; safe ICT use | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]] |
+| ป.4 | 5 | Logical reasoning; design and write programs (e.g. Scratch); evaluate search results; present data; digital rights | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]] |
+| ป.5 | 5 | Logical reasoning; programs with conditions; communicate online; data and information; netiquette | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]] |
+| ป.6 | 4 | Logical reasoning in design; programs to solve problems; effective search; collaborate online safely | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]] |
+| ม.1 | 4 | Abstraction in algorithms; programs for math and science problems; primary data processing; safe IT and licensing | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]], [[01_Computational_Thinking]], [[04_Programming_Fundamentals]] |
+| ม.2 | 4 | Computational thinking in algorithms; programs with logic and functions; how computer and communication systems work; safe IT | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]], [[06_Algorithms]], [[05_Functions_and_Modularity]], [[09_Computer_Systems_and_Networks]] |
+| ม.3 | 4 | Build an application integrated with another subject; data processing; evaluate credibility and media literacy; safe IT | [[23_Algorithms_and_Programming]], [[24_Data_and_Information]], [[25_Digital_Safety_and_Media_Literacy]], [[10_Databases]], [[12_Digital_Citizenship]] |
 | ม.4 | 1 | Computing project integrated with other subjects | `Advance/Computer Science` (12 notes) |
 | ม.5 | 1 | Use data, digital media and IT to solve problems or add value | `Advance/Computer Science` |
 | ม.6 | 1 | Share information safely and ethically; impact of IT on life, work and society | [[12_Digital_Citizenship]], [[11_Artificial_Intelligence]] |
@@ -282,7 +282,7 @@ Counts are learning outcomes (ผลการเรียนรู้). Each sub
 | 3 | Plant structure, gas exchange, transport, photosynthesis, reproduction, responses | · | 18 | · | [[11_Plant_Biology]] |
 | 4 | Animal and human systems: digestion, respiration, circulation, immunity, excretion (ม.5); nervous system, movement, reproduction, hormones, behaviour (ม.6) | · | 21 | 19 | [[12_Animal_Biology]], [[13_Human_Body_Systems]], [[14_Immune_System]], [[15_Human_Reproduction_and_Development]], [[19_Behavioral_Biology]] |
 | 5 | Ecosystems, biomes, succession, populations, resources and environment | · | · | 13 | [[16_Ecology]], [[17_Environmental_Science]] |
-| | **Total** | **32** | **39** | **37** | Enrichment beyond the outcome groups: [[10_Microbiology]], [[20_Bioethics]] |
+| | **Total** | **32** | **39** | **37** | Support beyond the counted outcomes: [[10_Microbiology]] (the ม.6 G2 microorganism groups in more depth), [[20_Bioethics]] (no official outcome) |
 
 ### เคมี (Chemistry): 96 outcomes
 
@@ -290,7 +290,7 @@ Counts are learning outcomes (ผลการเรียนรู้). Each sub
 |---|---|---|---|---|---|
 | 1 | Atomic structure, periodic table, bonding (ม.4); gases (ม.5); organic compounds and polymers (ม.6) | 21 | 6 | 15 | [[01_Atomic_Structure]], [[02_Periodic_Table]], [[03_Chemical_Bonding]], [[04_Intermolecular_Forces]], [[07_Gases]], [[14_Organic_Fundamentals]], [[15_Organic_Reactions]], [[16_Organic_Compounds_by_Functional_Group]], [[17_Polymers]] |
 | 2 | Equations and stoichiometry (ม.4); rates, equilibrium, acid–base, redox and electrochemical cells (ม.5) | 7 | 32 | · | [[05_Stoichiometry]], [[12_Reaction_Kinetics]], [[09_Chemical_Equilibrium]], [[08_Acids_and_Bases]], [[10_Ionic_Equilibrium]], [[13_Electrochemistry]] |
-| 3 | Lab practice and safety, units, mole, formulas, concentration, colligative properties (ม.4); integrated chemistry problem solving (ม.6) | 11 | · | 4 | [[05_Stoichiometry]], [[06_Solutions]] |
+| 3 | Lab practice and safety, units, mole, formulas, concentration, colligative properties (ม.4); integrated chemistry problem solving (ม.6) | 11 | · | 4 | [[05_Stoichiometry]], [[06_Solutions]], [[21_Lab_Skills_Safety_and_Problem_Solving]] |
 | | **Total** | **39** | **38** | **19** | Support and enrichment: [[11_Thermochemistry]] (the 2560 outcomes mention bond energy but not enthalpy), [[18_Biochemistry]] (2560 moved biomolecules to Biology), [[19_Qualitative_Analysis]], [[20_Industrial_and_Applied_Chemistry]] |
 
 ### ฟิสิกส์ (Physics): 67 outcomes
@@ -300,16 +300,16 @@ Counts are learning outcomes (ผลการเรียนรู้). Each sub
 | 1 | Measurement, linear motion, Newton's laws, gravitation, friction, static equilibrium, work and energy, momentum, projectile and circular motion | 17 | · | · | [[01_Measurement_and_Scientific_Method]], [[02_Kinematics]], [[03_Dynamics]], [[04_Work_Energy_and_Power]], [[05_Momentum]], [[06_Rotational_Motion]] |
 | 2 | Simple harmonic motion, waves, sound, light | · | 13 | · | [[07_Oscillations]], [[08_Waves]], [[09_Sound]], [[16_Light_and_Optics]], [[17_Wave_Optics]] |
 | 3 | Electrostatics, DC circuits (ม.5); magnetism, induction, AC, EM waves and communication (ม.6) | · | 11 | 8 | [[11_Electrostatics]], [[12_Electric_Circuits]], [[13_Magnetism]], [[14_Electromagnetic_Induction]], [[15_Electromagnetic_Waves]] |
-| 4 | Heat and ideal gases; elasticity and Young's modulus; fluids (pressure, buoyancy, surface tension, viscosity, Bernoulli); quantum, atomic, nuclear and particle physics | · | · | 18 | [[10_Heat_and_Thermodynamics]], [[19_Quantum_Physics]], [[20_Atomic_Physics]], [[21_Nuclear_Physics]], [[22_Particle_Physics]] |
+| 4 | Heat and ideal gases; elasticity and Young's modulus; fluids (pressure, buoyancy, surface tension, viscosity, Bernoulli); quantum, atomic, nuclear and particle physics | · | · | 18 | [[10_Heat_and_Thermodynamics]], [[24_Elasticity_and_Fluid_Mechanics]], [[19_Quantum_Physics]], [[20_Atomic_Physics]], [[21_Nuclear_Physics]], [[22_Particle_Physics]] |
 | | **Total** | **17** | **24** | **26** | Enrichment: [[18_Special_Relativity]] (not in the 2560 outcomes), [[23_Astrophysics_and_Cosmology]] (overlaps Earth group 3), the moment-of-inertia and angular-momentum parts of [[06_Rotational_Motion]] |
 
 ### โลก ดาราศาสตร์ และอวกาศ (Earth, Astronomy and Space): 44 outcomes
 
 | Group | Focus | ม.4 | ม.5 | ม.6 | Vault notes |
 |---|---|---|---|---|---|
-| 1 | Earth's interior, plate tectonics, volcanoes, earthquakes, tsunamis, minerals and rocks, stratigraphy, petroleum exploration, topographic maps | 12 | · | · | [[01_Minerals_and_Rocks]], [[02_Plate_Tectonics]], [[03_Earthquakes_and_Volcanoes]], [[04_Weathering_and_Erosion]], [[05_Earth_History]] |
+| 1 | Earth's interior, plate tectonics, volcanoes, earthquakes, tsunamis, minerals and rocks, stratigraphy, petroleum exploration, topographic maps | 12 | · | · | [[01_Minerals_and_Rocks]], [[02_Plate_Tectonics]], [[03_Earthquakes_and_Volcanoes]], [[04_Weathering_and_Erosion]], [[05_Earth_History]], [[12_Geologic_Resources_and_Maps]] |
 | 2 | Earth's energy balance, atmospheric and ocean circulation, clouds and stability, fronts, climate change, weather symbols and forecasting | · | 13 | · | [[06_Weather_and_Climate]], [[07_Oceanography]], [[08_Water_Cycle_and_Hydrology]], [[10_Climate_Change_and_Environment]] |
-| 3 | Big Bang, galaxies, stellar energy and evolution, stellar distance, the Sun, celestial sphere, solar time, space exploration | · | · | 19 | [[09_Solar_System_and_Astronomy]], [[23_Astrophysics_and_Cosmology]] |
+| 3 | Big Bang, galaxies, stellar energy and evolution, stellar distance, the Sun, celestial sphere, solar time, space exploration | · | · | 19 | [[09_Solar_System_and_Astronomy]], [[11_Celestial_Sphere_and_Timekeeping]], [[23_Astrophysics_and_Cosmology]] |
 | | **Total** | **12** | **13** | **19** | |
 
 ### Computing (no official additional outcomes)
@@ -320,7 +320,7 @@ The 2560 indicator book defines additional outcomes for the four science subject
 
 ## Vault → Standard Reverse Index
 
-| Vault note (Fundamental) | Standards and grades it serves |
+| Vault note | Standards and grades it serves |
 |---|---|
 | [[01_Scientific_Method]] | Cross-cutting process skills (all standards) |
 | [[02_Living_Things]] | ว1.3 ป.2, ป.4 |
@@ -344,6 +344,14 @@ The 2560 indicator book defines additional outcomes for the four science subject
 | [[20_Weather_and_Climate]] | ว2.2 ม.1 · ว3.2 ป.3, ป.5, ป.6, ม.1 |
 | [[21_Solar_System_and_Astronomy]] | ว3.1 ป.1–ป.6, ม.3 |
 | [[22_Technology_and_Engineering]] | ว4.1 ม.1–ม.3 · ว2.3 ม.2 (simple machines) |
+| [[23_Algorithms_and_Programming]] | ว4.2 ป.1–ม.3 (problem solving, algorithms, programming) |
+| [[24_Data_and_Information]] | ว4.2 ป.1–ม.3 (data and information, files, search, processing and presentation) |
+| [[25_Digital_Safety_and_Media_Literacy]] | ว4.2 ป.1–ม.3 (safe and ethical ICT, credibility, licences and law) |
+| [[01_Engineering_Design_and_Technology_Projects]] | ว4.1 ม.4, ม.5 (engineering design projects) |
+| [[24_Elasticity_and_Fluid_Mechanics]] | ฟิสิกส์ ม.6 G4/2-6 (additional outcomes) |
+| [[21_Lab_Skills_Safety_and_Problem_Solving]] | เคมี ม.4 G3/1-3 · เคมี ม.6 G3 (additional outcomes) |
+| [[11_Celestial_Sphere_and_Timekeeping]] | โลก ม.6 G3/8, G3/13-17, G3/19 (additional outcomes) |
+| [[12_Geologic_Resources_and_Maps]] | โลก ม.4 G1/10-12 (additional outcomes) |
 
 ---
 
@@ -359,6 +367,7 @@ This map is the **baseline**: it changes only when the curriculum changes. How w
 - [[knowledge_audit_20261122_science-standards]]: the coverage audit against this map
 - [[00_Fundamental Science - Overview]]: the topic view of ป.1–ม.3 (strands 1–3 plus ว4.1)
 - [[05_Computer Science - Overview]]: the ม.4+ view of ว4.2
+- [[06_Design and Technology - Overview]]: the ม.1–ม.5 view of ว4.1
 - [[01_Physics - Overview]], [[02_Chemistry - Overview]], [[03_Biology - Overview]], [[04_Earth Science - Overview]]: the additional-layer tracks
 
 ## References

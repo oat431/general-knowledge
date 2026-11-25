@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP06
 title: "Earth: Geologic Resources and Maps"
-status: submitted
+status: audited
 priority: P2
 closes: [F8, F11]
 depends: none
@@ -98,4 +98,4 @@ course_codes: ["ว341"]
 
 ## 8 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.

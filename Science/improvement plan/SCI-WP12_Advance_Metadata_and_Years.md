@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP12
 title: "Advance metadata and year alignment"
-status: submitted
+status: audited
 priority: P2
 closes: [F15, F11, F12, F10]
 depends: "SCI-WP03 to SCI-WP07 claimed (file ownership settled)"
@@ -185,4 +185,4 @@ Every note in the table below. **Not** in scope: notes owned by SCI-WP03 to SCI-
 
 ## 9 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.

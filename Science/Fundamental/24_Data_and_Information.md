@@ -129,7 +129,7 @@ Searching is a skill with a measurable result: the right answer in fewer attempt
 
 **Operators worth teaching at ป.6.** Quotes keep an exact phrase; `site:` limits the search to one domain; `filetype:pdf` returns documents; a minus sign removes a word. Together they turn a search into a filter.
 
-**Credibility before copying.** The ป.4 and ป.5 indicators ask for an evaluation of the source, not just the answer: who wrote it, when, with what evidence, and whether another source agrees. The full checklist is in the digital safety note (`25_Digital_Safety_and_Media_Literacy`), and it applies to every search in this note.
+**Credibility before copying.** The ป.4 and ป.5 indicators ask for an evaluation of the source, not just the answer: who wrote it, when, with what evidence, and whether another source agrees. The full checklist is in the digital safety note ([[25_Digital_Safety_and_Media_Literacy]]), and it applies to every search in this note.
 
 ---
 
@@ -230,5 +230,5 @@ The evaluation step is what separates ม.3 from ป.5: the student states what 
 - [[01_Computational_Thinking]]: the thinking behind sorting and filtering
 - [[01_Scientific_Method]]: collecting, recording and presenting measurements
 - [[12_Digital_Citizenship]]: responsible handling of other people's data
-- `23_Algorithms_and_Programming`: the programs that process the data here
-- `25_Digital_Safety_and_Media_Literacy`: judging the credibility of a source
+- [[23_Algorithms_and_Programming]]: the programs that process the data here
+- [[25_Digital_Safety_and_Media_Literacy]]: judging the credibility of a source

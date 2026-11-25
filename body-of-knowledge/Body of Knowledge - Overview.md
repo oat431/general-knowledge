@@ -6,7 +6,7 @@ tags: [overview, body-of-knowledge, math-sci, thai-language, social-studies, tha
 
 > **Purpose:** A curated collection covering all 8 learning areas of the Thai basic education curriculum:
 > - **Mathematics (คณิตศาสตร์):** 2 areas (fundamental + advanced) from ป.1 through ม.6
-> - **Science (วิทยาศาสตร์):** 6 areas (fundamental + 5 specialized) from ป.1 through ม.6
+> - **Science (วิทยาศาสตร์):** 7 areas (fundamental + 6 specialized) from ป.1 through ม.6
 > - **Thai Language (ภาษาไทย):** 5 learning strands from ป.1 through ม.6
 > - **English (ภาษาอังกฤษ):** 4 learning strands from ป.1 through ม.6
 > - **Social Studies (สังคมศึกษา):** 5 learning strands from ป.1 through ม.6
@@ -103,13 +103,15 @@ flowchart LR
         CHEM["Chemistry\nว311–ว313"]
         BIO["Biology\nว321–ว323"]
         CS["Computer Science\nว331–ว333"]
-        ES["Earth Science\nว341"]
+        ES["Earth Science\nว341–ว343"]
+        DT["Design and Technology\nว4.1"]
     end
     FM -->|"→"| MATH
     FS -->|"→"| PHYS
     FS -->|"→"| CHEM
     FS -->|"→"| BIO
     FS -->|"→"| ES
+    FS -->|"→"| DT
     FM -->|"→"| CS
 ```
 
@@ -120,26 +122,27 @@ flowchart LR
 | Area | Thai Name | Course Codes | Concept Areas | Focus |
 |---|---|---|---|---|
 | 🔢 **Fundamental Mathematics** | คณิตศาสตร์พื้นฐาน | ค111–ค116, ค211–ค213 | ~20 | Arithmetic, fractions, geometry, algebra intro, stats |
-| 🔬 **Fundamental Science** | วิทยาศาสตร์พื้นฐาน | ว111–ว116, ว211–ว213 | ~22 | Integrated: life, physical, earth & space science |
+| 🔬 **Fundamental Science** | วิทยาศาสตร์พื้นฐาน | ว111–ว116, ว211–ว213 | ~25 | Integrated: life, physical, earth & space science, computing |
 
-**Total foundation (math-sci): ~42 concept areas**
+**Total foundation (math-sci): ~45 concept areas**
 
-### 📘 Specialized Level (ม.4–ม.6, วิทย์-คณิต track)
+### 📘 Specialized Level (ม.4–ม.6, วิทย์-คณิต track; Design and Technology runs ม.1–ม.5)
 
 | Area | Thai Name | Course Codes | Topics | Focus |
 |---|---|---|---|---|
 | 🔢 **Mathematics** | คณิตศาสตร์ | ค301–ค303 | ~23 | Calculus, Probability & Stats, Discrete Math, Trig, Vectors |
-| ⚛️ **Physics** | ฟิสิกส์ | ว301–ว303 | ~23 | Mechanics, Thermo, Waves, Optics, E&M, Modern Physics |
-| 🧪 **Chemistry** | เคมี | ว311–ว313 | ~20 | Atomic Structure, Bonding, Stoichiometry, Organic, Electrochemistry |
+| ⚛️ **Physics** | ฟิสิกส์ | ว301–ว303 | ~24 | Mechanics, Thermo, Waves, Optics, E&M, Modern Physics |
+| 🧪 **Chemistry** | เคมี | ว311–ว313 | ~21 | Atomic Structure, Bonding, Stoichiometry, Organic, Electrochemistry |
 | 🧬 **Biology** | ชีววิทยา | ว321–ว323 | ~20 | Cell Bio, Genetics, Evolution, Ecology, Human Systems, Biotech |
 | 💻 **Computer Science** | วิทยาการคำนวณ | ว331–ว333 | ~12 | Computational Thinking, Programming, Algorithms, AI |
-| 🌍 **Earth Science** | วิทยาศาสตร์โลก | ว341 (elective) | ~10 | Geology, Meteorology, Astronomy, Environmental Science |
+| 🌍 **Earth Science** | วิทยาศาสตร์โลก | ว341–ว343 (ม.4–ม.6) | ~12 | Geology, Meteorology, Astronomy, Environmental Science |
+| 🛠️ **Design and Technology** | การออกแบบและเทคโนโลยี | ว4.1 (ม.1–ม.5, core) | ~2 | Engineering design, technology projects, mechanisms and electronics |
 
-**Total specialized (math-sci): ~108 topics**
+**Total specialized (math-sci): ~114 topics**
 
 **Science by official standard:** [[Science - Overview|Science: Strands and Standards Map]] maps all 10 standards (ว1.1–ว4.2) and 415 indicators across ป.1–ม.6 to the notes above. Coverage is audited separately in [[knowledge_audit_20261122_science-standards]].
 
-**Grand total: ~150 math-sci concept areas + ~169 language and social studies concept areas across the full ป.1–ม.6 journey**
+**Grand total: ~159 math-sci concept areas + ~169 language and social studies concept areas across the full ป.1–ม.6 journey**
 
 ---
 
@@ -213,8 +216,9 @@ Integrated science covering ป.1 through ม.3 — physics, chemistry, biology,
 | **Chemistry** | Matter & Properties, Atoms/Elements/Compounds, Chemical Reactions, Acids/Bases/Salts |
 | **Physics** | Forces & Motion, Energy, Heat & Temperature, Light, Sound, Electricity & Magnetism |
 | **Earth & Space** | Rocks/Minerals/Soil, Weather/Climate, Solar System/Astronomy, Technology/Engineering |
+| **Computing** | Algorithms & Programming, Data & Information, Digital Safety & Media Literacy |
 
-**Vault:** `Science/Fundamental\` — ~22 concept area files | **Course codes:** ว111–ว116 (ป.1–6), ว211–ว213 (ม.1–3)
+**Vault:** `Science/Fundamental\` (~25 concept area files) | **Course codes:** ว111–ว116 (ป.1–6), ว211–ว213 (ม.1–3)
 
 ---
 
@@ -240,9 +244,9 @@ Integrated science covering ป.1 through ม.3 — physics, chemistry, biology,
 |---|---|---|
 | **ม.4** | ว301 | Measurement, Kinematics, Dynamics, Energy, Momentum, Rotation, Oscillations, Waves, Sound, Thermo |
 | **ม.5** | ว302 | Electrostatics, DC Circuits, Magnetism, EM Induction, EM Waves, Optics, Wave Optics |
-| **ม.6** | ว303 | Special Relativity, Quantum Physics, Atomic Physics, Nuclear Physics, Particle Physics, Astrophysics |
+| **ม.6** | ว303 | Special Relativity, Quantum Physics, Atomic Physics, Elasticity and Fluids, Nuclear Physics, Particle Physics, Astrophysics |
 
-**Vault:** `Science/Advance/Physics\` — ~23 topic files
+**Vault:** `Science/Advance/Physics\` (~24 topic files)
 
 ### Chemistry — เคมี
 
@@ -250,11 +254,11 @@ Integrated science covering ป.1 through ม.3 — physics, chemistry, biology,
 
 | Year | Code | Core Topics |
 |---|---|---|
-| **ม.4** | ว311 | Atomic Structure, Periodic Table, Bonding, IMFs, Stoichiometry, Solutions, Gases |
-| **ม.5** | ว312 | Acids & Bases, Equilibrium, Ionic Equilibrium, Thermochemistry, Kinetics, Electrochemistry |
+| **ม.4** | ว311 | Atomic Structure, Periodic Table, Bonding, IMFs, Lab Safety, Stoichiometry, Solutions |
+| **ม.5** | ว312 | Gases, Acids & Bases, Equilibrium, Ionic Equilibrium, Thermochemistry, Kinetics, Electrochemistry |
 | **ม.6** | ว313 | Organic Chemistry, Polymers, Biochemistry, Qualitative Analysis, Industrial Chemistry |
 
-**Vault:** `Science/Advance/Chemistry\` — ~20 topic files
+**Vault:** `Science/Advance/Chemistry\` (~21 topic files)
 
 ### Biology — ชีววิทยา
 
@@ -262,9 +266,9 @@ Integrated science covering ป.1 through ม.3 — physics, chemistry, biology,
 
 | Year | Code | Core Topics |
 |---|---|---|
-| **ม.4** | ว321 | Cell Biology, Membrane Transport, Biomolecules, Cell Energy, Cell Division, Molecular Bio, Genetics |
-| **ม.5** | ว322 | Evolution, Diversity, Microbiology, Plant Bio, Animal Bio, Human Body Systems |
-| **ม.6** | ว323 | Immune System, Reproduction, Ecology, Environmental Science, Biotechnology, Bioethics |
+| **ม.4** | ว321 | Cell Biology, Membrane Transport, Biomolecules, Evolution, Biotechnology, Cell Energy, Cell Division, Molecular Bio, Genetics |
+| **ม.5** | ว322 | Plant Bio, Animal Bio (tissues and invertebrates), Human Body Systems (digestion, circulation, respiration), Immune System |
+| **ม.6** | ว323 | Diversity of Life, Microbiology, Animal Bio (vertebrates), Human Body Systems (excretion, nervous, endocrine, reproduction), Ecology, Environmental Science, Behavior, Bioethics |
 
 **Vault:** `Science/Advance/Biology\` — ~20 topic files
 
@@ -284,13 +288,25 @@ Integrated science covering ป.1 through ม.3 — physics, chemistry, biology,
 
 [[04_Earth Science - Overview|→ Full Overview]]
 
-| Category | Topics |
-|---|---|
-| **Geosphere** | Minerals/Rocks, Plate Tectonics, Earthquakes/Volcanoes, Weathering/Erosion, Earth History |
-| **Atmosphere & Hydrosphere** | Weather/Climate, Oceanography, Water Cycle |
-| **Astronomy & Environment** | Solar System, Climate Change |
+| Year | Code | Topics |
+|---|---|---|
+| **ม.4** | ว341 | Minerals/Rocks, Plate Tectonics, Earthquakes/Volcanoes, Weathering/Erosion, Earth History, Geologic Resources and Maps |
+| **ม.5** | ว342 | Weather/Climate, Oceanography, Water Cycle, Climate Change |
+| **ม.6** | ว343 | Solar System, Celestial Sphere and Timekeeping, Stars and Galaxies, Cosmology |
 
-**Vault:** `Science/Advance/Earth Science\` — ~10 topic files
+**Vault:** `Science/Advance/Earth Science\` (~12 topic files)
+
+### Design and Technology: การออกแบบและเทคโนโลยี
+
+[[06_Design and Technology - Overview|→ Full Overview]]
+
+| Year | Code | Core Topics |
+|---|---|---|
+| **ม.1–ม.3** | ว4.1 | Technology as a system, engineering design process, mechanisms and electronics, community problems |
+| **ม.4** | ว4.1 | Technology systems and impact, complex problems, design software, testing and extension |
+| **ม.5** | ว4.1 | Interdisciplinary technology project |
+
+**Vault:** `Science/Advance/Design and Technology\` (~1 topic file, plus [[22_Technology_and_Engineering]] for ม.1–ม.3)
 
 ---
 
@@ -312,6 +328,7 @@ flowchart TD
         BIO["🧬 Biology"]
         CS["💻 Computer Science"]
         ES["🌍 Earth Science"]
+        DT["🛠️ Design and Technology"]
     end
 
     FM -->|"algebra, geometry, stats"| MATH
@@ -320,6 +337,7 @@ flowchart TD
     FS -->|"matter, atoms, reactions"| CHEM
     FS -->|"life, cells, ecosystems"| BIO
     FS -->|"rocks, weather, astronomy"| ES
+    FS -->|"tools, materials, design"| DT
     MATH -->|"calculus, vectors"| PHYS
     MATH -->|"algebra, stats"| CHEM
     PHYS -->|"thermo, atomic"| CHEM

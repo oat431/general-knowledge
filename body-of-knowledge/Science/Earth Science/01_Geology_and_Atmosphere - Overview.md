@@ -4,7 +4,7 @@ tags: [overview, advanced-science, earth-science, geology, atmosphere, high-scho
 
 # Geology and Atmosphere — ธรณีวิทยาและบรรยากาศ
 
-> **Category:** Earth Science (ว341, elective)
+> **Category:** Earth Science (ว341, ม.4)
 > **Covering:** Minerals/Rocks, Plate Tectonics, Earthquakes/Volcanoes, Weathering/Erosion, Earth History, Weather/Climate, Oceanography, Water Cycle
 
 ## Overview

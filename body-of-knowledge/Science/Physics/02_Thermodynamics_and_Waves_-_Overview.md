@@ -4,7 +4,7 @@ tags: [overview, advanced-science, physics, thermodynamics, waves, high-school, 
 
 # Thermodynamics and Waves — อุณหพลศาสตร์และคลื่น
 
-> **Category:** Advanced Physics (ม.4–ม.5, ว301–ว302)
+> **Category:** Advanced Physics (ม.5–ม.6, ว302–ว303)
 > **Covering:** Oscillations, Waves, Sound, Heat, Thermodynamics, Fluid Mechanics
 > **Foundation for:** Engineering, acoustics, meteorology
 
@@ -22,7 +22,7 @@ This category bridges mechanics and modern physics. **Thermodynamics** studies h
 | 08 | [[08_Waves|Waves]] | คลื่น | Wave properties, types, superposition, standing waves, resonance |
 | 09 | [[09_Sound|Sound]] | เสียง | Speed of sound, Doppler effect, beats, musical acoustics |
 | 10 | [[10_Heat_and_Thermodynamics|Heat and Thermodynamics]] | ความร้อนและเทอร์โมไดนามิกส์ | Temperature, heat transfer, ideal gas, 1st & 2nd laws, entropy, engines |
-| 12 | [[Fluid Mechanics]] | กลศาสตร์ของไหล | Pressure, Pascal, Archimedes, Bernoulli, viscosity |
+| 24 | [[24_Elasticity_and_Fluid_Mechanics\|Fluid Mechanics]] | กลศาสตร์ของไหล | Pressure, Pascal, Archimedes, Bernoulli, viscosity, elasticity |
 
 ---
 

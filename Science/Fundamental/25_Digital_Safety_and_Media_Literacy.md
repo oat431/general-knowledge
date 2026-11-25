@@ -211,5 +211,5 @@ flowchart TD
 - [[21_Digital_Citizenship]]: digital citizenship in Career and Technology
 - [[11_Artificial_Intelligence]]: deepfakes and AI-generated content
 - [[09_Computer_Systems_and_Networks]]: how accounts and networks are attacked
-- `23_Algorithms_and_Programming`: writing programs that handle data safely
-- `24_Data_and_Information`: the data that this note protects
+- [[23_Algorithms_and_Programming]]: writing programs that handle data safely
+- [[24_Data_and_Information]]: the data that this note protects

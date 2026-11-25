@@ -2,7 +2,7 @@
 type: work-package
 id: SCI-WP10
 title: "Fundamental realignment: Physics (13–18)"
-status: submitted
+status: audited
 priority: P1
 closes: [F14, F10, F11]
 depends: none
@@ -262,4 +262,4 @@ standards: ["ว2.2 ป.3/3-4", "ว2.2 ป.6/1", "ว2.3 ป.3/2-3", "ว2.3 �
 
 ## 14 | Audit Notes
 
-_(Auditor only.)_
+**Audited 2026-11-25.** Checker PASS, 0 fail; gates G1-G8 verified. See [[knowledge_audit_20261125_science-standards-reaudit]] for the closure table and per-package verdict.
