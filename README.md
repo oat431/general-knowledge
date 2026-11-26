@@ -17,7 +17,7 @@ The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 lear
 | [ภาษาไทย/](https://github.com/oat431/general-knowledge/tree/main/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2) | Thai Language: 5 learning strands, reading to literature | 99 |
 | [English Skill/](https://github.com/oat431/general-knowledge/tree/main/English%20Skill) | English: 4 strands + a teaching-ordered grammar/skills guide (01 to 19) | 90 |
 | [Science/](https://github.com/oat431/general-knowledge/tree/main/Science) | Fundamental + Physics, Chemistry, Biology, Earth Science, Computer Science, Design and Technology, with cheat sheets (count excludes `improvement plan/`) | 122 |
-| [Mathematics/](https://github.com/oat431/general-knowledge/tree/main/Mathematics) | Fundamental (ป.1–ม.3) + Advanced Sci-Math (ม.4–ม.6), with cheat sheets | 51 |
+| [Mathematics/](https://github.com/oat431/general-knowledge/tree/main/Mathematics) | Fundamental (ป.1–ม.3) + Advanced Sci-Math (ม.4–ม.6), with cheat sheets (count excludes `improvement plan/`) | 51 |
 | [Social Studies/](https://github.com/oat431/general-knowledge/tree/main/Social%20Studies) | 5 strands: Religion, Civics, Economics, History, Geography | 68 |
 | [work-careers-technology/](https://github.com/oat431/general-knowledge/tree/main/work-careers-technology) | 5 strands: Home Economics, Agriculture, Crafts & Industry, Career Education, Technology | 27 |
 | [Art/](https://github.com/oat431/general-knowledge/tree/main/Art) | 3 domains: Visual Arts, Music, Performing Arts | 22 |
@@ -39,9 +39,9 @@ The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 lear
 
 | Folder | What lives there | Notes |
 |---|---|---:|
-| [body-of-knowledge/](https://github.com/oat431/general-knowledge/tree/main/body-of-knowledge) | Curriculum BOK maps: per-area overviews with strands and course codes | 62 |
-| [Audit/](https://github.com/oat431/general-knowledge/tree/main/Audit) | Gap audits and build specs that drive expansions | 6 |
-| `<Subject>/improvement plan/` | Work orders that close audit findings, one folder per subject: plan + tracker, shared spec, one brief per work package, official-indicator reference, checker tool. Current: [Science/improvement plan/](https://github.com/oat431/general-knowledge/tree/main/Science/improvement%20plan) | 16 |
+| [body-of-knowledge/](https://github.com/oat431/general-knowledge/tree/main/body-of-knowledge) | Curriculum BOK maps: per-area overviews with strands and course codes | 63 |
+| [Audit/](https://github.com/oat431/general-knowledge/tree/main/Audit) | Gap audits and build specs that drive expansions | 8 |
+| `<Subject>/improvement plan/` | Work orders that close audit findings, one folder per subject: plan + tracker, shared spec, one brief per work package, official-indicator reference, checker tool. Current: [Science/improvement plan/](https://github.com/oat431/general-knowledge/tree/main/Science/improvement%20plan) (16), [Mathematics/improvement plan/](https://github.com/oat431/general-knowledge/tree/main/Mathematics/improvement%20plan) (11) | 27 |
 
 ## How the Layers Relate
 

@@ -1,0 +1,1132 @@
+{
+ "generated": "2026-11-26",
+ "source": "OBEC/IPST indicator book, mathematics, revised B.E. 2560",
+ "grades": [
+  "ป.1",
+  "ป.2",
+  "ป.3",
+  "ป.4",
+  "ป.5",
+  "ป.6",
+  "ม.1",
+  "ม.2",
+  "ม.3",
+  "ม.4",
+  "ม.5",
+  "ม.6"
+ ],
+ "standards": [
+  "ค1.1",
+  "ค1.2",
+  "ค1.3",
+  "ค2.1",
+  "ค2.2",
+  "ค3.1",
+  "ค3.2"
+ ],
+ "counts": {
+  "ค1.1": {
+   "ป.1": 5,
+   "ป.2": 8,
+   "ป.3": 11,
+   "ป.4": 16,
+   "ป.5": 9,
+   "ป.6": 12,
+   "ม.1": 3,
+   "ม.2": 2,
+   "ม.4": 1,
+   "ม.5": 1
+  },
+  "ค1.2": {
+   "ป.1": 1,
+   "ป.3": 1,
+   "ป.6": 1,
+   "ม.2": 2,
+   "ม.3": 2,
+   "ม.5": 2
+  },
+  "ค1.3": {
+   "ม.1": 3,
+   "ม.3": 3,
+   "ม.5": 1
+  },
+  "ค2.1": {
+   "ป.1": 2,
+   "ป.2": 6,
+   "ป.3": 13,
+   "ป.4": 3,
+   "ป.5": 4,
+   "ป.6": 3,
+   "ม.2": 2,
+   "ม.3": 2
+  },
+  "ค2.2": {
+   "ป.1": 1,
+   "ป.2": 1,
+   "ป.3": 1,
+   "ป.4": 2,
+   "ป.5": 4,
+   "ป.6": 4,
+   "ม.1": 2,
+   "ม.2": 5,
+   "ม.3": 3
+  },
+  "ค3.1": {
+   "ป.1": 1,
+   "ป.2": 1,
+   "ป.3": 2,
+   "ป.4": 1,
+   "ป.5": 2,
+   "ป.6": 1,
+   "ม.1": 1,
+   "ม.2": 1,
+   "ม.3": 1,
+   "ม.6": 1
+  },
+  "ค3.2": {
+   "ม.3": 1,
+   "ม.4": 2
+  }
+ },
+ "outcome_cells": {
+  "พีชคณิต ม.4 G1": 3,
+  "พีชคณิต ม.5 G1": 2,
+  "พีชคณิต ม.4 G2": 3,
+  "พีชคณิต ม.5 G2": 1,
+  "พีชคณิต ม.6 G2": 4,
+  "พีชคณิต ม.4 G3": 4,
+  "พีชคณิต ม.5 G3": 6,
+  "เรขาคณิต ม.4 G1": 1,
+  "เรขาคณิต ม.5 G1": 2,
+  "สถิติ ม.5 G1": 2,
+  "สถิติ ม.6 G1": 1,
+  "แคลคูลัส ม.6 G1": 3
+ },
+ "new_notes": {
+  "21_Exponents_and_Scientific_Notation": "Mathematics/Fundamental/",
+  "22_Polynomials_and_Factoring": "Mathematics/Fundamental/",
+  "23_Quadratic_Equations_and_Functions": "Mathematics/Fundamental/",
+  "24_Systems_of_Linear_Equations": "Mathematics/Fundamental/",
+  "25_Time_and_Money": "Mathematics/Fundamental/",
+  "26_Geometric_Constructions": "Mathematics/Fundamental/",
+  "27_Geometric_Transformations": "Mathematics/Fundamental/",
+  "28_Similarity_and_Trigonometric_Ratios": "Mathematics/Fundamental/",
+  "29_Circle_Theorems": "Mathematics/Fundamental/",
+  "24_Interest_and_Time_Value_of_Money": "Mathematics/Advance/"
+ },
+ "expect": {
+  "01_Sets_and_Logic": {
+   "kind": "advance",
+   "standards": [
+    "ค1.1 ม.4/1"
+   ],
+   "outcomes": [
+    "พีชคณิต ม.4 G1/1-2"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ค301"
+   ]
+  },
+  "02_Real_Numbers_and_Inequalities": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "พีชคณิต ม.4 G1/3",
+    "พีชคณิต ม.4 G3/2-3"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ค301"
+   ]
+  },
+  "03_Algebraic_Expressions": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "พีชคณิต ม.4 G3/1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ค301"
+   ]
+  },
+  "04_Systems_of_Equations": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true,
+   "years": []
+  },
+  "05_Functions": {
+   "kind": "advance",
+   "standards": [
+    "ค1.2 ม.5/1"
+   ],
+   "outcomes": [
+    "พีชคณิต ม.4 G2/1-2"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ค301"
+   ]
+  },
+  "06_Exponential_and_Logarithmic_Functions": {
+   "kind": "advance",
+   "standards": [
+    "ค1.1 ม.5/1"
+   ],
+   "outcomes": [
+    "พีชคณิต ม.4 G2/3",
+    "พีชคณิต ม.4 G3/4"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ค301"
+   ]
+  },
+  "07_Trigonometric_Functions": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "พีชคณิต ม.5 G2/1"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ค302"
+   ]
+  },
+  "08_Sequences_and_Series": {
+   "kind": "advance",
+   "standards": [
+    "ค1.2 ม.5/2"
+   ],
+   "outcomes": [
+    "พีชคณิต ม.6 G2/1-4"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ค303"
+   ]
+  },
+  "09_Trigonometric_Equations": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "พีชคณิต ม.5 G3/1-2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ค302"
+   ]
+  },
+  "10_Complex_Numbers": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "พีชคณิต ม.5 G1/1-2",
+    "พีชคณิต ม.5 G3/6"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ค302"
+   ]
+  },
+  "11_Matrices_and_Determinants": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "พีชคณิต ม.5 G3/3-5"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ค302"
+   ]
+  },
+  "12_Analytic_Geometry": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เรขาคณิต ม.4 G1/1"
+   ],
+   "years": [
+    "ม.4"
+   ],
+   "course_codes": [
+    "ค301"
+   ]
+  },
+  "13_Vectors": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "เรขาคณิต ม.5 G1/1-2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ค302"
+   ]
+  },
+  "14_Limits_and_Continuity": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "แคลคูลัส ม.6 G1/1"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ค303"
+   ]
+  },
+  "15_Differentiation": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "แคลคูลัส ม.6 G1/2"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ค303"
+   ]
+  },
+  "16_Integration": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "แคลคูลัส ม.6 G1/3"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ค303"
+   ]
+  },
+  "17_Probability": {
+   "kind": "advance",
+   "standards": [
+    "ค3.2 ม.4/1-2"
+   ],
+   "outcomes": [
+    "สถิติ ม.5 G1/1-2"
+   ],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ค302"
+   ]
+  },
+  "18_Probability_Distributions": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [
+    "สถิติ ม.6 G1/1"
+   ],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ค303"
+   ]
+  },
+  "19_Statistics": {
+   "kind": "advance",
+   "standards": [
+    "ค3.1 ม.6/1"
+   ],
+   "outcomes": [],
+   "years": [
+    "ม.6"
+   ],
+   "course_codes": [
+    "ค303"
+   ]
+  },
+  "20_Discrete_Mathematics": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true,
+   "years": []
+  },
+  "21_Mathematical_Reasoning": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true,
+   "years": []
+  },
+  "22_Linear_Programming": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true,
+   "years": []
+  },
+  "23_Differential_Equations": {
+   "kind": "advance",
+   "standards": [],
+   "outcomes": [],
+   "enrichment": true,
+   "years": []
+  },
+  "01_Numbers_and_Numeration": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ป.1/1-3",
+    "ค1.1 ป.2/1-3",
+    "ค1.1 ป.3/1-2",
+    "ค1.1 ป.4/1-2"
+   ],
+   "outcomes": []
+  },
+  "02_Arithmetic_Operations": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ป.1/4-5",
+    "ค1.1 ป.2/4-8",
+    "ค1.1 ป.3/5-9",
+    "ค1.1 ป.4/7-12"
+   ],
+   "outcomes": []
+  },
+  "03_Factors_Multiples_and_Number_Theory": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ป.6/4-6"
+   ],
+   "outcomes": []
+  },
+  "04_Integers": {
+   "kind": "fundamental",
+   "standards": [],
+   "outcomes": [],
+   "support": "Integers are part of ค1.1 ม.1/1 (homed in 07_Rational_Numbers): this note teaches the integer half of that indicator."
+  },
+  "05_Fractions": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ป.3/3-4",
+    "ค1.1 ป.3/10-11",
+    "ค1.1 ป.4/3-4",
+    "ค1.1 ป.4/13-14",
+    "ค1.1 ป.5/3-5",
+    "ค1.1 ป.6/1",
+    "ค1.1 ป.6/7-8"
+   ],
+   "outcomes": []
+  },
+  "06_Decimals": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ป.4/5-6",
+    "ค1.1 ป.4/15-16",
+    "ค1.1 ป.5/1",
+    "ค1.1 ป.5/6-8",
+    "ค1.1 ป.6/9-10"
+   ],
+   "outcomes": []
+  },
+  "07_Rational_Numbers": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ม.1/1",
+    "ค1.1 ม.2/2"
+   ],
+   "outcomes": []
+  },
+  "08_Percentages": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ป.5/9",
+    "ค1.1 ป.6/12"
+   ],
+   "outcomes": []
+  },
+  "09_Ratios_and_Proportions": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ป.5/2",
+    "ค1.1 ป.6/2-3",
+    "ค1.1 ป.6/11",
+    "ค1.1 ม.1/3"
+   ],
+   "outcomes": []
+  },
+  "10_Patterns_and_Algebraic_Thinking": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.2 ป.1/1",
+    "ค1.2 ป.3/1",
+    "ค1.2 ป.6/1"
+   ],
+   "outcomes": []
+  },
+  "11_Basic_Algebra": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.3 ม.1/1",
+    "ค1.3 ม.3/1"
+   ],
+   "outcomes": []
+  },
+  "12_Geometry_Shapes": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.1 ป.4/2",
+    "ค2.2 ป.1/1",
+    "ค2.2 ป.2/1",
+    "ค2.2 ป.3/1",
+    "ค2.2 ป.4/1-2",
+    "ค2.2 ป.5/1-4",
+    "ค2.2 ป.6/1-4",
+    "ค2.2 ม.1/2",
+    "ค2.2 ม.2/2",
+    "ค2.2 ม.2/4-5"
+   ],
+   "outcomes": []
+  },
+  "13_Measurement": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.1 ป.1/1-2",
+    "ค2.1 ป.2/2-6",
+    "ค2.1 ป.3/3-13",
+    "ค2.1 ป.5/1-2"
+   ],
+   "outcomes": []
+  },
+  "14_Area_and_Perimeter": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.1 ป.4/3",
+    "ค2.1 ป.5/4",
+    "ค2.1 ป.6/2-3"
+   ],
+   "outcomes": []
+  },
+  "15_Volume_and_Surface_Area": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.1 ป.5/3",
+    "ค2.1 ป.6/1",
+    "ค2.1 ม.2/1-2",
+    "ค2.1 ม.3/1-2"
+   ],
+   "outcomes": []
+  },
+  "16_Coordinate_Plane": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.3 ม.1/2-3"
+   ],
+   "outcomes": []
+  },
+  "17_Sets": {
+   "kind": "fundamental",
+   "standards": [],
+   "outcomes": [],
+   "support": "Sets are officially introduced at ม.4 (ค1.1 ม.4/1, home: 01_Sets_and_Logic): this note is an early-start enrichment note."
+  },
+  "18_Statistics_Data_Handling": {
+   "kind": "fundamental",
+   "standards": [
+    "ค3.1 ป.1/1",
+    "ค3.1 ป.2/1",
+    "ค3.1 ป.3/1-2",
+    "ค3.1 ป.4/1",
+    "ค3.1 ป.5/1-2",
+    "ค3.1 ป.6/1",
+    "ค3.1 ม.1/1",
+    "ค3.1 ม.2/1",
+    "ค3.1 ม.3/1"
+   ],
+   "outcomes": []
+  },
+  "19_Probability": {
+   "kind": "fundamental",
+   "standards": [
+    "ค3.2 ม.3/1"
+   ],
+   "outcomes": []
+  },
+  "20_Mathematical_Processes": {
+   "kind": "fundamental",
+   "standards": [],
+   "outcomes": [],
+   "support": "Mathematical skills and processes (ทักษะและกระบวนการทางคณิตศาสตร์) run through every standard; no indicator is homed here."
+  },
+  "21_Exponents_and_Scientific_Notation": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.1 ม.1/2",
+    "ค1.1 ม.2/1"
+   ],
+   "outcomes": []
+  },
+  "22_Polynomials_and_Factoring": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.2 ม.2/1-2",
+    "ค1.2 ม.3/1"
+   ],
+   "outcomes": []
+  },
+  "23_Quadratic_Equations_and_Functions": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.2 ม.3/2",
+    "ค1.3 ม.3/2"
+   ],
+   "outcomes": []
+  },
+  "24_Systems_of_Linear_Equations": {
+   "kind": "fundamental",
+   "standards": [
+    "ค1.3 ม.3/3"
+   ],
+   "outcomes": []
+  },
+  "25_Time_and_Money": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.1 ป.2/1",
+    "ค2.1 ป.3/1-2",
+    "ค2.1 ป.4/1"
+   ],
+   "outcomes": []
+  },
+  "26_Geometric_Constructions": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.2 ม.1/1",
+    "ค2.2 ม.2/1"
+   ],
+   "outcomes": []
+  },
+  "27_Geometric_Transformations": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.2 ม.2/3"
+   ],
+   "outcomes": []
+  },
+  "28_Similarity_and_Trigonometric_Ratios": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.2 ม.3/1-2"
+   ],
+   "outcomes": []
+  },
+  "29_Circle_Theorems": {
+   "kind": "fundamental",
+   "standards": [
+    "ค2.2 ม.3/3"
+   ],
+   "outcomes": []
+  },
+  "24_Interest_and_Time_Value_of_Money": {
+   "kind": "advance",
+   "standards": [
+    "ค1.3 ม.5/1"
+   ],
+   "outcomes": [],
+   "years": [
+    "ม.5"
+   ],
+   "course_codes": [
+    "ค302"
+   ]
+  }
+ },
+ "wps": {
+  "MATH-WP01": [
+   "21_Exponents_and_Scientific_Notation",
+   "22_Polynomials_and_Factoring",
+   "23_Quadratic_Equations_and_Functions",
+   "24_Systems_of_Linear_Equations"
+  ],
+  "MATH-WP02": [
+   "26_Geometric_Constructions",
+   "27_Geometric_Transformations",
+   "28_Similarity_and_Trigonometric_Ratios",
+   "29_Circle_Theorems"
+  ],
+  "MATH-WP03": [
+   "25_Time_and_Money",
+   "24_Interest_and_Time_Value_of_Money"
+  ],
+  "MATH-WP04": [
+   "01_Numbers_and_Numeration",
+   "02_Arithmetic_Operations",
+   "03_Factors_Multiples_and_Number_Theory",
+   "04_Integers",
+   "05_Fractions",
+   "06_Decimals",
+   "07_Rational_Numbers",
+   "08_Percentages",
+   "09_Ratios_and_Proportions"
+  ],
+  "MATH-WP05": [
+   "10_Patterns_and_Algebraic_Thinking",
+   "11_Basic_Algebra",
+   "12_Geometry_Shapes",
+   "13_Measurement",
+   "14_Area_and_Perimeter",
+   "15_Volume_and_Surface_Area",
+   "16_Coordinate_Plane"
+  ],
+  "MATH-WP06": [
+   "17_Sets",
+   "18_Statistics_Data_Handling",
+   "19_Probability",
+   "20_Mathematical_Processes"
+  ],
+  "MATH-WP07": [
+   "01_Sets_and_Logic",
+   "02_Real_Numbers_and_Inequalities",
+   "03_Algebraic_Expressions",
+   "04_Systems_of_Equations",
+   "05_Functions",
+   "06_Exponential_and_Logarithmic_Functions",
+   "07_Trigonometric_Functions",
+   "08_Sequences_and_Series",
+   "09_Trigonometric_Equations",
+   "10_Complex_Numbers",
+   "11_Matrices_and_Determinants",
+   "12_Analytic_Geometry",
+   "13_Vectors",
+   "14_Limits_and_Continuity",
+   "15_Differentiation",
+   "16_Integration",
+   "17_Probability",
+   "18_Probability_Distributions",
+   "19_Statistics",
+   "20_Discrete_Mathematics",
+   "21_Mathematical_Reasoning",
+   "22_Linear_Programming",
+   "23_Differential_Equations"
+  ],
+  "MATH-WP08": []
+ },
+ "rules": {
+  "21_Exponents_and_Scientific_Notation": [
+   [
+    "exponent laws (เลขยกกำลัง)",
+    "เลขยกกำลัง|exponent",
+    6
+   ],
+   [
+    "zero and negative exponents",
+    "a\\^\\{?0\\}?|a\\^\\{-|\\^\\{-\\s*n\\}|เลขชี้กำลังเป็นศูนย์|เลขชี้กำลังเป็นจำนวนเต็มลบ|negative exponent|zero exponent",
+    3
+   ],
+   [
+    "scientific notation (สัญกรณ์วิทยาศาสตร์)",
+    "สัญกรณ์วิทยาศาสตร์|scientific notation",
+    3
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "22_Polynomials_and_Factoring": [
+   [
+    "monomials (เอกนาม)",
+    "เอกนาม|monomial",
+    3
+   ],
+   [
+    "polynomials (พหุนาม)",
+    "พหุนาม|polynomial",
+    6
+   ],
+   [
+    "factoring (การแยกตัวประกอบ)",
+    "แยกตัวประกอบ|factori[sz]",
+    6
+   ],
+   [
+    "perfect squares and difference of squares",
+    "กำลังสองสมบูรณ์|perfect square|ผลต่างของกำลังสอง|difference of (two )?squares",
+    3
+   ],
+   [
+    "degree above two (sum/difference of cubes)",
+    "ผลบวกของกำลังสาม|ผลต่างของกำลังสาม|sum of (two )?cubes|difference of (two )?cubes",
+    2
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "23_Quadratic_Equations_and_Functions": [
+   [
+    "quadratic equations (สมการกำลังสองตัวแปรเดียว)",
+    "สมการกำลังสอง|quadratic equation",
+    4
+   ],
+   [
+    "quadratic formula",
+    "\\\\frac\\{-b|quadratic formula|สูตรกำลังสอง",
+    1
+   ],
+   [
+    "quadratic functions (ฟังก์ชันกำลังสอง)",
+    "ฟังก์ชันกำลังสอง|quadratic function",
+    3
+   ],
+   [
+    "parabola and vertex",
+    "พาราโบลา|parabola|จุดยอด|vertex",
+    4
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "24_Systems_of_Linear_Equations": [
+   [
+    "systems of two-variable linear equations",
+    "ระบบสมการเชิงเส้นสองตัวแปร|system of (two )?linear equations|ระบบสมการ",
+    4
+   ],
+   [
+    "substitution method",
+    "การแทนค่า|substitution",
+    2
+   ],
+   [
+    "elimination method",
+    "การกำจัดตัวแปร|elimination",
+    2
+   ],
+   [
+    "graphical solution",
+    "กราฟ|graph",
+    3
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "26_Geometric_Constructions": [
+   [
+    "compass (วงเวียน)",
+    "วงเวียน|compass",
+    4
+   ],
+   [
+    "straightedge (สันตรง)",
+    "สันตรง|straightedge",
+    3
+   ],
+   [
+    "dynamic geometry software",
+    "GeoGebra|Sketchpad|เรขาคณิตพลวัต|dynamic geometry",
+    2
+   ],
+   [
+    "bisectors (แบ่งครึ่ง)",
+    "แบ่งครึ่ง|bisect",
+    3
+   ],
+   [
+    "perpendiculars (ตั้งฉาก)",
+    "ตั้งฉาก|perpendicular",
+    3
+   ],
+   [
+    "construction steps as a mermaid flowchart",
+    "```mermaid",
+    1
+   ]
+  ],
+  "27_Geometric_Transformations": [
+   [
+    "translation (การเลื่อนขนาน)",
+    "เลื่อนขนาน|translation",
+    3
+   ],
+   [
+    "reflection (การสะท้อน)",
+    "สะท้อน|reflection",
+    3
+   ],
+   [
+    "rotation (การหมุน)",
+    "การหมุน|rotation",
+    3
+   ],
+   [
+    "coordinate rules",
+    "\\(x,\\s*y\\)|พิกัด|coordinate",
+    3
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "28_Similarity_and_Trigonometric_Ratios": [
+   [
+    "similar triangles (รูปสามเหลี่ยมที่คล้ายกัน)",
+    "คล้าย|similar",
+    5
+   ],
+   [
+    "sine",
+    "\\\\sin|ไซน์",
+    3
+   ],
+   [
+    "cosine",
+    "\\\\cos|โคไซน์",
+    3
+   ],
+   [
+    "tangent",
+    "\\\\tan|แทนเจนต์",
+    3
+   ],
+   [
+    "special angles 30, 45, 60",
+    "30\\^\\\\circ|45\\^\\\\circ|60\\^\\\\circ|30°|45°|60°",
+    3
+   ],
+   [
+    "angles of elevation and depression",
+    "มุมเงย|มุมก้ม|angle of elevation|angle of depression",
+    2
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "29_Circle_Theorems": [
+   [
+    "chords (คอร์ด)",
+    "คอร์ด|chord",
+    3
+   ],
+   [
+    "tangents (เส้นสัมผัส)",
+    "เส้นสัมผัส|tangent",
+    3
+   ],
+   [
+    "inscribed angles (มุมในส่วนโค้งของวงกลม)",
+    "มุมในส่วนโค้ง|inscribed angle",
+    2
+   ],
+   [
+    "central angles (มุมที่จุดศูนย์กลาง)",
+    "มุมที่จุดศูนย์กลาง|central angle",
+    2
+   ],
+   [
+    "theorems stated",
+    "ทฤษฎีบท|theorem",
+    5
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "25_Time_and_Money": [
+   [
+    "baht and satang (บาท, สตางค์)",
+    "บาท",
+    4
+   ],
+   [
+    "satang",
+    "สตางค์",
+    2
+   ],
+   [
+    "coins and banknotes (เหรียญ, ธนบัตร)",
+    "เหรียญ|ธนบัตร|coin|banknote",
+    2
+   ],
+   [
+    "telling time (การบอกเวลา, นาฬิกา)",
+    "นาฬิกา|การบอกเวลา|clock",
+    3
+   ],
+   [
+    "duration (ระยะเวลา)",
+    "ระยะเวลา|duration|elapsed",
+    2
+   ],
+   [
+    "calendar (ปฏิทิน)",
+    "ปฏิทิน|calendar",
+    1
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    3
+   ]
+  ],
+  "24_Interest_and_Time_Value_of_Money": [
+   [
+    "simple interest (ดอกเบี้ยคงต้น)",
+    "ดอกเบี้ยคงต้น|simple interest",
+    2
+   ],
+   [
+    "compound interest (ดอกเบี้ยทบต้น)",
+    "ดอกเบี้ยทบต้น|compound interest",
+    3
+   ],
+   [
+    "present value (มูลค่าปัจจุบัน)",
+    "มูลค่าปัจจุบัน|present value",
+    3
+   ],
+   [
+    "future value (มูลค่าอนาคต)",
+    "มูลค่าอนาคต|future value",
+    3
+   ],
+   [
+    "annuity and instalments (ค่างวด)",
+    "ค่างวด|annuity|installment|instalment",
+    3
+   ],
+   [
+    "worked problem types",
+    "^###\\s*Type\\s+\\d",
+    4
+   ]
+  ],
+  "11_Basic_Algebra": [
+   [
+    "linear inequalities in one variable (ม.3)",
+    "อสมการเชิงเส้น|linear inequalit",
+    4
+   ]
+  ],
+  "12_Geometry_Shapes": [
+   [
+    "cross-sections (หน้าตัด)",
+    "หน้าตัด|cross[- ]section",
+    2
+   ],
+   [
+    "front, side and top views",
+    "ด้านหน้า|ด้านข้าง|ด้านบน|front view|side view|top view",
+    3
+   ]
+  ],
+  "18_Statistics_Data_Handling": [
+   [
+    "dot plots (แผนภาพจุด)",
+    "แผนภาพจุด|dot plot",
+    2
+   ],
+   [
+    "stem-and-leaf plots (แผนภาพต้น-ใบ)",
+    "ต้น\\s*-\\s*ใบ|stem[- ]and[- ]leaf",
+    2
+   ],
+   [
+    "box plots (แผนภาพกล่อง)",
+    "แผนภาพกล่อง|box plot",
+    2
+   ],
+   [
+    "histograms (ฮิสโทแกรม)",
+    "ฮิสโทแกรม|histogram",
+    2
+   ]
+  ],
+  "19_Probability": [
+   [
+    "random experiments (การทดลองสุ่ม)",
+    "การทดลองสุ่ม|random experiment",
+    2
+   ]
+  ],
+  "17_Sets": [
+   [
+    "states the official ม.4 placement",
+    "ม\\.4",
+    1
+   ]
+  ],
+  "06_Exponential_and_Logarithmic_Functions": [
+   [
+    "radicals (กรณฑ์)",
+    "กรณฑ์|radical",
+    2
+   ],
+   [
+    "rational exponents",
+    "\\^\\{\\\\frac|\\\\sqrt\\[n\\]|rational exponent|เลขชี้กำลังเป็นจำนวนตรรกยะ",
+    2
+   ]
+  ],
+  "09_Trigonometric_Equations": [
+   [
+    "law of sines (กฎของไซน์)",
+    "กฎของไซน์|law of sines",
+    2
+   ],
+   [
+    "law of cosines (กฎของโคไซน์)",
+    "กฎของโคไซน์|law of cosines",
+    2
+   ]
+  ],
+  "05_Functions": [
+   [
+    "step functions (ฟังก์ชันขั้นบันได)",
+    "ขั้นบันได|step function",
+    2
+   ]
+  ]
+ }
+}

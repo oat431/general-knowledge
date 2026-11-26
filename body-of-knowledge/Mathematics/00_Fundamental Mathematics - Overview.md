@@ -9,6 +9,7 @@ tags: [overview, fundamental-mathematics, math-sci, primary, lower-secondary, ip
 > **Total Concept Areas:** ~20 | **Duration:** 9 years
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Leads to:** [[01_Advance Mathematics (Sci-Math) - Overview|Mathematics (ค301–ค303)]] — ม.4–ม.6
+> **Parent map:** [[Mathematics - Overview|Mathematics: Strands and Standards Map]] (official standards ค1.1–ค3.2, 157 indicators, by grade)
 
 ## What Is This?
 

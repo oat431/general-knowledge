@@ -9,6 +9,7 @@ tags: [overview, mathematics, math-sci, high-school, ipst]
 > **Total Topics:** ~23 | **Duration:** 3 years (6 semesters)
 > **Source:** IPST (สสวท.) Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017)
 > **Foundation for:** Physics, Chemistry, Computer Science, Statistics
+> **Parent map:** [[Mathematics - Overview|Mathematics: Strands and Standards Map]] (core ม.4–ม.6 indicators and the 32 additional outcomes)
 
 ## What Is This?
 

@@ -142,6 +142,8 @@ flowchart LR
 
 **Science by official standard:** [[Science - Overview|Science: Strands and Standards Map]] maps all 10 standards (ว1.1–ว4.2) and 415 indicators across ป.1–ม.6 to the notes above. Coverage is audited separately in [[knowledge_audit_20261122_science-standards]].
 
+**Mathematics by official standard:** [[Mathematics - Overview|Mathematics: Strands and Standards Map]] maps all 7 standards (ค1.1–ค3.2), 157 indicators and the 32 additional outcomes across ป.1–ม.6 to the notes above. Coverage is audited separately in [[knowledge_audit_20261126_math-standards]].
+
 **Grand total: ~159 math-sci concept areas + ~169 language and social studies concept areas across the full ป.1–ม.6 journey**
 
 ---
