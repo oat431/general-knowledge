@@ -1,6 +1,6 @@
 ---
 type: topic-proposal
-vault: "F:/obsidian_note/general-knowledge"
+vault: "~/knowledge_base/general-knowledge"
 drafted_on: 2026-09-05
 author: "Edu (Educator) with user decisions via /grill-me"
 scope: "beyond-curriculum general knowledge layer (humanities core) + baseline debt closure"

@@ -61,7 +61,7 @@ for key, gg in full['add'].items():
             allout.add((f'{sh} {g} {gid}', n))
 omiss = sorted(allout - set(oc)); oextra = sorted(set(oc) - allout)
 # notes exist?
-V = 'F:/obsidian_note/general-knowledge/'
+V = os.path.expanduser('~/knowledge_base/general-knowledge/')
 existing = {os.path.basename(p)[:-3]: p for p in glob.glob(V + 'Mathematics/**/*.md', recursive=True) if 'Cheat_Sheet' not in p and 'improvement plan' not in p}
 homes = set(claimed.values()) | set(oc.values())
 unknown = sorted(h for h in homes if h not in existing and h not in A.NEW)

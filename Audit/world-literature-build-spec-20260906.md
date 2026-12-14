@@ -1,6 +1,6 @@
 # World Literature Notes: Shared Authoring Spec (for build subagents)
 
-You are writing ONE OR MORE topic notes for `F:/obsidian_note/general-knowledge/World Literature/`. Read this whole file first, then follow it exactly. You are building part of a 22-note domain; other agents are building the other numbers. Only create the files assigned to you.
+You are writing ONE OR MORE topic notes for `~/knowledge_base/general-knowledge/World Literature/`. Read this whole file first, then follow it exactly. You are building part of a 22-note domain; other agents are building the other numbers. Only create the files assigned to you.
 
 ## Audience and purpose
 

@@ -1,6 +1,6 @@
 ---
 type: knowledge-audit
-vault: "F:/obsidian_note/general-knowledge"
+vault: "~/knowledge_base/general-knowledge"
 baseline: "body-of-knowledge/Mathematics/Mathematics - Overview.md"
 audited_on: 2026-11-26
 auditor: "Edu (Educator)"

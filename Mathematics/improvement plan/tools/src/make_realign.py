@@ -1,7 +1,7 @@
 """Write the three Fundamental realignment WP templates (MATH-WP04..06)."""
 import sys, os
 sys.stdout.reconfigure(encoding='utf-8')
-SRC = 'F:/obsidian_note/general-knowledge/Mathematics/improvement plan/tools/src/'
+SRC = os.path.expanduser('~/knowledge_base/general-knowledge/Mathematics/improvement plan/tools/src/')
 sys.path.insert(0, SRC)
 import assign as A
 

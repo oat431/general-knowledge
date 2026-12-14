@@ -1,6 +1,6 @@
 ---
 type: knowledge-audit
-vault: "F:/obsidian_note/general-knowledge"
+vault: "~/knowledge_base/general-knowledge"
 baseline: "body-of-knowledge/"
 audited_on: 2026-08-20
 auditor: "QA (Senior QA Engineer — Quality & Test Engineering)"
@@ -9,7 +9,7 @@ scope: "coverage / traceability audit + general-knowledge gap analysis"
 
 # Knowledge Audit — General Knowledge Vault
 
-> **Vault:** Oralita General Knowledge (`F:/obsidian_note/general-knowledge`)
+> **Vault:** Oralita General Knowledge (`~/knowledge_base/general-knowledge`)
 > **Baseline (authoritative scope):** `body-of-knowledge/` — Thai Basic Education Core Curriculum B.E. 2551 (revised 2560)
 > **Date:** 2026-08-20
 > **Method:** machine-assisted traceability (wikilink extraction + normalized filename matching) + manual spot-checks of note quality.

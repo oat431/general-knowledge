@@ -1,6 +1,6 @@
 ---
 type: knowledge-audit
-vault: "F:/obsidian_note/general-knowledge"
+vault: "~/knowledge_base/general-knowledge"
 baseline: "body-of-knowledge/Student Development Activities/"
 audited_on: 2026-08-28
 auditor: "QA (Senior QA Engineer — Quality & Test Engineering)"

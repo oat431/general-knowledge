@@ -1,6 +1,6 @@
 # Philosophy Notes: Shared Authoring Spec (for build subagents)
 
-You are writing ONE or MORE topic notes for `F:/obsidian_note/general-knowledge/Philosophy/`. Read this whole file first, then follow it exactly.
+You are writing ONE or MORE topic notes for `~/knowledge_base/general-knowledge/Philosophy/`. Read this whole file first, then follow it exactly.
 
 ## Audience and purpose
 
