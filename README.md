@@ -2,9 +2,9 @@
 
 My second brain for everything outside software engineering, kept public and synced between my laptop and tablet.
 
-The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 learning areas plus Learner Development Activities, following the Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017). Around that core sit a beyond-curriculum humanities layer (philosophy, world religions, world literature), book notes, career profiles, and reading checklists.
+The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 learning areas plus Learner Development Activities, following the Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017). Around that core sit a beyond-curriculum humanities layer (philosophy, world religions, world literature), book notes and reading checklists. Career profiles now live in [occupation-knowledge](https://github.com/oat431/occupation-knowledge).
 
-**~750 notes across 17 folders.** Curriculum tracks follow the official strands (สาระการเรียนรู้); standalone tracks each start at a `00_overview`.
+**~730 notes across 17 folders.** Curriculum tracks follow the official strands (สาระการเรียนรู้); standalone tracks each start at a `00_overview`.
 
 ---
 
@@ -33,7 +33,7 @@ The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 lear
 | [World Literature/](https://github.com/oat431/general-knowledge/tree/main/World%20Literature) | 22-topic track, ancient epics to the modern novel | 23 |
 | [Book/](https://github.com/oat431/general-knowledge/tree/main/Book) | Book notes: *Sapiens* in English and Thai | 42 |
 | [checklist/](https://github.com/oat431/general-knowledge/tree/main/checklist) | Book checklists per subject with priority tiers | 10 |
-| [career/](https://github.com/oat431/general-knowledge/tree/main/career) | 8 career profiles: engineer, teacher, nurse, lawyer, accountant, psychologist, agriculture, 3D animator | 68 |
+| [career/](https://github.com/oat431/general-knowledge/blob/main/career/README.md) | **Moved** to [occupation-knowledge](https://github.com/oat431/occupation-knowledge); only a pointer note is left | 1 |
 
 ### Meta
 
@@ -69,7 +69,6 @@ flowchart TD
     subgraph RES["Resources"]
         BO["Book notes"]
         CH["Reading checklists"]
-        CA["Career profiles"]
     end
 
     BOK["body-of-knowledge\nmaps and course codes"]
@@ -117,7 +116,7 @@ Roughly 62 topics for adult, exam-free lifelong reference (per the 2026-09-05 bu
 
 ### career
 
-Eight career profiles, each with its own Overview note (for example [Engineer](https://github.com/oat431/general-knowledge/tree/main/career)): 3D animator, accountant, agriculture, engineer, lawyer, nurse, psychologist, teacher.
+**Moved (2026-12-14)** to [occupation-knowledge](https://github.com/oat431/occupation-knowledge), where each of the eight profiles (3D animator, accountant, agriculture, engineer, lawyer, nurse, psychologist, teacher) sits under its lineage of work. The [career/README](https://github.com/oat431/general-knowledge/blob/main/career/README.md) left here maps each old folder to its new place.
 
 ### Meta: body-of-knowledge and Audit
 
@@ -133,7 +132,7 @@ Eight career profiles, each with its own Overview note (for example [Engineer](h
 - **Self-study math or science:** the [Math](https://github.com/oat431/general-knowledge/blob/main/Mathematics/Cheat_Sheet/00_Index.md) and [Science](https://github.com/oat431/general-knowledge/blob/main/Science/Cheat_Sheet/00_Index.md) cheat-sheet indexes point to the fastest path through each topic.
 - **Reading *Sapiens*:** chapter notes in [English](https://github.com/oat431/general-knowledge/blob/main/Book/Sapiens/Sapiens%20-%20Overview.md) or [Thai](https://github.com/oat431/general-knowledge/blob/main/Book/Sapiens_TH/Sapiens%20-%20Overview.md).
 - **Choosing textbooks:** [Book Checklist: Overview](https://github.com/oat431/general-knowledge/blob/main/checklist/Book%20Checklist%20-%20Overview.md), essential tier first.
-- **Exploring a career:** the matching folder under [career/](https://github.com/oat431/general-knowledge/tree/main/career), starting at its Overview.
+- **Exploring a career:** [occupation-knowledge](https://github.com/oat431/occupation-knowledge), starting at the occupation's `00_overview`.
 - **Lifelong humanities reading:** [Philosophy](https://github.com/oat431/general-knowledge/blob/main/Philosophy/00_overview.md), [Religions-Mythology](https://github.com/oat431/general-knowledge/blob/main/Religions-Mythology/00_overview.md), [World Literature](https://github.com/oat431/general-knowledge/blob/main/World%20Literature/00_overview.md), in any order.
 
 ## Conventions
