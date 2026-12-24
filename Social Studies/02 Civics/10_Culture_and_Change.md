@@ -119,7 +119,7 @@ Culture and Change examines how Thai culture has evolved over time, how globaliz
 | **Documentation** | การบันทึก | Recording cultural practices | UNESCO Intangible Heritage listings |
 | **Community action** | การดำเนินงานของชุมชน | Local preservation efforts | Village festivals, craft workshops |
 | **Government policy** | นโยบายรัฐบาล | Laws and funding for heritage | Fine Arts Department, cultural budgets |
-| **Digital preservation** | การอนุรักษ์ดิจิทัل | Using technology to preserve culture | Online archives, virtual museums |
+| **Digital preservation** | การอนุรักษ์ดิจิทัล | Using technology to preserve culture | Online archives, virtual museums |
 | **Cultural tourism** | การท่องเที่ยวเชิงวัฒนธรรม | Tourism that supports heritage | Chiang Mai old city, Ayutthaya |
 
 ### UNESCO Heritage Sites in Thailand

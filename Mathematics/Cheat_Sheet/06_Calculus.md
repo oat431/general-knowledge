@@ -79,7 +79,7 @@ Example: $\lim_{x \to \infty}\frac{3x^2 + 2x - 1}{2x^2 - 5} = \frac{3}{2}$, so $
 
 ---
 
-## 3 | Continuity (ควำต่อเนื่อง)
+## 3 | Continuity (ความต่อเนื่อง)
 
 **$f$ is continuous at $x = a$ when all three hold:**
 

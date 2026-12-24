@@ -106,7 +106,7 @@ Socialization examines how people become members of society: from the family tha
 | **Personal identity** | อัตลักษณ์ส่วนบุคคล | Unique traits, personality, preferences |
 | **Social identity** | อัตลักษณ์ทางสังคม | Group memberships (nationality, gender, religion) |
 | **Cultural identity** | อัตลักษณ์ทางวัฒนธรรม | Cultural heritage, traditions, values |
-| **Digital identity** | อัลบักษณ์ดิจิทัล | Online persona, social media presence |
+| **Digital identity** | อัตลักษณ์ดิจิทัล | Online persona, social media presence |
 
 ### Erikson's Identity Development
 

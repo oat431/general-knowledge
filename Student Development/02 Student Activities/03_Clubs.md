@@ -74,7 +74,7 @@ flowchart LR
 | President | ประธานชมรม | Overall direction, represents the club |
 | Vice-president | รองประธาน | Deputizes, coordinates sub-teams |
 | Secretary | เลขานุการ | Records, correspondence, member list |
-| Treasurer | เหรัญญี | Budget, supplies, honesty about money |
+| Treasurer | เหรัญญิก | Budget, supplies, honesty about money |
 | Activity coordinator | ประสานกิจกรรม | Plans sessions and logistics |
 | Teacher advisor | ครูที่ปรึกษาชมรม | Guidance, safeguarding, institutional memory |
 
@@ -123,7 +123,7 @@ flowchart LR
 | คณะกรรมการชมรม | Club committee |
 | ประธานชมรม | Club president |
 | เลขานุการ | Secretary |
-| เหรัญญี | Treasurer |
+| เหรัญญิก | Treasurer |
 | ครูที่ปรึกษาชมรม | Club advisor |
 | ผลงาน / การแสดงผลงาน | Work / showcase |
 | การส่งต่อ | Hand-over / succession |

@@ -46,8 +46,8 @@ In the ว303 curriculum, students study nuclear structure, binding energy, the 
 | ไอโซโทป | Isotope | Same Z, different N |
 | ความบกพร่องมวล | Mass defect | $\Delta m$, converted to binding energy |
 | พลังงานยึดเหนี่ยว | Binding energy | $E_B = \Delta m \, c^2$ |
-| กัมมันตรังษี | Radioactivity | Spontaneous nuclear decay |
-| สารกัมมันตรังษี | Radioactive substance | Undergoes decay |
+| กัมมันตรังสี | Radioactivity | Spontaneous nuclear decay |
+| สารกัมมันตรังสี | Radioactive substance | Undergoes decay |
 | ประจุแอลฟา | Alpha particle | $_2^4\alpha$, He nucleus |
 | อนุภาคเบตา | Beta particle | $\beta^-$ (electron) or $\beta^+$ (positron) |
 | รังสีแกมมา | Gamma ray | High-energy photon |

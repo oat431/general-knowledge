@@ -109,7 +109,7 @@ The AWL is divided into **10 sublists**. Sublist 1 contains the most frequent wo
 | Trap | Example | Fix |
 |------|---------|-----|
 | Using informal words in academic writing | "a lot of" in an essay | Use "numerous," "considerable," "significant" |
-| Confusing similar AWL words | "affect" vs "effect" | **Affect** = verb (影响). **Effect** = noun (结果) |
+| Confusing similar AWL words | "affect" vs "effect" | **Affect** = verb (กริยา). **Effect** = noun (คำนาม) |
 | Learning word lists without context | Memorizing "analyse" alone | Learn: "We analysed the data and found..." |
 | Ignoring word families | Only learning "economy" | Also learn: economic, economically, economist |
 

@@ -78,7 +78,7 @@ flowchart TD
 |---|---|---|
 | Project lead | หัวหน้าโครงการ | Overall direction, single point of contact |
 | Admin/secretary | เลขานุการ | Records, permissions, correspondence |
-| Finance | เหรัญญี | Budget tracking, receipts, transparency report |
+| Finance | เหรัญญิก | Budget tracking, receipts, transparency report |
 | Logistics | ฝ่ายจัดหา/อุปกรณ์ | Materials, transport, setup |
 | Communications | ฝ่ายประชาสัมพันธ์ | Posters, page, liaison with school/community |
 | Documentation | ฝ่ายบันทึกหลักฐาน | Photos, data, before/after |

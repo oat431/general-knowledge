@@ -118,7 +118,7 @@ Other Religions covers the major faiths practiced in Thailand alongside Buddhism
 |---|---|
 | **Followers in Thailand** | Small (primarily Punjabi community) |
 | **Holy Book** | คุรุครันถ์สหิบ (Guru Granth Sahib) |
-| **Founder** | คุรุนาнак (Guru Nanak) |
+| **Founder** | คุรุนานัก (Guru Nanak) |
 | **Place of Worship** | คุทวารา (Gurdwara) |
 
 ### Key Teachings

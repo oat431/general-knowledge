@@ -37,7 +37,7 @@ Population Geography examines where people live, why they live there, and how po
 | **Natural increase** | การเพิ่มขึ้นตามธรรมชาติ | Birth rate − death rate |
 | **Fertility rate** | อัตราการมีบุตร | Average children per woman |
 | **Life expectancy** | อายุขัยเฉลี่ย | Average years a person lives |
-| **Dependency ratio** | อัตราส่วนพึ่งพิ่ง | Non-working vs working-age population |
+| **Dependency ratio** | อัตราส่วนพึ่งพิง | Non-working vs working-age population |
 
 ---
 

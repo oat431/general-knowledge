@@ -25,7 +25,7 @@ An adult should care because the Jewish people, little more than 0.2% of humanit
 | Exile and return | גָּלוּת / กาลุด | Babylon destroys the Temple (586 BCE); exile; return under Persia | Prophets reinterpret: catastrophe is discipline, hope survives |
 | Second Temple destroyed | N/A | Rome burns the Temple in 70 CE | Rabbinic Judaism replaces sacrifice with prayer, study, and mitzvot |
 | Diaspora | N/A | 2,000 years dispersed; persecution, expulsion, pogroms, Shoah (ฮอโลคอสต์) | The tradition becomes portable: text replaces land as home |
-| 1948 and after | מְדִינַת יִשְׂרָאֵล | State of Israel founded; Holocaust's shadow; ~45% of Jews now live there | The political-religious tension that dominates today's news |
+| 1948 and after | מְדִינַת יִשְׂרָאֵל | State of Israel founded; Holocaust's shadow; ~45% of Jews now live there | The political-religious tension that dominates today's news |
 
 ## 2 | Core beliefs
 

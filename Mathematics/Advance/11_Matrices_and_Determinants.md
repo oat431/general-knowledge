@@ -44,7 +44,7 @@ Matrices provide a systematic way to organize and manipulate data, solve systems
 | เมทริกซ์สลับเปลี่ยน | Transpose | $A^T$ |
 | ดีเทอร์มิแนนต์ | Determinant | $\det(A)$ or $|A|$ |
 | เมทริกซ์ผกผัน | Inverse matrix | $A^{-1}$ |
-| แอดจอينت | Adjoint | $\text{adj}(A)$ |
+| แอดจอยต์ | Adjoint | $\text{adj}(A)$ |
 | กฎของแครเมอร์ | Cramer's Rule | Using determinants to solve |
 | การดำเนินการตามแถว | Row operations | Elementary row operations |
 

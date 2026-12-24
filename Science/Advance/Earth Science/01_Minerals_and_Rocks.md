@@ -116,7 +116,7 @@ Sedimentary rocks record Earth's surface environments and frequently contain fos
 
 Formed when pre-existing rocks are altered by heat, pressure, or chemically active fluids **without melting** (solid-state recrystallization). Two textures:
 
-- **Foliated (มีทิศทาง):** aligned minerals from directed pressure: slate (หินชนวน) → phyllite → schist (หินแบบชิสต์) → gneiss (หินเนยส์), in order of increasing grade.
+- **Foliated (มีทิศทาง):** aligned minerals from directed pressure: slate (หินชนวน) → phyllite → schist (หินแบบชิสต์) → gneiss (หินไนส์), in order of increasing grade.
 - **Non-foliated (ไม่มีทิศทาง):** equidimensional minerals from uniform pressure: marble (หินอ่อน, from limestone), quartzite (หินควอตไซต์, from sandstone).
 
 Common parent → product pairs: limestone → marble; sandstone → quartzite; shale → slate → schist; granite → gneiss.
@@ -160,7 +160,7 @@ Any rock type can be transformed into any other type; the cycle has no required 
 ### Type 3: Distinguish foliated from non-foliated metamorphic rocks
 > You are given a dark, banded specimen and a white, sugary-textured specimen. Identify both.
 
-**Solution:** Banded, foliated = **gneiss (หินเนยส์)**. Uniform, sugary, non-foliated on quartz sandstone parent = **quartzite (หินควอตไซต์)**.
+**Solution:** Banded, foliated = **gneiss (หินไนส์)**. Uniform, sugary, non-foliated on quartz sandstone parent = **quartzite (หินควอตไซต์)**.
 
 ### Type 4: Trace a rock through the rock cycle
 > Starting with granite, describe a path that turns it into sedimentary rock and back to metamorphic rock.

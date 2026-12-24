@@ -48,7 +48,7 @@ For the ว303 curriculum, students study the photoelectric effect, wave-particl
 | หลักความไม่แน่นอน | Uncertainty principle | $\Delta x \, \Delta p \geq \hbar/2$ |
 | กระจายคอมปตัน | Compton scattering | Photon scatters off free electron |
 | ความยาวคลื่นคอมปตัน | Compton wavelength | $\lambda_C = h/(m_e c) = 2.43 \times 10^{-12}$ m |
-| ความถี่เกิดขอ้บ | Threshold frequency | $f_0 = W/h$ |
+| ความถี่ขีดเริ่ม | Threshold frequency | $f_0 = W/h$ |
 | โฟตอน | Photon | Quantum of light, energy $E = hf$ |
 
 ---

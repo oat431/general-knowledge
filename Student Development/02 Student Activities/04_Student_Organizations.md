@@ -35,7 +35,7 @@ flowchart TD
     REP --> COUNCIL["Student Council
 สภานักเรียน"]
     COUNCIL --> EXEC["Executive Board
-ประธาน รองประธาน เลขาฯ เหรัญญี"]
+ประธาน รองประธาน เลขาฯ เหรัญญิก"]
     COUNCIL --> COM["Committees
 คณะกรรมการ"]
     COM -->|"propose / report"| ADMIN["School Administration
@@ -142,7 +142,7 @@ A council meeting is a classroom of democracy:
 | เสียงข้างมาก | Majority |
 | คณะกรรมการ | Committee |
 | ประธาน / รองประธาน | President / Vice-president |
-| เลขานุการ / เหรัญญี | Secretary / Treasurer |
+| เลขานุการ / เหรัญญิก | Secretary / Treasurer |
 | ระเบียบวาระ | Agenda |
 | ญัตติ | Motion |
 | มติที่ประชุม | Resolution of the meeting |

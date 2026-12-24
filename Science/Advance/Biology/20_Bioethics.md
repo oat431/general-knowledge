@@ -39,7 +39,7 @@ The field is guided by four foundational principles: **autonomy** (สิทธ�
 | Thai | English | Symbol/Notes |
 |---|---|---|
 | ชีวจริยธรรม | Bioethics | Ethics in biology and medicine |
-| สิทธิ์ในการตัดสินใจ / อิสระภาพ | Autonomy | Right to make informed decisions |
+| สิทธิ์ในการตัดสินใจ / อิสรภาพ | Autonomy | Right to make informed decisions |
 | การทำความดี | Beneficence | Duty to do good |
 | การไม่ทำอันตราย | Non-maleficence | "First, do no harm" |
 | ความยุติธรรม | Justice | Fair distribution of benefits/risks |

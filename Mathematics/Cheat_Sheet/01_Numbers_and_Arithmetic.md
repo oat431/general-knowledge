@@ -366,7 +366,7 @@ $$\text{Change \%} = \frac{\text{New} - \text{Original}}{\text{Original}} \times
 
 Positive = increase, negative = decrease.
 *Example:* 200 ฿ → 250 ฿: $$\frac{50}{200} \times 100\% = 25\%$$ increase.
-*When to use:* price changes, growth, percentage error (ควำคลาดเคลื่อนร้อยละ).
+*When to use:* price changes, growth, percentage error (ความคลาดเคลื่อนร้อยละ).
 
 ### 9.3 Discount (ส่วนลด) & sale price
 

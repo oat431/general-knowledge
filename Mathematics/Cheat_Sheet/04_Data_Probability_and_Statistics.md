@@ -29,7 +29,7 @@ created: 2026-10-02
 | Quantitative | Discrete: countable whole numbers | Counts | Number of students |
 | Quantitative | Continuous: any value in a range | Measurements | Height, temperature |
 
-*When to use:* Discrete data suits bar graphs and frequency tables (ตารางแจกแจงควำถี่); continuous data suits histograms (ฮิสโทแกรม) and line graphs (แผนภูมิเส้น).
+*When to use:* Discrete data suits bar graphs and frequency tables (ตารางแจกแจงความถี่); continuous data suits histograms (ฮิสโทแกรม) and line graphs (แผนภูมิเส้น).
 
 **Rule 1.2: Data collection (การเก็บรวบรวมข้อมูล) methods:**
 
@@ -78,7 +78,7 @@ flowchart TD
 
 *When to use:* Bar for categories with gaps between bars; histogram for continuous ranges with touching bars.
 
-**Rule 2.2: Reading graphs honestly.** Beware cherry-picked data, truncated/exaggerated axes, and small samples. Correlation ≠ causation (ควำสัมพันธ์ไม่ใช่สาเหตุ).
+**Rule 2.2: Reading graphs honestly.** Beware cherry-picked data, truncated/exaggerated axes, and small samples. Correlation ≠ causation (ความสัมพันธ์ไม่ใช่สาเหตุ).
 
 *When to use:* Every time you interpret someone else's chart.
 
@@ -130,7 +130,7 @@ $$\text{Range} = \max - \min$$
 
 ---
 
-## 4 | Variance & Standard Deviation (ควำแปรปรวนและส่วนเบี่ยงเบนมาตรฐาน)
+## 4 | Variance & Standard Deviation (ความแปรปรวนและส่วนเบี่ยงเบนมาตรฐาน)
 
 **Rule 4.1: Sample variance and standard deviation:**
 
@@ -272,9 +272,9 @@ flowchart TD
 
 ---
 
-## 9 | Probability Basics (ควำน่าจะเป็น)
+## 9 | Probability Basics (ความน่าจะเป็น)
 
-**Rule 9.1: Classical/theoretical probability (ควำน่าจะเป็นเชิงทฤษฎี):**
+**Rule 9.1: Classical/theoretical probability (ความน่าจะเป็นเชิงทฤษฎี):**
 
 $$P(A) = \frac{n(A)}{n(S)} = \frac{\text{favorable outcomes}}{\text{total outcomes}}$$
 
@@ -312,14 +312,14 @@ $$P(A') = 1 - P(A)$$
 
 *When to use:* Write $S$ first, then count favorable outcomes.
 
-**Rule 9.5: Experimental probability (ควำน่าจะเป็นเชิงการทดลอง):** $P(A) \approx \frac{\text{times } A \text{ occurred}}{\text{total trials}}$; it approaches the theoretical value as trials increase.
+**Rule 9.5: Experimental probability (ความน่าจะเป็นเชิงการทดลอง):** $P(A) \approx \frac{\text{times } A \text{ occurred}}{\text{total trials}}$; it approaches the theoretical value as trials increase.
 
 *Example:* 30 heads in 50 flips: experimental $P(H) = 0.6$ vs theoretical $0.5$.
 *When to use:* When outcomes are not equally likely or unknown; estimate from data.
 
 ---
 
-## 10 | Probability Rules (กฎควำน่าจะเป็น)
+## 10 | Probability Rules (กฎความน่าจะเป็น)
 
 **Rule 10.1: Addition rule ("OR"):**
 
@@ -344,7 +344,7 @@ $$P(A \cap B) = P(B) \cdot P(A|B)$$
 *Example:* Bag: 4 red, 6 blue, draw two without replacement: $P(\text{both red}) = \frac{4}{10} \times \frac{3}{9} = \frac{2}{15}$.
 *When to use:* Draws without replacement: the first outcome changes the second denominator.
 
-**Rule 10.4: Conditional probability (ควำน่าจะเป็นแบบมีเงื่อนไข):**
+**Rule 10.4: Conditional probability (ความน่าจะเป็นแบบมีเงื่อนไข):**
 
 $$P(A|B) = \frac{P(A \cap B)}{P(B)}, \qquad P(B) > 0$$
 

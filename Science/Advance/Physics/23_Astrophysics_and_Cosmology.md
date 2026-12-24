@@ -50,7 +50,7 @@ In the ว303 curriculum, students learn about stellar properties and evolution 
 | ดาวแคระขาว | White dwarf | Remnant of low-mass star |
 | ดาวนิวตรอน | Neutron star | Dense remnant of supernova |
 | หลุมดำ | Black hole | Region from which nothing escapes |
-| มหาวิถีปะทุกำเดิง | Big Bang theory | Universe began hot and dense |
+| บิกแบง | Big Bang theory | Universe began hot and dense |
 | รังสีไมโครเวฟพื้นหลัง | Cosmic microwave background | CMB, relic radiation at 2.725 K |
 | สสารมืด | Dark matter | Unseen mass inferred from gravity |
 | พลังงานมืด | Dark energy | Drives accelerated expansion |
@@ -127,7 +127,7 @@ For $v \ll c$: $z \approx v/c$. Hubble's law is the primary evidence that the un
 
 ### 3.6 The Big Bang Theory
 
-The **Big Bang theory** (ทฤษฎีมหาวิถีปะทุกำเดิง) states that the universe began ~13.8 billion years ago from an extremely hot, dense state and has been expanding and cooling ever since. Key evidence:
+The **Big Bang theory** (ทฤษฎีบิกแบง) states that the universe began ~13.8 billion years ago from an extremely hot, dense state and has been expanding and cooling ever since. Key evidence:
 
 1. **Hubble expansion:** galaxies recede with $v \propto d$.
 2. **Cosmic microwave background (CMB):** relic radiation at $T = 2.725$ K, discovered by Penzias and Wilson (1965).

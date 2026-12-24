@@ -267,7 +267,7 @@ Also: $D_{f^{-1}} = R_f$ and $R_{f^{-1}} = D_f$.
 | Point-slope | $y - y_1 = m(x - x_1)$ | Line through a known point |
 | Slope formula | $m = \frac{y_2 - y_1}{x_2 - x_1}$ | Slope from two points |
 
-- $m$ = slope (ควำชัน) = rate of change; $b$ = y-intercept (จุดตัดแกน y).
+- $m$ = slope (ความชัน) = rate of change; $b$ = y-intercept (จุดตัดแกน y).
 - $m > 0$: rising; $m < 0$: falling; $m = 0$: horizontal.
 
 Example: slope through $(1,4)$ and $(3,10)$: $m = \frac{10-4}{3-1} = 3$, so $y = 3x + 1$.

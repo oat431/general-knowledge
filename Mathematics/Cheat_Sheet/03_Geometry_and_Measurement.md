@@ -218,7 +218,7 @@ Decompose into simple shapes, compute each area, add (or subtract holes).
 
 ### Rule 4.4: Height Is Perpendicular
 
-The height $h$ (ควำสูง) in every area formula is the perpendicular distance from the base (ฐาน), never a slanted side.
+The height $h$ (ความสูง) in every area formula is the perpendicular distance from the base (ฐาน), never a slanted side.
 
 *Example:* In a parallelogram with side 5 and perpendicular height 4, $A = b \times 4$, not $b \times 5$.
 *When to use:* Whenever a figure looks tilted; find the 90° drop first.
@@ -364,7 +364,7 @@ $$M = \left( \frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2} \right)$$
 *Example:* $(2, 6)$ and $(8, 4)$: $M = (5, 5)$.
 *When to use:* Centers of segments, symmetry points, average positions.
 
-### Rule 7.4: Slope (ควำชัน)
+### Rule 7.4: Slope (ความชัน)
 
 $$m = \frac{y_2 - y_1}{x_2 - x_1} = \frac{\text{rise}}{\text{run}}$$
 

@@ -111,7 +111,7 @@ $$n(P(A)) = 2^k$$
 
 ---
 
-## 5 | Logic Connectives & Truth Table (ประพจน์ · ตารางค่าควำจริง)
+## 5 | Logic Connectives & Truth Table (ประพจน์ · ตารางค่าความจริง)
 
 A proposition (ประพจน์) is a statement that is either true (T) or false (F).
 
@@ -137,7 +137,7 @@ Rules:
 
 ---
 
-## 6 | Converse, Inverse, Contrapositive (ข้อควำตรงกันข้าม)
+## 6 | Converse, Inverse, Contrapositive (ข้อความตรงกันข้าม)
 
 Given $p \to q$:
 
@@ -146,7 +146,7 @@ Given $p \to q$:
 | Original | $p \to q$ | - |
 | Converse | $q \to p$ | NO |
 | Inverse | $\sim p \to \sim q$ | NO |
-| Contrapositive (ข้อควำตรงกันข้าม) | $\sim q \to \sim p$ | **YES** |
+| Contrapositive (ข้อความตรงกันข้าม) | $\sim q \to \sim p$ | **YES** |
 
 Extra: converse $\equiv$ inverse (they are equivalent to each other, but not to the original).
 
@@ -251,7 +251,7 @@ Biconditional $p \leftrightarrow q$: prove BOTH directions ($\Rightarrow$ and $\
 
 | Step | Thai | Actions |
 |---|---|---|
-| 1. Understand | ทำควำเข้าใจปัญหา | Identify given vs asked; restate in your own words |
+| 1. Understand | ทำความเข้าใจปัญหา | Identify given vs asked; restate in your own words |
 | 2. Plan | วางแผนการแก้ปัญหา | Pick a strategy (table below) |
 | 3. Solve | ดำเนินการตามแผน | Execute; show every step |
 | 4. Check | ตรวจสอบผล | Does the answer make sense? Verify another way |

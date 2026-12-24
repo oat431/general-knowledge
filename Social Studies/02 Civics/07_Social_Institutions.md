@@ -136,7 +136,7 @@ Social Institutions explores the key structures that organize Thai society. Stud
 |---|---|---|---|
 | **Agriculture** | เกษตรกรรม | Rice, rubber, fisheries | ~8% |
 | **Industry** | อุตสาหกรรม | Manufacturing, electronics, automobiles | ~35% |
-| **Services** | 服务业 | Tourism, finance, retail | ~57% |
+| **Services** | บริการ | Tourism, finance, retail | ~57% |
 
 ---
 
