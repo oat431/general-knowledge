@@ -62,7 +62,7 @@ Started from one reported typo (`รังษี` for `รังสี` in `Scie
 | `ภาษาไทย/หลักการใช้ภาษาไทย/02_การสะกดคำ.md` | มาตราตัวสะกด examples corrected: ญาณ คุณ สาคร under -น, คุกกี้ under -ย, ดู under มาตราเป็น, รัก and กด for คำตรงมาตรา, อาจารย์ is มาตรา -น, หน้า spelled ห + น + า |
 | `ภาษาไทย/การเขียน/02_การเขียนสะกดคำ.md` | "คำที่มักเขียนผิด" rows where wrong equaled right: อนุญาต → อนุญาต and สบาย → สบาย now read อนุญาติ and สะบาย |
 | `ภาษาไทย/หลักการใช้ภาษาไทย/03_คำพ้อง.md` | placeholder row หนังสือ replaced with สระ; rows ไกล่/ไกล, ก้าว/การ, พาน/พ่าน (not homophones) replaced with จัน/จันทร์, กาน/การ, พัน/พันธ์; tone example rows corrected; duplicate มหาศาล มหาศาล and บรรทม บรรทม fixed; ปิติ → ปีติ |
-| `ภาษาไทย/หลักการใช้ภาษาไทย/17_สำนวน สุภาษิต และคำพังเพย.md` | two tables rebuilt from Wiktionary-verified entries; 10 invented proverbs removed (see below) |
+| `ภาษาไทย/หลักการใช้ภาษาไทย/17_สำนวน สุภาษิต และคำพังเพย.md` | two tables rebuilt from Wiktionary-verified entries; 10 invented proverbs removed. **Then fully rebuilt** (round 3): 34 entries, meanings taken word for word from th.wiktionary.org; ที่มา table and มูลเหตุ diagram from th.wikipedia.org; see below |
 | `Book/Sapiens_TH/20_The_End_of_Homo_Sapiens.md:13` | ไล่เรียง → ไล่เลียง |
 | `Science/Advance/Chemistry/14` and `Science/Cheat_Sheet/02` | อัลเคน/อัลคีน/อัลไคน์ unified to แอลเคน/แอลคีน/แอลไคน์ (matches the overview and th.wikipedia) |
 | `Science/Advance/Chemistry/14`–`20` | tables that started every row with a doubled pipe, and their mismatched separators, repaired: 192 rows and 24 separators |
@@ -75,7 +75,7 @@ No hit on Wikipedia, Wiktionary or anywhere else:
 - `พุทธเษฐีย์` (claim attributed to King Taksin) in `07_Thonburi_Period.md`, replaced with neutral wording
 - `น้ำใส้เหลว`, `น้ำขุยน้ำ`, `รู้กัน`, `กินข้าวร้อนๆ`, `ไก่เห็นตีนกง`, `น้ำตกใจคอ`, `สอนคนไม่ฉลาด`, `รู้จักเท้าหัว`, `สีซอให้คันทาย`, `คอยเหนื่อยคอยยาก` in `17_สำนวน สุภาษิต และคำพังเพย.md`
 
-The rebuilt tables hold only entries with a Wiktionary definition: จับปลาสองมือ, เข็นครกขึ้นภูเขา, ไก่ได้พลอย, รักวัวให้ผูก รักลูกให้ตี, น้ำขึ้นให้รีบตัก, ทำดีได้ดี ทำชั่วได้ชั่ว; and หัวใจสิงห์, ทองไม่รู้ร้อน, สีซอให้ควายฟัง, ขวานผ่าซาก, ตีงูให้หลังหัก, วัวหายล้อมคอก, ชักแม่น้ำทั้งห้า, ปากว่าตาขยิบ, งมเข็มในมหาสมุทร, จับเสือมือเปล่า.
+Round 2 left two small tables. Round 3 rebuilt the whole note from sources: 9 สุภาษิต, 15 คำพังเพย, 10 สำนวน, each meaning copied from its th.wiktionary.org page; a ที่มา table with the seven documented origins (นิทานอีสป, ทัททภชาดก, มหาเวสสันดรชาดก, เทียบคติจีน 对牛弹琴, แปลตรงตัวจากอังกฤษ); and the six มูลเหตุ categories from th.wikipedia.org สำนวนไทย. The dictionary definitions of สุภาษิต and สำนวน in คำนิยาม also come from Wiktionary. One typo in the Wiktionary text itself was corrected: its gloss for ไก่ได้พลอย reads `ไม้รู้คุณค่า`.
 
 ## Left alone on purpose
 
@@ -103,6 +103,5 @@ The rebuilt tables hold only entries with a Wiktionary definition: จับป�
 
 ## Open
 
-- `ภาษาไทย/หลักการใช้ภาษาไทย/17_สำนวน สุภาษิต และคำพังเพย.md` deserves a rebuild from a real source (ประกาศสำนักงานราชบัณฑิตยสภา or a textbook); the two tables are now small but true.
 - The remaining 75 table cell-count warnings from `check_tables.py` are pre-existing and mostly math pipes inside cells (`|x|`), not this sweep.
 - Skill `thai-typo-sweep` (vault category) holds the four scripts used here.
