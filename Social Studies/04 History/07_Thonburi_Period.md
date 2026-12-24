@@ -107,7 +107,7 @@ flowchart TD
 | **Buddhist reform** | ปฏิรูปพุทธศาสนา | Concentrated monks for discipline |
 | **Religious studies** | การศึกษาพระปริยัติ | Sponsored scriptural study |
 | **Personal practice** | การปฏิบัติธรรม | Later claimed spiritual attainment |
-| **Controversy** | ข้อวิพากษ์ | Later years: claimed to be Buddhameissa (พุทธเษฐีย์) |
+| **Controversy** | ข้อวิพากษ์ | Later years: claimed spiritual attainment |
 
 ---
 
@@ -118,7 +118,7 @@ flowchart TD
 | Factor | Thai | Description |
 |---|---|---|
 | **Mental health** | พระสติวิปลาส | Historical accounts describe erratic behavior |
-| **Religious claims** | อ้างตนเป็นพุทธเษฐีย์ | Claimed spiritual supremacy over monks |
+| **Religious claims** | อ้างตนว่าทรงบรรลุธรรม | Claimed spiritual supremacy over monks |
 | **Factional conflict** | ความขัดแย้ง | Court factions opposed his rule |
 | **Harsh punishment** | การลงโทษรุนแรง | Executed officials and monks who opposed him |
 | **Coup** | การรัฐประหาร | 1782: Phraya San staged coup |

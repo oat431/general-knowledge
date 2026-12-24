@@ -350,7 +350,7 @@ Carbon runs the chemistry of life for one structural reason: four bonds, bondabl
 
 ### 7.1 Hydrocarbons: ไฮโดรคาร์บอน
 
-**The Rule.** Alkanes (อัลเคน, C$_n$H$_{2n+2}$, single bonds, saturated), alkenes (อัลคีน, C$_n$H$_{2n}$, C=C), alkynes (อัลไคน์, C$_n$H$_{2n-2}$, C≡C). Alkanes: substitution (แทนที่) and combustion; alkenes/alkynes: addition (การเติม).
+**The Rule.** Alkanes (แอลเคน, C$_n$H$_{2n+2}$, single bonds, saturated), alkenes (แอลคีน, C$_n$H$_{2n}$, C=C), alkynes (แอลไคน์, C$_n$H$_{2n-2}$, C≡C). Alkanes: substitution (แทนที่) and combustion; alkenes/alkynes: addition (การเติม).
 
 **WHY.** A C=C π bond is exposed, high-energy electron density sticking out of the molecular plane: a ready target for attacking reagents, so alkenes add across the double bond. Alkanes have only strong buried σ bonds, so they need harsh conditions (UV light) to react at all. Reactivity is geometry plus bond energy.
 

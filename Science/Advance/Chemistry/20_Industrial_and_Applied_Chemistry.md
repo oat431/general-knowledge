@@ -24,32 +24,32 @@ outcomes: ["เคมี ม.6 G3"]
 
 ### ม.6 (ว313)
 
-|| Semester | Scope | Key Skills |
-||---|---|---|
-|| **Semester 1** | (background from chapters 11–13) | N/A |
-|| **Semester 2** | Industrial processes; metallurgy; petrochemicals; environmental chemistry | Write equations; explain principles; analyze impacts |
+| Semester | Scope | Key Skills |
+|---|---|---|
+| **Semester 1** | (background from chapters 11–13) | N/A |
+| **Semester 2** | Industrial processes; metallurgy; petrochemicals; environmental chemistry | Write equations; explain principles; analyze impacts |
 
 ---
 
 ## 2 | Key Terminology
 
-|| Thai | English | Symbol/Notes |
-||---|---|---|
-|| กระบวนการฮาเบอร์ | Haber process | $\ce{N2 + 3H2 -> 2NH3}$ |
-|| กระบวนการคอนแทค | Contact process | $\ce{2SO2 + O2 -> 2SO3 -> H2SO4}$ |
-|| กระบวนการออสต์วาลด์ | Ostwald process | $\ce{NH3 -> NO -> NO2 -> HNO3}$ |
-|| โลหกรรม | Metallurgy | extraction of metals from ores |
-|| การถลุงเหล็ก | Iron smelting | in a blast furnace |
-|| การผลิตอะลูมิเนียม | Aluminum production | Hall–Héroult, electrolysis of $\ce{Al2O3}$ |
-|| ปิโตรเคมี | Petrochemical | derived from petroleum |
-|| การกลั่นน้ำมัน | Fractional distillation | separates fractions by bp |
-|| มลพิษทางอากาศ | Air pollution | $\ce{CO2, SO2, NOx, PM2.5}$ |
-|| ภาวะเรือนกระจก | Greenhouse effect | $\ce{CO2, CH4, N2O}$ |
-|| ชั้นโอโซน | Ozone layer | $\ce{O3}$ in the stratosphere |
-|| การบำบัดน้ำเสีย | Wastewater treatment | primary, secondary, tertiary |
-|| ฝนกรด | Acid rain | $\ce{SO2, NOx}$ + water |
-|| ตัวเร่งปฏิกิริยา | Catalyst | speeds up a reaction |
-|| สมดุลเคมี | Chemical equilibrium | choose T, P appropriately |
+| Thai | English | Symbol/Notes |
+|---|---|---|
+| กระบวนการฮาเบอร์ | Haber process | $\ce{N2 + 3H2 -> 2NH3}$ |
+| กระบวนการคอนแทค | Contact process | $\ce{2SO2 + O2 -> 2SO3 -> H2SO4}$ |
+| กระบวนการออสต์วาลด์ | Ostwald process | $\ce{NH3 -> NO -> NO2 -> HNO3}$ |
+| โลหกรรม | Metallurgy | extraction of metals from ores |
+| การถลุงเหล็ก | Iron smelting | in a blast furnace |
+| การผลิตอะลูมิเนียม | Aluminum production | Hall–Héroult, electrolysis of $\ce{Al2O3}$ |
+| ปิโตรเคมี | Petrochemical | derived from petroleum |
+| การกลั่นน้ำมัน | Fractional distillation | separates fractions by bp |
+| มลพิษทางอากาศ | Air pollution | $\ce{CO2, SO2, NOx, PM2.5}$ |
+| ภาวะเรือนกระจก | Greenhouse effect | $\ce{CO2, CH4, N2O}$ |
+| ชั้นโอโซน | Ozone layer | $\ce{O3}$ in the stratosphere |
+| การบำบัดน้ำเสีย | Wastewater treatment | primary, secondary, tertiary |
+| ฝนกรด | Acid rain | $\ce{SO2, NOx}$ + water |
+| ตัวเร่งปฏิกิริยา | Catalyst | speeds up a reaction |
+| สมดุลเคมี | Chemical equilibrium | choose T, P appropriately |
 
 ---
 
@@ -122,14 +122,14 @@ Cathode: $\ce{Al^{3+} + 3e- -> Al}$, Anode: $\ce{2O^{2-} -> O2 + 4e-}$
 
 **Fractional distillation of crude oil (การกลั่นน้ำมันดิบ):**
 
-|| Fraction | bp range (°C) | Use |
-||---|---|---|
-|| Petroleum gas (ก๊าซปิโตรเลียม) | < 40 | fuel, plastic feedstock |
-|| Gasoline / naphtha (น้ำมันเบนซิน) | 40–200 | car fuel |
-|| Kerosene (น้ำมันก๊าด) | 200–300 | jet fuel |
-|| Diesel (น้ำมันดีเซล) | 250–350 | truck fuel |
-|| Lubricating oil (น้ำมันหล่อลื่น) | 300–400 | lubrication |
-|| Asphalt / bitumen (ยางมะตอย/บิทูเมน) | > 400 | road paving |
+| Fraction | bp range (°C) | Use |
+|---|---|---|
+| Petroleum gas (ก๊าซปิโตรเลียม) | < 40 | fuel, plastic feedstock |
+| Gasoline / naphtha (น้ำมันเบนซิน) | 40–200 | car fuel |
+| Kerosene (น้ำมันก๊าด) | 200–300 | jet fuel |
+| Diesel (น้ำมันดีเซล) | 250–350 | truck fuel |
+| Lubricating oil (น้ำมันหล่อลื่น) | 300–400 | lubrication |
+| Asphalt / bitumen (ยางมะตอย/บิทูเมน) | > 400 | road paving |
 
 **Cracking:** breaks large molecules into smaller ones (catalytic cracking or steam cracking).
 

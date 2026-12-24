@@ -24,33 +24,33 @@ Organic chemistry (เคมีอินทรีย์) is the branch of chemis
 
 ### ม.6 (ว313)
 
-|| Semester | Scope | Key Skills |
-||---|---|---|
-|| **Semester 1** | Organic chemistry fundamentals, nomenclature, isomers, organic reactions | Draw structures, classify compounds, assign IUPAC names |
-|| **Semester 2** | (continued in the next note) | N/A |
+| Semester | Scope | Key Skills |
+|---|---|---|
+| **Semester 1** | Organic chemistry fundamentals, nomenclature, isomers, organic reactions | Draw structures, classify compounds, assign IUPAC names |
+| **Semester 2** | (continued in the next note) | N/A |
 
 ---
 
 ## 2 | Key Terminology
 
-|| Thai | English | Symbol/Notes |
-||---|---|---|
-|| คาร์บอน | Carbon | C; atomic number 6, 4 valence e⁻ |
-|| พันธะเดี่ยว | Single bond | C–C, σ-bond |
-|| พันธะคู่ | Double bond | C=C, 1σ + 1π |
-|| พันธะสาม | Triple bond | C≡C, 1σ + 2π |
-|| ไฮบริไดเซชัน | Hybridization | sp³, sp², sp |
-|| อะลิเฟติก | Aliphatic | open chain / ring |
-|| อะโรมาติก | Aromatic | e.g. benzene C₆H₆ |
-|| ไฮโดรคาร์บอน | Hydrocarbon | composed of C, H |
-|| อัลเคน | Alkane | CₙH₂ₙ₊₂, single bonds |
-|| อัลคีน | Alkene | CₙH₂ₙ, double bond |
-|| อัลไคน์ | Alkyne | CₙH₂ₙ₋₂, triple bond |
-|| ไอโซเมอร์ | Isomer | same molecular formula, different structure |
-|| ไอยูแพค | IUPAC | International Union of Pure and Applied Chemistry |
-|| สูตรโครงสร้าง | Structural formula | shows every bond |
-|| สูตรแบบย่อ | Condensed formula | CH₃CH₂CH₃ |
-|| สูตรแบบเส้น | Skeleton/Line formula | lines and angles |
+| Thai | English | Symbol/Notes |
+|---|---|---|
+| คาร์บอน | Carbon | C; atomic number 6, 4 valence e⁻ |
+| พันธะเดี่ยว | Single bond | C–C, σ-bond |
+| พันธะคู่ | Double bond | C=C, 1σ + 1π |
+| พันธะสาม | Triple bond | C≡C, 1σ + 2π |
+| ไฮบริไดเซชัน | Hybridization | sp³, sp², sp |
+| อะลิเฟติก | Aliphatic | open chain / ring |
+| อะโรมาติก | Aromatic | e.g. benzene C₆H₆ |
+| ไฮโดรคาร์บอน | Hydrocarbon | composed of C, H |
+| แอลเคน | Alkane | CₙH₂ₙ₊₂, single bonds |
+| แอลคีน | Alkene | CₙH₂ₙ, double bond |
+| แอลไคน์ | Alkyne | CₙH₂ₙ₋₂, triple bond |
+| ไอโซเมอร์ | Isomer | same molecular formula, different structure |
+| ไอยูแพค | IUPAC | International Union of Pure and Applied Chemistry |
+| สูตรโครงสร้าง | Structural formula | shows every bond |
+| สูตรแบบย่อ | Condensed formula | CH₃CH₂CH₃ |
+| สูตรแบบเส้น | Skeleton/Line formula | lines and angles |
 
 ---
 
@@ -82,7 +82,7 @@ flowchart TD
     C --> I["Benzene ring: delocalized pi e-"]
 ```
 
-#### (1) Alkanes (อัลเคน): CₙH₂ₙ₊₂
+#### (1) Alkanes (แอลเคน): CₙH₂ₙ₊₂
 
 All single bonds, **saturated** (อิ่มตัว).
 
@@ -90,7 +90,7 @@ $$\ce{CH4, C2H6, C3H8, C4H10, ...}$$
 
 Names end in **-ane** (methane, ethane, propane, butane).
 
-#### (2) Alkenes (อัลคีน): CₙH₂ₙ
+#### (2) Alkenes (แอลคีน): CₙH₂ₙ
 
 At least one C=C double bond, **unsaturated** (ไม่อิ่มตัว).
 
@@ -98,7 +98,7 @@ $$\ce{CH2=CH2} \text{ (ethene)}, \ce{CH3-CH=CH2} \text{ (propene)}$$
 
 Names end in **-ene** (ethene, propene, butene).
 
-#### (3) Alkynes (อัลไคน์): CₙH₂ₙ₋₂
+#### (3) Alkynes (แอลไคน์): CₙH₂ₙ₋₂
 
 At least one C≡C triple bond.
 
@@ -128,11 +128,11 @@ $$\ce{CH3-CH(CH3)-CH2-CH3}$$
 
 ### 3.4 Three Types of Chemical Formulas
 
-|| Form | Example (butane C₄H₁₀) |
-||---|---|
-|| **Full structural (โครงสร้าง)** | shows every C–C and C–H bond |
-|| **Condensed (แบบย่อ)** | $\ce{CH3CH2CH2CH3}$ |
-|| **Skeletal (แบบเส้น)** | 3-segment zig-zag line |
+| Form | Example (butane C₄H₁₀) |
+|---|---|
+| **Full structural (โครงสร้าง)** | shows every C–C and C–H bond |
+| **Condensed (แบบย่อ)** | $\ce{CH3CH2CH2CH3}$ |
+| **Skeletal (แบบเส้น)** | 3-segment zig-zag line |
 
 ### 3.5 Isomerism (ภาวะไอโซเมอร์)
 

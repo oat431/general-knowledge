@@ -24,32 +24,32 @@ Organic reactions (ปฏิกิริยาเคมีอินทรีย�
 
 ### ม.6 (ว313)
 
-|| Semester | Scope | Key Skills |
-||---|---|---|
-|| **Semester 1** | 7 main types of organic reactions; basic mechanisms | Predict products, write equations |
-|| **Semester 2** | (continued in the next note) | N/A |
+| Semester | Scope | Key Skills |
+|---|---|---|
+| **Semester 1** | 7 main types of organic reactions; basic mechanisms | Predict products, write equations |
+| **Semester 2** | (continued in the next note) | N/A |
 
 ---
 
 ## 2 | Key Terminology
 
-|| Thai | English | Symbol/Notes |
-||---|---|---|
-|| ปฏิกิริยาการแทนที่ | Substitution reaction | Sₙ |
-|| ปฏิกิริยาการเติม | Addition reaction | adds across C=C or C≡C |
-|| ปฏิกิริยาการกำจัด | Elimination reaction | E1, E2 |
-|| ปฏิกิริยาการควบแน่น | Condensation | combines and releases water |
-|| การไฮโดรลิซิส | Hydrolysis | reacts with water |
-|| การเผาไหม้ | Combustion | + O₂ → CO₂ + H₂O |
-|| นิวคลีโอไฟล์ | Nucleophile | electron-rich, has lone pair |
-|| อิเล็กโทรไฟล์ | Electrophile | electron-deficient |
-|| กลไก | Mechanism | step-by-step reaction pathway |
-|| สารตั้งต้น | Substrate | the molecule that reacts |
-|| สารผลิตภัณฑ์ | Product | the newly formed substance |
-|| ตัวเร่งปฏิกิริยา | Catalyst | speeds reaction without being consumed |
-|| พอลิเมอไรเซชัน | Polymerization | forms a polymer |
-|| เอสเทอริฟิเคชัน | Esterification | acid + alcohol → ester |
-|| สะพอนิฟิเคชัน | Saponification | ester + base → soap |
+| Thai | English | Symbol/Notes |
+|---|---|---|
+| ปฏิกิริยาการแทนที่ | Substitution reaction | Sₙ |
+| ปฏิกิริยาการเติม | Addition reaction | adds across C=C or C≡C |
+| ปฏิกิริยาการกำจัด | Elimination reaction | E1, E2 |
+| ปฏิกิริยาการควบแน่น | Condensation | combines and releases water |
+| การไฮโดรลิซิส | Hydrolysis | reacts with water |
+| การเผาไหม้ | Combustion | + O₂ → CO₂ + H₂O |
+| นิวคลีโอไฟล์ | Nucleophile | electron-rich, has lone pair |
+| อิเล็กโทรไฟล์ | Electrophile | electron-deficient |
+| กลไก | Mechanism | step-by-step reaction pathway |
+| สารตั้งต้น | Substrate | the molecule that reacts |
+| สารผลิตภัณฑ์ | Product | the newly formed substance |
+| ตัวเร่งปฏิกิริยา | Catalyst | speeds reaction without being consumed |
+| พอลิเมอไรเซชัน | Polymerization | forms a polymer |
+| เอสเทอริฟิเคชัน | Esterification | acid + alcohol → ester |
+| สะพอนิฟิเคชัน | Saponification | ester + base → soap |
 
 ---
 
@@ -119,12 +119,12 @@ A base removes a β-H while the leaving group departs in a single concerted step
 
 **Summary comparison:**
 
-|| Mechanism | Substrate | Nucleophile/Base | Solvent | Steps |
-||---|---|---|---|---|
-|| SN1 | 3° | weak | polar protic | 2 |
-|| SN2 | CH₃, 1° | strong | polar aprotic | 1 |
-|| E1 | 3° | weak | polar protic | 2 |
-|| E2 | any | strong | N/A | 1 |
+| Mechanism | Substrate | Nucleophile/Base | Solvent | Steps |
+|---|---|---|---|---|
+| SN1 | 3° | weak | polar protic | 2 |
+| SN2 | CH₃, 1° | strong | polar aprotic | 1 |
+| E1 | 3° | weak | polar protic | 2 |
+| E2 | any | strong | N/A | 1 |
 
 ### 3.3 Combustion Reactions (ปฏิกิริยาการเผาไหม้)
 

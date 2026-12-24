@@ -25,33 +25,33 @@ enrichment: true
 
 ### ม.6 (ว313)
 
-|| Semester | Scope | Key Skills |
-||---|---|---|
-|| **Semester 1** | (background from chapters 14–16) | N/A |
-|| **Semester 2** | 4 classes of biomolecules; structure; function; enzymes | Draw structures; identify functional groups |
+| Semester | Scope | Key Skills |
+|---|---|---|
+| **Semester 1** | (background from chapters 14–16) | N/A |
+| **Semester 2** | 4 classes of biomolecules; structure; function; enzymes | Draw structures; identify functional groups |
 
 ---
 
 ## 2 | Key Terminology
 
-|| Thai | English | Symbol/Notes |
-||---|---|---|
-|| คาร์โบไฮเดรต | Carbohydrate | $\ce{C_n(H2O)_n}$ |
-|| น้ำตาลโมเลกุลเดี่ยว | Monosaccharide | glucose, fructose |
-|| น้ำตาลโมเลกุลคู่ | Disaccharide | sucrose, maltose, lactose |
-|| น้ำตาลโมเลกุลใหญ่ | Polysaccharide | starch, cellulose, glycogen |
-|| ลิพิด | Lipid | fats, oils, waxes, steroids |
-|| ไตรกลีเซอไรด์ | Triglyceride | glycerol + 3 fatty acids |
-|| กรดไขมัน | Fatty acid | $\ce{R-COOH}$ long chain |
-|| ฟอสโฟลิพิด | Phospholipid | lipid + phosphate |
-|| กรดอะมิโน | Amino acid | has $\ce{-NH2}$ and $\ce{-COOH}$ |
-|| พันธะเปปไทด์ | Peptide bond | $\ce{-CO-NH-}$ |
-|| เอนไซม์ | Enzyme | protein catalyst |
-|| กรดนิวคลีอิก | Nucleic acid | DNA, RNA |
-|| นิวคลีโอไทด์ | Nucleotide | base + sugar + phosphate |
-|| ไกลโคซิดิก | Glycosidic | $\ce{C-O-C}$ in sugars |
-|| ดีเอ็นเอ | DNA | deoxyribonucleic acid |
-|| อาร์เอ็นเอ | RNA | ribonucleic acid |
+| Thai | English | Symbol/Notes |
+|---|---|---|
+| คาร์โบไฮเดรต | Carbohydrate | $\ce{C_n(H2O)_n}$ |
+| น้ำตาลโมเลกุลเดี่ยว | Monosaccharide | glucose, fructose |
+| น้ำตาลโมเลกุลคู่ | Disaccharide | sucrose, maltose, lactose |
+| น้ำตาลโมเลกุลใหญ่ | Polysaccharide | starch, cellulose, glycogen |
+| ลิพิด | Lipid | fats, oils, waxes, steroids |
+| ไตรกลีเซอไรด์ | Triglyceride | glycerol + 3 fatty acids |
+| กรดไขมัน | Fatty acid | $\ce{R-COOH}$ long chain |
+| ฟอสโฟลิพิด | Phospholipid | lipid + phosphate |
+| กรดอะมิโน | Amino acid | has $\ce{-NH2}$ and $\ce{-COOH}$ |
+| พันธะเปปไทด์ | Peptide bond | $\ce{-CO-NH-}$ |
+| เอนไซม์ | Enzyme | protein catalyst |
+| กรดนิวคลีอิก | Nucleic acid | DNA, RNA |
+| นิวคลีโอไทด์ | Nucleotide | base + sugar + phosphate |
+| ไกลโคซิดิก | Glycosidic | $\ce{C-O-C}$ in sugars |
+| ดีเอ็นเอ | DNA | deoxyribonucleic acid |
+| อาร์เอ็นเอ | RNA | ribonucleic acid |
 
 ---
 
@@ -71,11 +71,11 @@ In solution they exist mainly as cyclic (pyranose / furanose) structures.
 #### (b) Disaccharides
 A **glycosidic** bond ($\ce{C-O-C}$) joins two monosaccharides.
 
-|| Name | Components | Source |
-||---|---|---|
-|| **Maltose** | glucose + glucose | malt (ข้าวมอลต์) |
-|| **Sucrose** | glucose + fructose | sugarcane (อ้อย) |
-|| **Lactose** | glucose + galactose | milk (น้ำนม) |
+| Name | Components | Source |
+|---|---|---|
+| **Maltose** | glucose + glucose | malt (ข้าวมอลต์) |
+| **Sucrose** | glucose + fructose | sugarcane (อ้อย) |
+| **Lactose** | glucose + galactose | milk (น้ำนม) |
 
 $$\ce{C12H22O11} \text{ (disaccharides)}$$
 

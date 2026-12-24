@@ -24,30 +24,30 @@ A **functional group (หมู่ฟังก์ชัน)** is a group of atom
 
 ### ม.6 (ว313)
 
-|| Semester | Scope | Key Skills |
-||---|---|---|
-|| **Semester 1** | 7 main functional groups; nomenclature; properties; reactions | Identify groups; predict reactions |
-|| **Semester 2** | (continued in the next note) | N/A |
+| Semester | Scope | Key Skills |
+|---|---|---|
+| **Semester 1** | 7 main functional groups; nomenclature; properties; reactions | Identify groups; predict reactions |
+| **Semester 2** | (continued in the next note) | N/A |
 
 ---
 
 ## 2 | Key Terminology
 
-|| Thai | English | Formula | Example |
-||---|---|---|---|
-|| แอลกอฮอล์ | Alcohol | $\ce{-OH}$ | $\ce{CH3OH}$ methanol |
-|| แอลดีไฮด์ | Aldehyde | $\ce{-CHO}$ | $\ce{CH3CHO}$ ethanal |
-|| คีโตน | Ketone | $\ce{>C=O}$ | $\ce{CH3COCH3}$ acetone |
-|| กรดคาร์บอกซิลิก | Carboxylic acid | $\ce{-COOH}$ | $\ce{CH3COOH}$ acetic acid |
-|| เอสเทอร์ | Ester | $\ce{-COOR}$ | $\ce{CH3COOC2H5}$ ethyl acetate |
-|| เอมีน | Amine | $\ce{-NH2}$ | $\ce{CH3NH2}$ methylamine |
-|| เอไมด์ | Amide | $\ce{-CONH2}$ | $\ce{CH3CONH2}$ acetamide |
-|| เอทิล | Ethyl | $\ce{-C2H5}$ | substituent |
-|| เมทิล | Methyl | $\ce{-CH3}$ | substituent |
-|| ไฮดรอกซิล | Hydroxyl | $\ce{-OH}$ | functional group |
-|| คาร์บอนิล | Carbonyl | $\ce{>C=O}$ | C=O double bond |
-|| พันธะไฮโดรเจน | Hydrogen bond | between O-H, N-H, F-H | raises bp |
-|| พอลิเมอร์ | Polymer | (see chapter 17) | N/A |
+| Thai | English | Formula | Example |
+|---|---|---|---|
+| แอลกอฮอล์ | Alcohol | $\ce{-OH}$ | $\ce{CH3OH}$ methanol |
+| แอลดีไฮด์ | Aldehyde | $\ce{-CHO}$ | $\ce{CH3CHO}$ ethanal |
+| คีโตน | Ketone | $\ce{>C=O}$ | $\ce{CH3COCH3}$ acetone |
+| กรดคาร์บอกซิลิก | Carboxylic acid | $\ce{-COOH}$ | $\ce{CH3COOH}$ acetic acid |
+| เอสเทอร์ | Ester | $\ce{-COOR}$ | $\ce{CH3COOC2H5}$ ethyl acetate |
+| เอมีน | Amine | $\ce{-NH2}$ | $\ce{CH3NH2}$ methylamine |
+| เอไมด์ | Amide | $\ce{-CONH2}$ | $\ce{CH3CONH2}$ acetamide |
+| เอทิล | Ethyl | $\ce{-C2H5}$ | substituent |
+| เมทิล | Methyl | $\ce{-CH3}$ | substituent |
+| ไฮดรอกซิล | Hydroxyl | $\ce{-OH}$ | functional group |
+| คาร์บอนิล | Carbonyl | $\ce{>C=O}$ | C=O double bond |
+| พันธะไฮโดรเจน | Hydrogen bond | between O-H, N-H, F-H | raises bp |
+| พอลิเมอร์ | Polymer | (see chapter 17) | N/A |
 
 ---
 

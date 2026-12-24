@@ -24,31 +24,31 @@ A **polymer (พอลิเมอร์)** is a large molecule (macromolecule) 
 
 ### ม.6 (ว313)
 
-|| Semester | Scope | Key Skills |
-||---|---|---|
-|| **Semester 1** | (briefly mentioned in chapter 15) | N/A |
-|| **Semester 2** | Natural and synthetic polymers; preparation; recycling | Write polymerization reactions; classify polymers |
+| Semester | Scope | Key Skills |
+|---|---|---|
+| **Semester 1** | (briefly mentioned in chapter 15) | N/A |
+| **Semester 2** | Natural and synthetic polymers; preparation; recycling | Write polymerization reactions; classify polymers |
 
 ---
 
 ## 2 | Key Terminology
 
-|| Thai | English | Symbol/Notes |
-||---|---|---|
-|| พอลิเมอร์ | Polymer | macro-molecule |
-|| มอนอเมอร์ | Monomer | repeating unit |
-|| การเติมพอลิเมอไรเซชัน | Addition polymerization | no by-product |
-|| การควบแน่นพอลิเมอไรเซชัน | Condensation polymerization | releases H₂O/HCl |
-|| เทอร์โมพลาสติก | Thermoplastic | softens on heating, hardens on cooling |
-|| เทอร์โมเซตติง | Thermosetting | permanently hard, does not melt |
-|| เรซิน | Resin | polymer before hardening |
-|| ยางธรรมชาติ | Natural rubber | polyisoprene |
-|| เซลลูโลส | Cellulose | $\ce{(C6H10O5)_n}$ |
-|| สตาร์ช | Starch | $\ce{(C6H10O5)_n}$ |
-|| โปรตีน | Protein | amino acid polymer |
-|| กรดนิวคลีอิก | Nucleic acid | DNA, RNA |
-|| การรีไซเคิล | Recycling | reuse of materials |
-|| พลาสติก | Plastic | moldable synthetic polymer |
+| Thai | English | Symbol/Notes |
+|---|---|---|
+| พอลิเมอร์ | Polymer | macro-molecule |
+| มอนอเมอร์ | Monomer | repeating unit |
+| การเติมพอลิเมอไรเซชัน | Addition polymerization | no by-product |
+| การควบแน่นพอลิเมอไรเซชัน | Condensation polymerization | releases H₂O/HCl |
+| เทอร์โมพลาสติก | Thermoplastic | softens on heating, hardens on cooling |
+| เทอร์โมเซตติง | Thermosetting | permanently hard, does not melt |
+| เรซิน | Resin | polymer before hardening |
+| ยางธรรมชาติ | Natural rubber | polyisoprene |
+| เซลลูโลส | Cellulose | $\ce{(C6H10O5)_n}$ |
+| สตาร์ช | Starch | $\ce{(C6H10O5)_n}$ |
+| โปรตีน | Protein | amino acid polymer |
+| กรดนิวคลีอิก | Nucleic acid | DNA, RNA |
+| การรีไซเคิล | Recycling | reuse of materials |
+| พลาสติก | Plastic | moldable synthetic polymer |
 
 ---
 
@@ -139,24 +139,24 @@ $$\ce{C6H5OH + HCHO ->[-] \text{phenol-formaldehyde resin}}$$
 
 ### 3.5 Properties of Polymers (สมบัติของพอลิเมอร์)
 
-|| Type | Response to heat | Examples |
-||---|---|---|
-|| **Thermoplastic (เทอร์โมพลาสติก)** | softens and hardens reversibly | PE, PVC, PP, PS |
-|| **Thermosetting (เทอร์โมเซตติง)** | permanently hard, does not melt | Bakelite, Melamine |
+| Type | Response to heat | Examples |
+|---|---|---|
+| **Thermoplastic (เทอร์โมพลาสติก)** | softens and hardens reversibly | PE, PVC, PP, PS |
+| **Thermosetting (เทอร์โมเซตติง)** | permanently hard, does not melt | Bakelite, Melamine |
 
 ### 3.6 Plastic Recycling (การรีไซเคิลพลาสติก)
 
 **Resin Identification Code (รหัสรีไซเคิล):**
 
-|| Code | Name | Example |
-||---|---|---|
-|| 1 | PET | water bottles |
-|| 2 | HDPE | milk bottles |
-|| 3 | PVC | pipes |
-|| 4 | LDPE | bags |
-|| 5 | PP | bottle caps |
-|| 6 | PS | foam |
-|| 7 | Other | mixed plastics |
+| Code | Name | Example |
+|---|---|---|
+| 1 | PET | water bottles |
+| 2 | HDPE | milk bottles |
+| 3 | PVC | pipes |
+| 4 | LDPE | bags |
+| 5 | PP | bottle caps |
+| 6 | PS | foam |
+| 7 | Other | mixed plastics |
 
 **Issues:** microplastics, marine pollution → reduce use + increase recycling.
 
