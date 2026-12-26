@@ -2,9 +2,9 @@
 
 My second brain for everything outside software engineering, kept public and synced between my laptop and tablet.
 
-The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 learning areas plus Learner Development Activities, following the Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017). Around that core sit a beyond-curriculum humanities layer (philosophy, world religions, world literature), book notes and reading checklists. Career profiles now live in [occupation-knowledge](https://github.com/oat431/occupation-knowledge).
+The core is the **Thai Basic Education Curriculum, ป.1 through ม.6**: 8 learning areas plus Learner Development Activities, following the Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017). Around that core sit a beyond-curriculum humanities layer (philosophy, world religions, world literature) and reading checklists. Career profiles now live in [occupation-knowledge](https://github.com/oat431/occupation-knowledge).
 
-**~730 notes across 17 folders.** Curriculum tracks follow the official strands (สาระการเรียนรู้); standalone tracks each start at a `00_overview`.
+**~690 notes across 16 folders.** Curriculum tracks follow the official strands (สาระการเรียนรู้); standalone tracks each start at a `00_overview`.
 
 ---
 
@@ -66,7 +66,6 @@ This repo is part of a series that lives side by side in one folder, `knowledge_
 | [Philosophy/](https://github.com/oat431/general-knowledge/tree/main/Philosophy) | 22-topic track, Pre-Socratics to modern | 23 |
 | [Religions-Mythology/](https://github.com/oat431/general-knowledge/tree/main/Religions-Mythology) | World religions and mythology track | 21 |
 | [World Literature/](https://github.com/oat431/general-knowledge/tree/main/World%20Literature) | 22-topic track, ancient epics to the modern novel | 23 |
-| [Book/](https://github.com/oat431/general-knowledge/tree/main/Book) | Book notes: *Sapiens* in English and Thai | 42 |
 | [checklist/](https://github.com/oat431/general-knowledge/tree/main/checklist) | Book checklists per subject with priority tiers | 10 |
 | [career/](https://github.com/oat431/general-knowledge/blob/main/career/README.md) | **Moved** to [occupation-knowledge](https://github.com/oat431/occupation-knowledge); only a pointer note is left | 1 |
 
@@ -102,7 +101,6 @@ flowchart TD
     end
 
     subgraph RES["Resources"]
-        BO["Book notes"]
         CH["Reading checklists"]
     end
 
@@ -146,7 +144,7 @@ Roughly 62 topics for adult, exam-free lifelong reference (per the 2026-09-05 bu
 
 ### Book notes and checklists
 
-- **[Book/](https://github.com/oat431/general-knowledge/tree/main/Book)**: chapter-level notes on *Sapiens* by Yuval Noah Harari, in [English](https://github.com/oat431/general-knowledge/blob/main/Book/Sapiens/Sapiens%20-%20Overview.md) and [Thai](https://github.com/oat431/general-knowledge/blob/main/Book/Sapiens_TH/Sapiens%20-%20Overview.md).
+- **Book notes moved (2026-12-26):** chapter-level notes on *Sapiens* by Yuval Noah Harari now live in [oralita_md](https://github.com/oat431/oralita_md/tree/main/book), in [English](https://github.com/oat431/oralita_md/blob/main/book/Sapiens/Sapiens%20-%20Overview.md).
 - **[checklist/](https://github.com/oat431/general-knowledge/tree/main/checklist)** ([Book Checklist: Overview](https://github.com/oat431/general-knowledge/blob/main/checklist/Book%20Checklist%20-%20Overview.md)): curated textbook and study-guide lists per subject, with priority tiers: 🔴 Essential, 🟡 Recommended, 🟢 Optional. Start at 🔴, summarize into vault notes as you go.
 
 ### career
@@ -165,7 +163,6 @@ Roughly 62 topics for adult, exam-free lifelong reference (per the 2026-09-05 bu
 - **Following the curriculum:** start at [Body of Knowledge: Overview](https://github.com/oat431/general-knowledge/blob/main/body-of-knowledge/Body%20of%20Knowledge%20-%20Overview.md), pick a learning area, read its Overview, then the strand notes.
 - **Teaching English to Thai adults:** open [English Skill Content](https://github.com/oat431/general-knowledge/blob/main/English%20Skill/English%20Skill%20Content.md) at 01 and work forward in order.
 - **Self-study math or science:** the [Math](https://github.com/oat431/general-knowledge/blob/main/Mathematics/Cheat_Sheet/00_Index.md) and [Science](https://github.com/oat431/general-knowledge/blob/main/Science/Cheat_Sheet/00_Index.md) cheat-sheet indexes point to the fastest path through each topic.
-- **Reading *Sapiens*:** chapter notes in [English](https://github.com/oat431/general-knowledge/blob/main/Book/Sapiens/Sapiens%20-%20Overview.md) or [Thai](https://github.com/oat431/general-knowledge/blob/main/Book/Sapiens_TH/Sapiens%20-%20Overview.md).
 - **Choosing textbooks:** [Book Checklist: Overview](https://github.com/oat431/general-knowledge/blob/main/checklist/Book%20Checklist%20-%20Overview.md), essential tier first.
 - **Exploring a career:** [occupation-knowledge](https://github.com/oat431/occupation-knowledge), starting at the occupation's `00_overview`.
 - **Lifelong humanities reading:** [Philosophy](https://github.com/oat431/general-knowledge/blob/main/Philosophy/00_overview.md), [Religions-Mythology](https://github.com/oat431/general-knowledge/blob/main/Religions-Mythology/00_overview.md), [World Literature](https://github.com/oat431/general-knowledge/blob/main/World%20Literature/00_overview.md), in any order.
@@ -179,7 +176,7 @@ Roughly 62 topics for adult, exam-free lifelong reference (per the 2026-09-05 bu
 
 ## Sources
 
-Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017), OBEC/IPST · IPST textbooks ([ipst.ac.th](https://www.ipst.ac.th)) · *Sapiens* by Yuval Noah Harari · Build specs and audits in [Audit/](https://github.com/oat431/general-knowledge/tree/main/Audit).
+Basic Education Core Curriculum B.E. 2551 (2008), revised 2560 (2017), OBEC/IPST · IPST textbooks ([ipst.ac.th](https://www.ipst.ac.th)) · Build specs and audits in [Audit/](https://github.com/oat431/general-knowledge/tree/main/Audit).
 
 ## License
 
